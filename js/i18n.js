@@ -473,11 +473,11 @@
       ]
     },
     'video-editing-mid-layer': {
-      shortDesc: '9 educational reels, pop culture, storytelling & animation videos.',
-      challenge: 'Transforming educational topics, biographies, and storytelling into engaging 9:16 vertical videos that are easy to digest and maintain high audience retention.',
+      shortDesc: '15 music storytelling (Muzikologi), educational reels, pop culture & animation videos.',
+      challenge: 'Transforming music history, educational topics, biographies, and storytelling into engaging 9:16 vertical videos that are easy to digest and maintain high audience retention.',
       solution: 'Dynamic editing pacing, kinetic typography, thematic illustration animations, and immersive sound design.',
       results: [
-        '9 Official Reels & Storytelling Video Assets Integrated',
+        '15 Official Reels & Storytelling Video Assets Integrated',
         'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
         'Optimized for TikTok, Instagram Reels, and YouTube Shorts'
       ]
