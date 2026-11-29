@@ -454,6 +454,16 @@
         'Increased Social Media Engagement & Save Rates'
       ]
     },
+    'video-editing-muzikologi': {
+      shortDesc: '6 music storytelling, pop culture & artist biography reels for Muzikologi.',
+      challenge: 'Packaging iconic music history, song analysis, and global artist biographies into cinematic, informative 9:16 vertical videos with high viewer retention.',
+      solution: 'Rhythmic video editing synced to musical tempo, kinetic typography, archival concert & pop culture visual transitions, and crisp immersive sound design.',
+      results: [
+        '6 Official Muzikologi Reels Episodes Integrated',
+        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
+        'Optimized for TikTok, Instagram Reels & YouTube Shorts'
+      ]
+    },
     'video-editing-howell-video-product': {
       shortDesc: 'Collection of 14 Howell product videos.',
       challenge: 'Compiling 14 Howell product showcase videos into a unified, accessible project gallery.',

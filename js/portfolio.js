@@ -596,6 +596,71 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'video-editing-muzikologi',
+    title: 'Muzikologi',
+    category: 'video',
+    categoryName: 'Video Editing',
+    client: 'Muzikologi',
+    metric: '6 Video Reels & Music Storytelling • Bunny Stream',
+    thumbnail: 'assets/muzikologi/cover.jpg',
+    shortDesc: 'Folder Video Editing Muzikologi — 6 Video Reels Musik, Pop Culture, Biografi Musisi & Storytelling via Bunny Stream CDN.',
+    fullDesc: 'Folder koleksi resmi Video Editing untuk seri Muzikologi yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 6 episode video reels storytelling musik dan pop culture yang membahas perjalanan karya Julian Casablancas, Nirvana, XXXTENTACION, The Verve (Bitter Sweet Symphony), Gorillaz, dan Arctic Monkeys dengan dynamic editing, motion graphics, kinetic captions, dan sound design profesional.',
+    challenge: 'Mengemas kisah sejarah musik, analisis lagu ikonik, dan biografi musisi dunia ke dalam format video vertikal 9:16 yang sinematik, informatif, dan memiliki retensi penonton tinggi.',
+    solution: 'Penyuntingan video ritmis mengikuti tempo musik, tipografi kinetik, transisi visual arsip konser & pop culture, serta tata suara yang jernih dan imersif.',
+    results: [
+      '6 Episode Video Reels Muzikologi Resmi Terintegrasi (Library ID: 756896)',
+      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
+      'Format Optimal untuk TikTok, Instagram Reels & YouTube Shorts'
+    ],
+    tools: [
+      'Premiere Pro',
+      'After Effects',
+      'CapCut Pro',
+      'Bunny Stream'
+    ],
+    bunnyVideoId: '232b1d79-dc49-4217-bbdc-f1777a62ace4',
+    bunnyLibraryId: '756896',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
+    items: [
+      {
+        name: 'Muzikologi Ep. 06 — Julian Casablancas',
+        img: 'assets/muzikologi/muzikologi_1.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
+        desc: 'Muzikologi Episode 06 — Kisah musik & perjalanan karya Julian Casablancas.'
+      },
+      {
+        name: 'Muzikologi Ep. 05 — Nirvana',
+        img: 'assets/muzikologi/muzikologi_2.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/e2f9be08-4875-4111-a546-a22b2f36bd87',
+        desc: 'Muzikologi Episode 05 — Dokumenter singkat & sejarah musik Nirvana.'
+      },
+      {
+        name: 'Muzikologi Ep. 04 — XXXTENTACION',
+        img: 'assets/muzikologi/muzikologi_3.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/2dcf09fb-e19b-4172-81c8-ceb38338a138',
+        desc: 'Muzikologi Episode 04 — Kisah perjalanan karier & musik XXXTENTACION.'
+      },
+      {
+        name: 'Muzikologi Ep. 03 — Bitter Sweet',
+        img: 'assets/muzikologi/muzikologi_4.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/81a23cc3-7998-45f1-93c2-59fc9739581a',
+        desc: 'Muzikologi Episode 03 — Cerita di balik mahakarya musik Bitter Sweet.'
+      },
+      {
+        name: 'Muzikologi Ep. 02 — Gorillaz',
+        img: 'assets/muzikologi/muzikologi_5.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/d97beb62-0913-40f3-be30-3348e1a82012',
+        desc: 'Muzikologi Episode 02 — Eksplorasi konsep band virtual & musik Gorillaz.'
+      },
+      {
+        name: 'Muzikologi Ep. 01 — Arctic Monkeys',
+        img: 'assets/muzikologi/muzikologi_6.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/56962dfc-14cd-49e8-b7a9-6b590aad183e',
+        desc: 'Muzikologi Episode 01 — Perjalanan musik & evolusi suara Arctic Monkeys.'
+      }
+    ]
+  },
+  {
     id: 'video-editing-howell-video-product',
     title: 'Howell Video Product',
     category: 'video',
