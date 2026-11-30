@@ -3366,7 +3366,8 @@ const PROJECTS = [
     ]
   },
   {
-    "id": "web-howell-catch-win",    "title": "Howell Catch & Win",
+    "id": "web-howell-catch-win",
+    "title": "Howell Catch & Win",
     "category": "web",
     "categoryName": "Website & Landing Pages",
     "role": "Website design & development",
@@ -3375,6 +3376,7 @@ const PROJECTS = [
     "metric": "Interactive Mini Game",
     "thumbnail": "assets/web-projects/howell-catch-win.jpg",
     "embedVideo": "assets/web-projects/howell-catch-win.jpg",
+    "websitePreviewImage": "assets/web-projects/howell-catch-win.jpg",
     "websiteUrl": "https://game.howellcable.site/",
     "shortDesc": "Game web Catch & Win bertema Howell, dikembangkan dari konsep hingga siap dimainkan.",
     "fullDesc": "Game browser interaktif Catch & Win untuk Howell dengan tantangan 30 detik, papan skor, koleksi skin, serta elemen produk. Halaman live menandai permainan dan hadiah sebagai simulasi. Proyek dibuat dari nol hingga jadi oleh Wildan Firdaus.",
@@ -3388,7 +3390,8 @@ const PROJECTS = [
     ]
   },
   {
-    "id": "web-nadia-bakery",    "title": "Nadia Bakery",
+    "id": "web-nadia-bakery",
+    "title": "Nadia Bakery",
     "category": "web",
     "categoryName": "Website & Landing Pages",
     "role": "Website design & development",
@@ -3397,6 +3400,7 @@ const PROJECTS = [
     "metric": "Business Website & Product Catalog",
     "thumbnail": "assets/web-projects/nadia-bakery.jpg",
     "embedVideo": "assets/web-projects/nadia-bakery.jpg",
+    "websitePreviewImage": "assets/web-projects/nadia-bakery.jpg",
     "websiteUrl": "https://wildanfi12.github.io/Nadia-Bakery/",
     "shortDesc": "Website bisnis dan katalog Nadia Bakery dengan alur pemesanan langsung melalui WhatsApp.",
     "fullDesc": "Website Nadia Bakery menampilkan cerita brand, katalog Roti Original, Roti Kering, Brownies, dan Pia, galeri, filter kategori, FAQ, serta ajakan pemesanan melalui WhatsApp. Seluruh proses dari awal hingga website jadi dikerjakan oleh Wildan Firdaus.",
@@ -3410,7 +3414,8 @@ const PROJECTS = [
     ]
   },
   {
-    "id": "web-howell-indocomtech-registration",    "title": "Howell — Indocomtech Visitor Registration",
+    "id": "web-howell-indocomtech-registration",
+    "title": "Howell — Indocomtech Visitor Registration",
     "category": "web",
     "categoryName": "Website & Landing Pages",
     "role": "Website design & development",
@@ -3419,6 +3424,7 @@ const PROJECTS = [
     "metric": "Event Registration Website",
     "thumbnail": "assets/web-projects/howell-indocomtech-registration.jpg",
     "embedVideo": "assets/web-projects/howell-indocomtech-registration.jpg",
+    "websitePreviewImage": "assets/web-projects/howell-indocomtech-registration.jpg",
     "websiteUrl": "https://registrasi.howellcable.site/",
     "shortDesc": "Halaman registrasi pengunjung Howell untuk Indocomtech 2026, dibuat dari nol hingga siap digunakan.",
     "fullDesc": "Website formulir registrasi pengunjung Indocomtech 2026 untuk Howell. Formulir mencakup data diri, kategori pengunjung, nama perusahaan, serta pilihan kebutuhan produk. Perancangan dan pengembangan dari awal sampai selesai dilakukan oleh Wildan Firdaus.",

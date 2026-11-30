@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,13 +16,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wildanportfolio.site/" />
   <meta property="og:site_name" content="Wildan Portfolio" />
-  <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Wildan — Creative Designer, Video Editor & AI Creator" />
   <meta property="og:description" content="Commercial video editing, generative AI motion design, high-converting advertising creatives, and brand identity projects." />
   <meta property="og:image" content="https://wildanportfolio.site/assets/wildan-profile.jpg" />
   <meta property="og:image:width" content="768" />
   <meta property="og:image:height" content="1024" />
-  <meta property="og:image:alt" content="Wildan, creative designer dan video editor" />
+  <meta property="og:image:alt" content="Wildan Firdaus, creative designer and video editor" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -65,7 +65,8 @@
     "image": "https://wildanportfolio.site/assets/wildan-profile.jpg",
     "jobTitle": "Creative Designer, Video Editor, and AI Content Creator",
     "sameAs": [
-      "https://www.instagram.com/wildanfii/"
+      "https://www.instagram.com/wildanfii/",
+      "https://www.fiverr.com/wildanfi"
     ],
     "knowsAbout": [
       "Video Editing",
@@ -2421,6 +2422,94 @@
     }
 
     /* ==========================================================================
+       WORK EXPERIENCE SECTION
+       ========================================================================== */
+    .experience-section {
+      background: #ffffff;
+      padding-block: 3rem 1.5rem;
+    }
+    @media (min-width: 640px) {
+      .experience-section {
+        padding-block: 4rem 2.25rem;
+      }
+    }
+    .experience-header {
+      text-align: center;
+      max-width: 640px;
+      margin-inline: auto;
+      margin-bottom: 2rem;
+    }
+    @media (min-width: 640px) {
+      .experience-header {
+        margin-bottom: 2.75rem;
+      }
+    }
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 768px) {
+      .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+      }
+    }
+    .exp-card {
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: var(--radius-card-sm);
+      padding: 1.4rem 1.45rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      transition: border-color 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease;
+    }
+    @media (hover: hover) {
+      .exp-card:hover {
+        border-color: rgba(0, 0, 0, 0.22);
+        box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.08);
+      }
+    }
+    .exp-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .exp-role-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: #f3f2ef;
+      color: #111111;
+      letter-spacing: 0.01em;
+    }
+    .exp-period {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #6b7280;
+    }
+    .exp-company {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #111111;
+      letter-spacing: -0.015em;
+      margin: 0.15rem 0 0;
+    }
+    .exp-desc {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #4b5563;
+      margin: 0;
+    }
+
+    /* ==========================================================================
        TECH STACK GRID
        ========================================================================== */
     .tools-section {
@@ -4662,6 +4751,41 @@
       border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
+    /* Work Experience Section in Dark Mode */
+    html[data-theme="dark"] .experience-section {
+      background: #0b0b0e;
+    }
+    html[data-theme="dark"] .experience-header h2 {
+      color: #ffffff;
+    }
+    html[data-theme="dark"] .experience-header p {
+      color: #9ca3af !important;
+    }
+    html[data-theme="dark"] .exp-card {
+      background: #141418;
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+    @media (hover: hover) {
+      html[data-theme="dark"] .exp-card:hover {
+        background: #1c1c23;
+        border-color: rgba(255, 255, 255, 0.28);
+        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.5);
+      }
+    }
+    html[data-theme="dark"] .exp-role-badge {
+      background: #1f1f27;
+      color: #f4f4f6;
+    }
+    html[data-theme="dark"] .exp-period {
+      color: #a1a1aa;
+    }
+    html[data-theme="dark"] .exp-company {
+      color: #ffffff;
+    }
+    html[data-theme="dark"] .exp-desc {
+      color: #d4d4d8;
+    }
+
     /* Tools & AI Stack Section in Dark Mode */
     html[data-theme="dark"] .tools-section {
       background: #0b0b0e;
@@ -4849,8 +4973,8 @@
       <span class="utility-divider" aria-hidden="true"></span>
 
       <div class="lang-switcher" role="group" aria-label="Language Switcher">
-        <button type="button" class="lang-switch-btn active" data-lang="id" aria-pressed="true" title="Bahasa Indonesia">ID</button>
-        <button type="button" class="lang-switch-btn" data-lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" class="lang-switch-btn" data-lang="id" aria-pressed="false" title="Bahasa Indonesia">ID</button>
+        <button type="button" class="lang-switch-btn active" data-lang="en" aria-pressed="true" title="English">EN</button>
       </div>
     </div>
   </header>
@@ -5250,6 +5374,58 @@
 
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE SECTION -->
+    <section class="experience-section" id="experience">
+      <div class="shell">
+        <div class="experience-header">
+          <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="expEyebrow">Career History</span>
+          </div>
+          <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="expTitle">Work Experience</h2>
+          <p style="font-size: 0.95rem; color: var(--muted); margin-top: 0.5rem;" data-i18n="expDesc">Hands-on experience across content production, creative product visuals, and multi-channel brand campaigns.</p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="exp-card">
+            <div class="exp-top-row">
+              <span class="exp-role-badge" data-i18n="exp1Role">Content Creator</span>
+              <span class="exp-period" data-i18n="exp1Period">July 2026 – November 2026</span>
+            </div>
+            <h3 class="exp-company" data-i18n="exp1Company">PT Howell Niaga Indonesia</h3>
+            <p class="exp-desc" data-i18n="exp1Desc">Produced AI motion commercials, AI UGC video ads, product showcases, marketplace promotional graphics, and interactive campaign landing pages (Spin &amp; Win, Catch &amp; Win, and Indocomtech 2026 registration).</p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-top-row">
+              <span class="exp-role-badge" data-i18n="exp2Role">Creative Designer &amp; Visual Content</span>
+              <span class="exp-period" data-i18n="exp2Period">May 2026 – June 2026</span>
+            </div>
+            <h3 class="exp-company" data-i18n="exp2Company">Elvorindo</h3>
+            <p class="exp-desc" data-i18n="exp2Desc">Created marketplace promotional graphics, product photography, short-form product videos, and seasonal sales visuals to strengthen online storefront conversion.</p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-top-row">
+              <span class="exp-role-badge" data-i18n="exp3Role">Creative Product</span>
+              <span class="exp-period" data-i18n="exp3Period">February 2026 – May 2026</span>
+            </div>
+            <h3 class="exp-company" data-i18n="exp3Company">CV. Eastern Depo</h3>
+            <p class="exp-desc" data-i18n="exp3Desc">Handled product photography and videography for hardware &amp; tools, designed marketplace listing visuals, product catalogs, brochures, and technical spec sheets.</p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-top-row">
+              <span class="exp-role-badge" data-i18n="exp4Role">Content Creator</span>
+              <span class="exp-period" data-i18n="exp4Period">2022 – 2026</span>
+            </div>
+            <h3 class="exp-company" data-i18n="exp4Company">Forum Komunikasi Doa Bangsa (FKDB)</h3>
+            <p class="exp-desc" data-i18n="exp4Desc">Produced short-form and long-form social media videos, graphic designs, event documentation photography, copywriting, and multi-platform channel publishing for Doa Bangsa TV.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -5754,6 +5930,7 @@
         <div class="footer-social-col">
           <p class="footer-col-title" data-i18n="footerColSocial">Social</p>
           <ul class="footer-col-links footer-social-links">
+            <li><a href="https://www.fiverr.com/wildanfi" target="_blank" rel="noopener" class="animated-link"><span>Fiverr</span></a></li>
             <li><a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="animated-link"><span>WhatsApp</span></a></li>
             <li><a href="https://instagram.com/wildanfii/" target="_blank" rel="noopener" class="animated-link"><span>Instagram</span></a></li>
             <li><a href="mailto:wildanfi1212@gmail.com" class="animated-link"><span>Email</span></a></li>
