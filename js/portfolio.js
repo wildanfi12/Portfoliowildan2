@@ -11,7 +11,7 @@ const PROJECTS = [
     categoryName: "AI Motion Videos",
     client: "Pesan Dari Langit",
     metric: "7 Video AI Motion • Bunny Stream",
-    thumbnail: "assets/pesan-dari-langit/cover.jpg",
+    thumbnail: "assets/pesan-dari-langit/thumbnail-pesan-dari-langit-4x3.jpg",
     shortDesc: "Folder AI Motion Videos Pesan Dari Langit — 7 Video AI Motion Storytelling, Visual Sinematik & Animasi Generatif via Bunny Stream CDN.",
     fullDesc: "Folder koleksi resmi AI Motion Videos untuk Pesan Dari Langit yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 7 seri video AI motion storytelling sinematik dengan atmosfer visual dramatis, gerakan kamera AI dinamis, color grading sinematik, serta tata suara imersif.",
     challenge: "Merancang 7 seri video AI motion storytelling Pesan Dari Langit dengan kesinambungan atmosfer visual sinematik, komposisi pencahayaan dramatis, dan narasi emosional yang kuat.",
