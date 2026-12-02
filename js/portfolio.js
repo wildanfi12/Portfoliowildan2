@@ -1005,6 +1005,91 @@ const PROJECTS = [
     ]
   },
   {
+    id: "ai-ugc-island-rituals",
+    title: "Island Rituals",
+    category: "ai-ugc",
+    categoryName: "AI UGC Videos",
+    client: "Island Rituals",
+    metric: "9 Video AI UGC & Product Showcase • Bunny Stream",
+    thumbnail: "assets/island-rituals/island_rituals_4.jpg",
+    shortDesc: "Folder AI UGC Videos Island Rituals — 9 Video UGC Beauty & Nail Care Routine (POV Hook, Testimonial, Progress Diary & Product Showcase) via Bunny Stream CDN.",
+    fullDesc: "Folder koleksi resmi AI UGC Videos untuk Island Rituals yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 9 aset video UGC vertikal 9:16 untuk produk perawatan kuku Island Rituals Nail Serum meliputi Weekly Self-Care, POV Hook, Testimonial, Problem-to-Routine, dan Progress Diary.",
+    challenge: "Membuat serangkaian video AI UGC produk perawatan kuku Island Rituals Nail Serum yang terasa autentik, natural seperti ulasan pengguna asli, serta memiliki hook 3 detik awal yang kuat untuk TikTok & Reels.",
+    solution: "Produksi video AI UGC vertikal 9:16 dengan variasi angle storytelling (POV hook, testimoni, diary progres, dan rutinitas mingguan), pacing dinamis, serta integrasi Bunny Stream CDN berkecepatan tinggi.",
+    results: [
+      "9 Aset Video AI UGC Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
+      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
+      "Format Vertikal 9:16 Optimal untuk TikTok Ads, Instagram Reels & Showcase Produk"
+    ],
+    tools: [
+      "Kling AI",
+      "Veo",
+      "Premiere Pro",
+      "CapCut Pro",
+      "ElevenLabs",
+      "Bunny Stream"
+    ],
+    bunnyVideoId: "d47d2fd9-28d7-4941-a320-3d6438c682a0",
+    bunnyLibraryId: "756896",
+    embedVideo: "https://iframe.mediadelivery.net/embed/756896/d47d2fd9-28d7-4941-a320-3d6438c682a0",
+    items: [
+      {
+        name: "9;16 Weekly Self-Care (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_1.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/d47d2fd9-28d7-4941-a320-3d6438c682a0",
+        desc: "Weekly Self-Care — Video AI UGC rutinitas perawatan kuku mingguan Island Rituals."
+      },
+      {
+        name: "UGC Mark 2 (No Logo 9_16).mp4",
+        img: "assets/island-rituals/island_rituals_2.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/e89cb013-e3a5-43c5-9342-83a23e8fbadc",
+        desc: "UGC Mark 2 — Video AI UGC aplikasi Island Rituals Nail Serum."
+      },
+      {
+        name: "9;16 Testimonial Mark 4 (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_3.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/abf8c6b8-1c1b-448d-ba5e-70aee0534aa7",
+        desc: "Testimonial Mark 4 — Video AI UGC testimoni hasil pemakaian Island Rituals."
+      },
+      {
+        name: "9;16 UGC Problem → Routine Island Rituals No Logo.mp4",
+        img: "assets/island-rituals/island_rituals_4.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/604d311c-1d10-45d5-9307-fd67f3062cf6",
+        desc: "Problem → Routine — Video AI UGC solusi masalah kuku bersama Island Rituals Nail Serum."
+      },
+      {
+        name: "9;16 Testimonial Mark 5 (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_5.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/3e0f82c8-6b16-4dd9-99a5-c11cc16bca3a",
+        desc: "Testimonial Mark 5 — Video AI UGC ulasan pengguna produk Island Rituals."
+      },
+      {
+        name: "9;16 Raw POV Hook (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_6.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/1dacaccf-1a5c-4830-bd5b-c55640bfd56f",
+        desc: "Raw POV Hook — Video AI UGC pembuka hook natural sudut pandang POV."
+      },
+      {
+        name: "9;16 Progress Diary (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_7.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/1c2229a9-d1b8-4e60-a6a8-ae91628a1563",
+        desc: "Progress Diary — Video AI UGC catatan perkembangan kesehatan kuku."
+      },
+      {
+        name: "9;16 POV Mark 3 (No Logo).mp4",
+        img: "assets/island-rituals/island_rituals_8.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/e40bba1d-b2bf-47a5-9b05-2d82dceefe2e",
+        desc: "POV Mark 3 — Video AI UGC estetika pemakaian serum kuku Island Rituals."
+      },
+      {
+        name: "9;16 Progress Diary (No Logo) (1).mp4",
+        img: "assets/island-rituals/island_rituals_9.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/26456523-9337-4e3c-8ecd-4aa61ff57172",
+        desc: "Progress Diary (Alt) — Variasi video AI UGC catatan perkembangan kuku Island Rituals."
+      }
+    ]
+  },
+  {
     id: 'ai-design-yuntea',
     title: 'YUN’TEA',
     category: 'ai-visual',

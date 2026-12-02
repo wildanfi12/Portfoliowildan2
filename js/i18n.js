@@ -530,6 +530,16 @@
         'Optimized for TikTok Ads, Reels & E-Commerce Showcases'
       ]
     },
+    'ai-ugc-island-rituals': {
+      shortDesc: '9 vertical AI UGC videos for Island Rituals Nail Serum across POV hooks, testimonials & routines.',
+      challenge: 'Producing authentic-feeling AI UGC creatives for Island Rituals Nail Serum with strong 3-second opening hooks tailored for TikTok and Instagram Reels.',
+      solution: 'Crafted 9:16 AI UGC variations spanning POV hooks, real-style testimonials, weekly self-care routines, and progress diaries with crisp pacing and fast CDN playback.',
+      results: [
+        '9 Official AI UGC Video Creatives Integrated',
+        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
+        'Optimized in 9:16 Format for TikTok Ads, Reels & Product Showcases'
+      ]
+    },
     'ai-design-yuntea': {
       shortDesc: 'Generative beverage AI artwork, ChatGPT image design & tea branding.',
       challenge: 'Creating refreshing, aesthetic, and modern tea beverage product visualizations using generative AI technology.',
