@@ -869,7 +869,7 @@
       border-radius: 0 0 var(--radius-card) var(--radius-card);
       background: radial-gradient(circle at 75% 25%, rgba(207, 128, 71, 0.1) 0%, transparent 55%),
                   radial-gradient(circle at 15% 75%, rgba(177, 95, 44, 0.06) 0%, transparent 50%),
-                  #f9f9f8;
+                  rgba(249, 249, 248, 0.72);
       min-height: auto;
       display: flex;
       flex-direction: column;
@@ -4653,7 +4653,7 @@
       background:
         radial-gradient(circle at 15% 20%, rgba(207, 128, 71, 0.12), transparent 36%),
         radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.04), transparent 30%),
-        #0e0e12 !important;
+        rgba(14, 14, 18, 0.72) !important;
       box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07);
     }
     html[data-theme="dark"] .hero-title {
@@ -4685,7 +4685,7 @@
 
     /* Services Section (#services) in Dark Mode */
     html[data-theme="dark"] #services {
-      background: #0b0b0e;
+      background: transparent;
     }
     html[data-theme="dark"] .services-h2,
     html[data-theme="dark"] .service-title {
@@ -4915,9 +4915,10 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.0">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.1">
 </head>
 <body>
+  <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
 
   <!-- Accessible Skip to Content -->
   <a class="skip-link" href="#main" data-i18n="skipLink">Lewati ke konten utama</a>
@@ -6174,6 +6175,9 @@
 
   <!-- Portfolio Data & Render Script -->
   <script src="js/portfolio.js?v=5.40"></script>
+
+  <!-- Interactive Studio Background Canvas -->
+  <script src="js/studio-bg.js?v=1.0"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js"></script>

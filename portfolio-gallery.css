@@ -18,8 +18,23 @@
 .tech-card, .tech-info { min-width: 0; }
 .tech-name, .tech-role { overflow-wrap: anywhere; }
 
+/* Interactive Studio Background Canvas (sits behind page sections in both themes) */
+#studio-bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  display: block;
+}
+main, footer {
+  position: relative;
+  z-index: 1;
+}
+
  /* Portfolio: a quiet white gallery with an architectural grid and lift on hover. */
-#works { position: relative; isolation: isolate; background: #fff; }
+#works { position: relative; isolation: isolate; background: transparent; }
 #works::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(90deg, #11111105 1px, transparent 1px); background-size: calc(100% / 12) 100%; mask-image: linear-gradient(transparent, #000 15%, #000 80%, transparent); }
 #works .portfolio-header { align-items: flex-start; text-align: left; border-top: 1px solid #deded9; padding-top: 28px; }
 #works .portfolio-filter { justify-content: flex-start; gap: 8px; }
@@ -1098,7 +1113,7 @@
    DARK MODE GALLERY & MODAL OVERRIDES (html[data-theme="dark"])
    ========================================================================== */
 html[data-theme="dark"] #works {
-  background: #0b0b0e !important;
+  background: transparent !important;
   color: #f4f4f6;
 }
 html[data-theme="dark"] #works::before {
