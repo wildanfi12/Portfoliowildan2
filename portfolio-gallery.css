@@ -1091,7 +1091,7 @@ main, footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #works .project-card, #works .project-thumb img, #works .project-thumb video, .collection-open, #project-modal .modal-folder-item { transition: none !important; transform: none !important; }
+  #works .project-card, #works .project-thumb img, #works .project-thumb video, #project-modal .modal-folder-item { transition: none !important; transform: none !important; }
 }
 
 
@@ -1172,18 +1172,6 @@ html[data-theme="dark"] #works .project-desc {
 }
 html[data-theme="dark"] .collection-meta {
   color: #8e8e99;
-}
-html[data-theme="dark"] .collection-open {
-  border-color: rgba(255, 255, 255, 0.14);
-  background: #1f1f26;
-  color: #f4f4f6;
-}
-@media (hover: hover) {
-  html[data-theme="dark"] #works .project-card:hover .collection-open {
-    background: #ffffff;
-    border-color: #ffffff;
-    color: #0b0b0e;
-  }
 }
 html[data-theme="dark"] .btn-show-more {
   background: #ffffff;

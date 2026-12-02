@@ -4921,7 +4921,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.2">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.3">
 </head>
 <body>
   <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
@@ -5829,7 +5829,7 @@
 
         <div class="faq-accordion reveal-fade-up">
           <div class="faq-item active">
-            <button class="faq-question">
+            <button class="faq-question" aria-expanded="true">
               <span data-i18n="faq1Q">What is your typical turnaround time?</span>
               <span class="faq-icon">+</span>
             </button>
@@ -5839,7 +5839,7 @@
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <button class="faq-question" aria-expanded="false">
               <span data-i18n="faq2Q">Do you accept remote projects?</span>
               <span class="faq-icon">+</span>
             </button>
@@ -5849,7 +5849,7 @@
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <button class="faq-question" aria-expanded="false">
               <span data-i18n="faq3Q">How many revisions are included?</span>
               <span class="faq-icon">+</span>
             </button>
@@ -5859,7 +5859,7 @@
           </div>
 
           <div class="faq-item">
-            <button class="faq-question">
+            <button class="faq-question" aria-expanded="false">
               <span data-i18n="faq4Q">Can you create custom AI visual assets?</span>
               <span class="faq-icon">+</span>
             </button>
@@ -6168,7 +6168,7 @@
     <button class="zoom-nav-btn zoom-next-btn" id="zoom-next-btn" title="Karya berikutnya" aria-label="Karya berikutnya" data-i18n-title="zoomNextTitle">›</button>
 
     <div class="zoom-viewport" id="zoom-viewport">
-      <img src="" alt="Pratinjau karya diperbesar" id="zoom-target-image" class="zoom-img">
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Pratinjau karya diperbesar" id="zoom-target-image" class="zoom-img">
     </div>
     
     <div class="zoom-hint" data-i18n="zoomHint">Klik atau cubit untuk memperbesar · Gunakan tombol panah untuk berpindah karya</div>
@@ -6178,13 +6178,13 @@
   <script src="js/i18n.js?v=5.39"></script>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.41"></script>
+  <script src="js/portfolio.js?v=5.42"></script>
 
   <!-- Interactive Studio Background Canvas -->
   <script src="js/studio-bg.js?v=1.0"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
-  <script src="js/lenis.min.js"></script>
+  <script src="js/lenis.min.js?v=1.0"></script>
 
   <!-- Main Application Script (Works directly via file:// on local drive) -->
   <script>
@@ -6607,8 +6607,15 @@
       btn.addEventListener('click', () => {
         const item = btn.parentElement;
         const wasActive = item.classList.contains('active');
-        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
-        if (!wasActive) item.classList.add('active');
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('active');
+          const q = i.querySelector('.faq-question');
+          if (q) q.setAttribute('aria-expanded', 'false');
+        });
+        if (!wasActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+        }
       });
     });
 

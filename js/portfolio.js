@@ -336,7 +336,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'FKDB',
     metric: '61 Aset Desain Grafis',
-    thumbnail: 'assets/fkdb-graphic-design/33.png',
+    thumbnail: 'assets/fkdb-graphic-design/33.webp',
     shortDesc: 'Folder Desain Grafis FKDB — Poster, Flyers, Banner, Twibbon, Sertifikat, Feed Instagram, Mockup & Stiker.',
     fullDesc: 'Folder koleksi lengkap Desain Grafis resmi untuk FKDB (Forum Komunikasi Doa Bangsa) dari folder assets/Graphic Design/FKDB. Berisi 61 aset desain grafis komprehensif meliputi Poster PHBN, Banner Hari Besar Nasional (HUT RI, Bhayangkara, TNI AU, Pancasila, Hardiknas), Twibbon Idul Fitri & Idul Adha, Feed Instagram Kilas Balik, Job Vacancy, Design Kemasan Tempe Azaki, Sertifikat Pelatihan, hingga Stiker Unboxing & Mockups.',
     challenge: 'Membuat beragam aset desain visual publikasi dengan konsistensi identitas warna dan profesionalitas korporat FKDB.',
@@ -351,7 +351,7 @@ const PROJECTS = [
       'Illustrator',
       'Canva'
     ],
-    embedVideo: 'assets/fkdb-graphic-design/33.png',
+    embedVideo: 'assets/fkdb-graphic-design/33.webp',
     items: [
       {
         name: 'FKDB — 12_TIMNAS INDO U-17',
@@ -500,7 +500,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Banner SMK salah',
-        img: 'assets/fkdb-graphic-design/31.png',
+        img: 'assets/fkdb-graphic-design/31.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Banner SMK salah.'
       },
       {
@@ -510,7 +510,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Caurausel Kilas Balik FKDB Cover',
-        img: 'assets/fkdb-graphic-design/33.png',
+        img: 'assets/fkdb-graphic-design/33.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Caurausel Kilas Balik FKDB Cover.'
       },
       {
@@ -520,7 +520,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Flyer Idul Fitri FKDB 2025',
-        img: 'assets/fkdb-graphic-design/35.png',
+        img: 'assets/fkdb-graphic-design/35.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Flyer Idul Fitri FKDB 2025.'
       },
       {
@@ -590,7 +590,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Kilas Balik FKDB Cover',
-        img: 'assets/fkdb-graphic-design/49.png',
+        img: 'assets/fkdb-graphic-design/49.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Kilas Balik FKDB Cover.'
       },
       {
@@ -1174,7 +1174,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'YUN’TEA',
     metric: '5 Aset AI Visual',
-    thumbnail: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.png',
+    thumbnail: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
     shortDesc: 'Folder AI Design YUN’TEA — Generative Beverage AI Artwork, ChatGPT Image Design & Tea Branding.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk YUN’TEA dari folder YUN’TEA. Berisi 5 aset desain visual art buatan ChatGPT & AI modern untuk branding, poster promosi, dan visualisasi produk minuman teh estetik.',
     challenge: 'Menciptakan visualisasi produk minuman teh yang menyegarkan, estetik, dan bernuansa modern menggunakan teknologi AI.',
@@ -1188,31 +1188,31 @@ const PROJECTS = [
       'Leonardo AI',
       'Photoshop'
     ],
-    embedVideo: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.png',
+    embedVideo: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
     items: [
       {
         name: 'YUN’TEA — Beverage AI Visual Art 1',
-        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.png',
+        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
         desc: 'Desain visual AI Beverage & Product Art utama YUN’TEA.'
       },
       {
         name: 'YUN’TEA — Beverage AI Visual Art 2',
-        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.37.png',
+        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.37.webp',
         desc: 'Desain poster promosi minuman teh menyegarkan buatan AI.'
       },
       {
         name: 'YUN’TEA — Beverage AI Visual Art 3',
-        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.41.png',
+        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.41.webp',
         desc: 'Visualisasi estetis produk minuman teh YUN’TEA.'
       },
       {
         name: 'YUN’TEA — Beverage AI Visual Art 4',
-        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.51.06.png',
+        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.51.06.webp',
         desc: 'Karya seni digital AI promosi kemasan YUN’TEA.'
       },
       {
         name: 'YUN’TEA — Beverage AI Visual Art 5',
-        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.58.17.png',
+        img: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.58.17.webp',
         desc: 'Aset visual branding media sosial YUN’TEA.'
       }
     ]
@@ -1326,7 +1326,7 @@ const PROJECTS = [
     categoryName: 'Advertising',
     client: 'Saratoga',
     metric: '11 Landing Page Creatives',
-    thumbnail: 'assets/advertising-campaigns/saratoga-landing-page/1.png',
+    thumbnail: 'assets/advertising-campaigns/saratoga-landing-page/1.webp',
     shortDesc: 'Folder Advertising Saratoga — Product Specification Graphics, How-It-Works Visuals & High-Conversion Landing Page Ads.',
     fullDesc: 'Folder koleksi resmi Advertising untuk Saratoga dari folder assets/ADVERTISING/ANDREY/Saratoga Landing Page Visuals. Di dalamnya berisi 11 aset desain visual spesifikasi produk, diagram cara kerja, dan elemen landing page periklanan.',
     challenge: 'Meningkatkan CTR dan konversi penjualan kampanye periklanan Saratoga.',
@@ -1341,61 +1341,61 @@ const PROJECTS = [
       'Canva',
       'Premiere Pro'
     ],
-    embedVideo: 'assets/advertising-campaigns/saratoga-landing-page/1.png',
+    embedVideo: 'assets/advertising-campaigns/saratoga-landing-page/1.webp',
     items: [
       {
         name: 'Saratoga — Creative Ad 1',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/1.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/1.webp',
         desc: 'Desain visual iklan periklanan 1.png.'
       },
       {
         name: 'Saratoga — Creative Ad 2',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/2.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/2.webp',
         desc: 'Desain visual iklan periklanan 2.png.'
       },
       {
         name: 'Saratoga — Creative Ad 3',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/3.1 Spesifikasi Produk.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/3.1 Spesifikasi Produk.webp',
         desc: 'Desain visual iklan periklanan 3.1 Spesifikasi Produk.png.'
       },
       {
         name: 'Saratoga — Creative Ad 4',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/3.2.1 Cara kerja.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/3.2.1 Cara kerja.webp',
         desc: 'Desain visual iklan periklanan 3.2.1 Cara kerja.png.'
       },
       {
         name: 'Saratoga — Creative Ad 5',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/3.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/3.webp',
         desc: 'Desain visual iklan periklanan 3.png.'
       },
       {
         name: 'Saratoga — Creative Ad 6',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/4.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/4.webp',
         desc: 'Desain visual iklan periklanan 4.png.'
       },
       {
         name: 'Saratoga — Creative Ad 7',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/5.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/5.webp',
         desc: 'Desain visual iklan periklanan 5.png.'
       },
       {
         name: 'Saratoga — Creative Ad 8',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/6.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/6.webp',
         desc: 'Desain visual iklan periklanan 6.png.'
       },
       {
         name: 'Saratoga — Creative Ad 9',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/7.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/7.webp',
         desc: 'Desain visual iklan periklanan 7.png.'
       },
       {
         name: 'Saratoga — Creative Ad 10',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/8.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/8.webp',
         desc: 'Desain visual iklan periklanan 8.png.'
       },
       {
         name: 'Saratoga — Creative Ad 11',
-        img: 'assets/advertising-campaigns/saratoga-landing-page/9.png',
+        img: 'assets/advertising-campaigns/saratoga-landing-page/9.webp',
         desc: 'Desain visual iklan periklanan 9.png.'
       }
     ]
@@ -1568,7 +1568,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'CV. Eastern Depo',
     metric: '6 Aset Desain Grafis',
-    thumbnail: 'assets/eastern-depo/1.png',
+    thumbnail: 'assets/eastern-depo/1.webp',
     shortDesc: 'Folder Desain Grafis Eastern Depo — Promotional Flyers, Marketing Brochures, Holiday Greeting Posters & Social Feeds.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk CV. Eastern Depo dari folder Graphic Design/Eastern Depo. Di dalamnya berisi 6 aset desain brosur promosi, poster ucapan hari besar nasional & keagamaan, serta materi publikasi media sosial.',
     challenge: 'Menyajikan komunikasi visual promosi produk & ucapan hari besar CV. Eastern Depo yang profesional dan komunikatif.',
@@ -1582,36 +1582,36 @@ const PROJECTS = [
       'Illustrator',
       'CorelDRAW'
     ],
-    embedVideo: 'assets/eastern-depo/1.png',
+    embedVideo: 'assets/eastern-depo/1.webp',
     items: [
       {
         name: 'Eastern Depo — Visual Branding & Feed 1',
-        img: 'assets/eastern-depo/1.png',
+        img: 'assets/eastern-depo/1.webp',
         desc: 'Desain poster utama visual branding & promosi Eastern Depo.'
       },
       {
         name: 'Eastern Depo — Promotional Brochure 1',
-        img: 'assets/eastern-depo/Brosur - ED.png',
+        img: 'assets/eastern-depo/Brosur - ED.webp',
         desc: 'Desain brosur promosi resmi produk Eastern Depo.'
       },
       {
         name: 'Eastern Depo — Promotional Brochure 2',
-        img: 'assets/eastern-depo/Brosur - ED 2.png',
+        img: 'assets/eastern-depo/Brosur - ED 2.webp',
         desc: 'Desain brosur katalog & promosi produk edisi 2.'
       },
       {
         name: 'Eastern Depo — International Labour Day Greeting',
-        img: 'assets/eastern-depo/Hari Buruh Internasional (ED).png',
+        img: 'assets/eastern-depo/Hari Buruh Internasional (ED).webp',
         desc: 'Poster desain peringatan Hari Buruh Internasional CV. Eastern Depo.'
       },
       {
         name: 'Eastern Depo — National Consumer Day Poster',
-        img: 'assets/eastern-depo/Hari Konsumen Nasional (2).png',
+        img: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
         desc: 'Poster desain peringatan Hari Konsumen Nasional.'
       },
       {
         name: 'Eastern Depo — Ascension Day Celebration Poster',
-        img: 'assets/eastern-depo/Kenaikan Yesus 2.png',
+        img: 'assets/eastern-depo/Kenaikan Yesus 2.webp',
         desc: 'Poster desain ucapan selamat Peringatan Kenaikan Yesus Kristus.'
       }
     ]
@@ -1623,7 +1623,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Elvorindo',
     metric: '11 Aset Desain Grafis',
-    thumbnail: 'assets/elvorindo-graphic-design/1.png',
+    thumbnail: 'assets/elvorindo-graphic-design/1.webp',
     shortDesc: 'Folder Desain Grafis Elvorindo — Bando Qyokazu, Poster 4:3 & 9:16, Stiker Unboxing, Label Pakaian & Card QC.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Elvorindo dari folder assets/Graphic Design/Elvorindo. Di dalamnya berisi 11 aset desain pilihan meliputi branding produk Qyokazu, bando promosi, poster rasio 4:3 & 9:16, stiker unboxing, label pakaian, serta kartu Quality Control 10x15 cm.',
     challenge: 'Mendesain seluruh ekosistem materi promosi fisik, stiker kemasan, dan visual produk Qyokazu Elvorindo dengan identitas brand yang konsisten dan elegan.',
@@ -1637,11 +1637,11 @@ const PROJECTS = [
       'Illustrator',
       'Canva'
     ],
-    embedVideo: 'assets/elvorindo-graphic-design/1.png',
+    embedVideo: 'assets/elvorindo-graphic-design/1.webp',
     items: [
       {
         name: 'Elvorindo — Poster Utama Qyokazu 1',
-        img: 'assets/elvorindo-graphic-design/1.png',
+        img: 'assets/elvorindo-graphic-design/1.webp',
         desc: 'Desain poster utama branding produk Qyokazu Elvorindo.'
       },
       {
@@ -1651,7 +1651,7 @@ const PROJECTS = [
       },
       {
         name: 'Elvorindo — Poster Utama Qyokazu 2',
-        img: 'assets/elvorindo-graphic-design/2.png',
+        img: 'assets/elvorindo-graphic-design/2.webp',
         desc: 'Desain visual promosi produk Qyokazu edisi 2.'
       },
       {
@@ -1661,12 +1661,12 @@ const PROJECTS = [
       },
       {
         name: 'Elvorindo — Creative Visual Art 1',
-        img: 'assets/elvorindo-graphic-design/ChatGPT Image Jun 11, 2026, 10_49_16 AM.png',
+        img: 'assets/elvorindo-graphic-design/ChatGPT Image Jun 11, 2026, 10_49_16 AM.webp',
         desc: 'Desain grafis ilustrasi visual art produk Elvorindo.'
       },
       {
         name: 'Elvorindo — Creative Visual Art 2',
-        img: 'assets/elvorindo-graphic-design/ChatGPT Image Jun 11, 2026, 11_42_33 AM.png',
+        img: 'assets/elvorindo-graphic-design/ChatGPT Image Jun 11, 2026, 11_42_33 AM.webp',
         desc: 'Karya seni grafis visual promosi branding Elvorindo.'
       },
       {
@@ -1681,12 +1681,12 @@ const PROJECTS = [
       },
       {
         name: 'Elvorindo — Poster Qyokazu Rasio 4:3',
-        img: 'assets/elvorindo-graphic-design/Poster Qyokazu 4.3 (2).png',
+        img: 'assets/elvorindo-graphic-design/Poster Qyokazu 4.3 (2).webp',
         desc: 'Poster desain promosi Qyokazu rasio 4:3.'
       },
       {
         name: 'Elvorindo — Poster Qyokazu Rasio 9:16',
-        img: 'assets/elvorindo-graphic-design/Poster Qyokazu 9.16.png',
+        img: 'assets/elvorindo-graphic-design/Poster Qyokazu 9.16.webp',
         desc: 'Poster desain promosi Qyokazu rasio vertikal 9:16.'
       },
       {
@@ -1703,7 +1703,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'PT. Howell Niaga Indonesia',
     metric: '9 Aset Desain',
-    thumbnail: 'assets/howell/12.png',
+    thumbnail: 'assets/howell/12.webp',
     shortDesc: 'Folder Desain Grafis PT. Howell Niaga Indonesia — Corporate Branding, B2B Catalogs, Product Flyers & Commercial Banners.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk PT. Howell Niaga Indonesia. Di dalamnya berisi 9 aset desain promosi produk industri, catalog banners, flyer spesifikasi teknik, dan poster komersial.',
     challenge: 'Menyusun katalog dan materi visual B2B perdagangan teknik dengan tingkat kejelasan produk tinggi.',
@@ -1717,51 +1717,51 @@ const PROJECTS = [
       'Illustrator',
       'CorelDRAW'
     ],
-    embedVideo: 'assets/howell/12.png',
+    embedVideo: 'assets/howell/12.webp',
     items: [
       {
         name: 'Howell — Product Catalog Banner 12',
-        img: 'assets/howell/12.png',
+        img: 'assets/howell/12.webp',
         desc: 'Desain banner katalog produk komersial PT. Howell Niaga Indonesia.'
       },
       {
         name: 'Howell — Corporate Identity Art 13',
-        img: 'assets/howell/13.png',
+        img: 'assets/howell/13.webp',
         desc: 'Desain materi publikasi korporat & profil bisnis Howell.'
       },
       {
         name: 'Howell — Commercial Promo Poster 22',
-        img: 'assets/howell/22.png',
+        img: 'assets/howell/22.webp',
         desc: 'Desain poster promosi penjualan produk teknik Howell.'
       },
       {
         name: 'Howell — Product Specification Flyer 35',
-        img: 'assets/howell/35.png',
+        img: 'assets/howell/35.webp',
         desc: 'Desain flyer lembar spesifikasi & keunggulan produk.'
       },
       {
         name: 'Howell — Trade & B2B Banner 38',
-        img: 'assets/howell/38.png',
+        img: 'assets/howell/38.webp',
         desc: 'Desain banner promosi perdagangan B2B Howell.'
       },
       {
         name: 'Howell — Social Feeds Design 57',
-        img: 'assets/howell/57.png',
+        img: 'assets/howell/57.webp',
         desc: 'Desain feed media sosial & pengumuman resmi.'
       },
       {
         name: 'Howell — Corporate Brochure Art 6',
-        img: 'assets/howell/6.png',
+        img: 'assets/howell/6.webp',
         desc: 'Desain materi brosur & informasi perusahaan.'
       },
       {
         name: 'Howell — Marketplace Promotional Design 62',
-        img: 'assets/howell/62.png',
+        img: 'assets/howell/62.webp',
         desc: 'Desain banner e-commerce & marketplace online.'
       },
       {
         name: 'Howell — Commercial Greeting Poster 7',
-        img: 'assets/howell/7.png',
+        img: 'assets/howell/7.webp',
         desc: 'Desain poster ucapan komersial & acara perusahaan.'
       }
     ]
@@ -1773,7 +1773,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Lamis Resto',
     metric: '3 Aset Desain',
-    thumbnail: 'assets/lamis-resto/1.png',
+    thumbnail: 'assets/lamis-resto/1.webp',
     shortDesc: 'Folder Desain Grafis Lamis Resto — Menu Design, Promotional Posters, Social Media Feeds & Culinary Banners.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Lamis Resto. Mencakup desain poster menu spesial, materi promosi F&B, dan banner media sosial.',
     challenge: 'Menyajikan menu kuliner dan promo restoran secara visual menggugah selera audiens.',
@@ -1786,21 +1786,21 @@ const PROJECTS = [
       'Photoshop',
       'Illustrator'
     ],
-    embedVideo: 'assets/lamis-resto/1.png',
+    embedVideo: 'assets/lamis-resto/1.webp',
     items: [
       {
         name: 'Lamis Resto — Menu & Culinary Promo 1',
-        img: 'assets/lamis-resto/1.png',
+        img: 'assets/lamis-resto/1.webp',
         desc: 'Desain poster promosi menu spesial & culinary promo Lamis Resto.'
       },
       {
         name: 'Lamis Resto — Culinary Special Poster 2',
-        img: 'assets/lamis-resto/2.png',
+        img: 'assets/lamis-resto/2.webp',
         desc: 'Desain poster promosi hidangan andalan Lamis Resto.'
       },
       {
         name: 'Lamis Resto — Social Media Feeds 3',
-        img: 'assets/lamis-resto/3.png',
+        img: 'assets/lamis-resto/3.webp',
         desc: 'Desain banner feeds media sosial & materi cetak Lamis Resto.'
       }
     ]
@@ -1812,7 +1812,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Juice United',
     metric: '12 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/juice-united/1 Juni.png',
+    thumbnail: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
     shortDesc: 'Folder Desain Grafis Juice United — 12 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Juice United dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 12 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Juice United yang konsisten dan menarik.',
@@ -1827,11 +1827,11 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/juice-united/1 Juni.png',
+    embedVideo: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
     items: [
       {
         name: 'Juice United — Visual Art 1',
-        img: 'assets/andrey-graphic-design/juice-united/1 Juni.png',
+        img: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
         desc: 'Desain visual art & materi promosi 1 Juni.png.'
       },
       {
@@ -1841,17 +1841,17 @@ const PROJECTS = [
       },
       {
         name: 'Juice United — Visual Art 3',
-        img: 'assets/andrey-graphic-design/juice-united/12.png',
+        img: 'assets/andrey-graphic-design/juice-united/12.webp',
         desc: 'Desain visual art & materi promosi 12.png.'
       },
       {
         name: 'Juice United — Visual Art 4',
-        img: 'assets/andrey-graphic-design/juice-united/13 Juni.png',
+        img: 'assets/andrey-graphic-design/juice-united/13 Juni.webp',
         desc: 'Desain visual art & materi promosi 13 Juni.png.'
       },
       {
         name: 'Juice United — Visual Art 5',
-        img: 'assets/andrey-graphic-design/juice-united/13.png',
+        img: 'assets/andrey-graphic-design/juice-united/13.webp',
         desc: 'Desain visual art & materi promosi 13.png.'
       },
       {
@@ -1861,12 +1861,12 @@ const PROJECTS = [
       },
       {
         name: 'Juice United — Visual Art 7',
-        img: 'assets/andrey-graphic-design/juice-united/19 Juni.png',
+        img: 'assets/andrey-graphic-design/juice-united/19 Juni.webp',
         desc: 'Desain visual art & materi promosi 19 Juni.png.'
       },
       {
         name: 'Juice United — Visual Art 8',
-        img: 'assets/andrey-graphic-design/juice-united/21 Juni.png',
+        img: 'assets/andrey-graphic-design/juice-united/21 Juni.webp',
         desc: 'Desain visual art & materi promosi 21 Juni.png.'
       },
       {
@@ -1876,7 +1876,7 @@ const PROJECTS = [
       },
       {
         name: 'Juice United — Visual Art 10',
-        img: 'assets/andrey-graphic-design/juice-united/5 Juni (2).png',
+        img: 'assets/andrey-graphic-design/juice-united/5 Juni (2).webp',
         desc: 'Desain visual art & materi promosi 5 Juni (2).png.'
       },
       {
@@ -1886,7 +1886,7 @@ const PROJECTS = [
       },
       {
         name: 'Juice United — Visual Art 12',
-        img: 'assets/andrey-graphic-design/juice-united/9 Juni.png',
+        img: 'assets/andrey-graphic-design/juice-united/9 Juni.webp',
         desc: 'Desain visual art & materi promosi 9 Juni.png.'
       }
     ]
@@ -1898,7 +1898,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Kalceri Cafe',
     metric: '16 Aset Desain Grafis',
-    thumbnail: 'assets/kalceri-cafe/1.png',
+    thumbnail: 'assets/kalceri-cafe/1.webp',
     shortDesc: 'Folder Desain Grafis Kalceri Cafe — 16 Aset Menu & Visual Promosi Kuliner.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Kalceri Cafe dari folder Graphic Design/ANDREY DESIGN GRAPHIC/Kalceri Café Menu & Promotional Visuals. Berisi 16 aset desain menu cafe, promo visual kuliner, dan banner promosi media sosial.',
     challenge: 'Menciptakan identitas visual menu dan materi promosi Kalceri Cafe yang menarik selera dan estetik.',
@@ -1913,86 +1913,86 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/kalceri-cafe/1.png',
+    embedVideo: 'assets/kalceri-cafe/1.webp',
     items: [
       {
         name: 'Kalceri Cafe — Promo Visual 1 Juni Part 2',
-        img: 'assets/kalceri-cafe/1.png',
+        img: 'assets/kalceri-cafe/1.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 1 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 1 Juni',
-        img: 'assets/kalceri-cafe/2.png',
+        img: 'assets/kalceri-cafe/2.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 1 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 10 Juni Part 2',
-        img: 'assets/kalceri-cafe/3.png',
+        img: 'assets/kalceri-cafe/3.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 10 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 10 Juni',
-        img: 'assets/kalceri-cafe/4.png',
+        img: 'assets/kalceri-cafe/4.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 10 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 10',
-        img: 'assets/kalceri-cafe/5.png',
+        img: 'assets/kalceri-cafe/5.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 10.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 13 Juni Part 2',
-        img: 'assets/kalceri-cafe/6.png',
+        img: 'assets/kalceri-cafe/6.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 13 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 13 Juni',
-        img: 'assets/kalceri-cafe/7.png',
+        img: 'assets/kalceri-cafe/7.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 13 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 16 Juni Part 2',
-        img: 'assets/kalceri-cafe/8.png',
+        img: 'assets/kalceri-cafe/8.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 16 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 16 Juni',
-        img: 'assets/kalceri-cafe/9.png',
+        img: 'assets/kalceri-cafe/9.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 16 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 19 Juni Part 2',
-        img: 'assets/kalceri-cafe/10.png',
+        img: 'assets/kalceri-cafe/10.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 19 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 19 Juni',
-        img: 'assets/kalceri-cafe/11.png',
+        img: 'assets/kalceri-cafe/11.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 19 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 2',
-        img: 'assets/kalceri-cafe/12.png',
+        img: 'assets/kalceri-cafe/12.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 4 Juni Part 2',
-        img: 'assets/kalceri-cafe/13.png',
+        img: 'assets/kalceri-cafe/13.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 4 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 4 Juni',
-        img: 'assets/kalceri-cafe/14.png',
+        img: 'assets/kalceri-cafe/14.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 4 Juni.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 7 Juni Part 2',
-        img: 'assets/kalceri-cafe/15.png',
+        img: 'assets/kalceri-cafe/15.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 7 Juni Part 2.'
       },
       {
         name: 'Kalceri Cafe — Promo Visual 7 Juni',
-        img: 'assets/kalceri-cafe/16.png',
+        img: 'assets/kalceri-cafe/16.webp',
         desc: 'Desain visual art & materi promosi Kalceri Cafe 7 Juni.'
       }
     ]
@@ -2004,7 +2004,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Lamis Resto',
     metric: '9 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/lamis-resto/1.png',
+    thumbnail: 'assets/andrey-graphic-design/lamis-resto/1.webp',
     shortDesc: 'Folder Desain Grafis Lamis Resto — 9 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Lamis Resto dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 9 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Lamis Resto yang konsisten dan menarik.',
@@ -2019,51 +2019,51 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/lamis-resto/1.png',
+    embedVideo: 'assets/andrey-graphic-design/lamis-resto/1.webp',
     items: [
       {
         name: 'Lamis Resto — Visual Art 1',
-        img: 'assets/andrey-graphic-design/lamis-resto/1.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/1.webp',
         desc: 'Desain visual art & materi promosi 1.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 2',
-        img: 'assets/andrey-graphic-design/lamis-resto/10.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/10.webp',
         desc: 'Desain visual art & materi promosi 10.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 3',
-        img: 'assets/andrey-graphic-design/lamis-resto/16.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/16.webp',
         desc: 'Desain visual art & materi promosi 16.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 4',
-        img: 'assets/andrey-graphic-design/lamis-resto/2.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/2.webp',
         desc: 'Desain visual art & materi promosi 2.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 5',
-        img: 'assets/andrey-graphic-design/lamis-resto/3.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/3.webp',
         desc: 'Desain visual art & materi promosi 3.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 6',
-        img: 'assets/andrey-graphic-design/lamis-resto/7.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/7.webp',
         desc: 'Desain visual art & materi promosi 7.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 7',
-        img: 'assets/andrey-graphic-design/lamis-resto/8.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/8.webp',
         desc: 'Desain visual art & materi promosi 8.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 8',
-        img: 'assets/andrey-graphic-design/lamis-resto/9.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/9.webp',
         desc: 'Desain visual art & materi promosi 9.png.'
       },
       {
         name: 'Lamis Resto — Visual Art 9',
-        img: 'assets/andrey-graphic-design/lamis-resto/Carousel1.png',
+        img: 'assets/andrey-graphic-design/lamis-resto/Carousel1.webp',
         desc: 'Desain visual art & materi promosi Carousel1.png.'
       }
     ]
@@ -2171,7 +2171,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Mirini Skincare',
     metric: '2 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/mirini-skincare/5.png',
+    thumbnail: 'assets/andrey-graphic-design/mirini-skincare/5.webp',
     shortDesc: 'Folder Desain Grafis Mirini Skincare — 2 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Mirini Skincare dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 2 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Mirini Skincare yang konsisten dan menarik.',
@@ -2186,16 +2186,16 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/mirini-skincare/5.png',
+    embedVideo: 'assets/andrey-graphic-design/mirini-skincare/5.webp',
     items: [
       {
         name: 'Mirini Skincare — Visual Art 1',
-        img: 'assets/andrey-graphic-design/mirini-skincare/5.png',
+        img: 'assets/andrey-graphic-design/mirini-skincare/5.webp',
         desc: 'Desain visual art & materi promosi 5.png.'
       },
       {
         name: 'Mirini Skincare — Visual Art 2',
-        img: 'assets/andrey-graphic-design/mirini-skincare/6.png',
+        img: 'assets/andrey-graphic-design/mirini-skincare/6.webp',
         desc: 'Desain visual art & materi promosi 6.png.'
       }
     ]
@@ -2207,7 +2207,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Onlymenjewellers',
     metric: '16 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/onlymenjewellers/23.png',
+    thumbnail: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
     shortDesc: 'Folder Desain Grafis Onlymenjewellers — 16 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Onlymenjewellers dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 16 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Onlymenjewellers yang konsisten dan menarik.',
@@ -2222,16 +2222,16 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/onlymenjewellers/23.png',
+    embedVideo: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
     items: [
       {
         name: 'Onlymenjewellers — Visual Art 1',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/23.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
         desc: 'Desain visual art & materi promosi 23.png.'
       },
       {
         name: 'Onlymenjewellers — Visual Art 2',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.1.1.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/25.1.1.webp',
         desc: 'Desain visual art & materi promosi 25.1.1.png.'
       },
       {
@@ -2271,7 +2271,7 @@ const PROJECTS = [
       },
       {
         name: 'Onlymenjewellers — Visual Art 10',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.2.1.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/26.2.1.webp',
         desc: 'Desain visual art & materi promosi 26.2.1.png.'
       },
       {
@@ -2286,12 +2286,12 @@ const PROJECTS = [
       },
       {
         name: 'Onlymenjewellers — Visual Art 13',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.1.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.1.webp',
         desc: 'Desain visual art & materi promosi 26.3.1.png.'
       },
       {
         name: 'Onlymenjewellers — Visual Art 14',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.2.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.2.webp',
         desc: 'Desain visual art & materi promosi 26.3.2.png.'
       },
       {
@@ -2301,7 +2301,7 @@ const PROJECTS = [
       },
       {
         name: 'Onlymenjewellers — Visual Art 16',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.4.png',
+        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.4.webp',
         desc: 'Desain visual art & materi promosi 26.3.4.png.'
       }
     ]
@@ -2313,7 +2313,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Saren Indah Bali',
     metric: '7 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/saren-indah-bali/2.png',
+    thumbnail: 'assets/andrey-graphic-design/saren-indah-bali/2.webp',
     shortDesc: 'Folder Desain Grafis Saren Indah Bali — 7 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk Saren Indah Bali dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 7 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Saren Indah Bali yang konsisten dan menarik.',
@@ -2328,41 +2328,41 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/saren-indah-bali/2.png',
+    embedVideo: 'assets/andrey-graphic-design/saren-indah-bali/2.webp',
     items: [
       {
         name: 'Saren Indah Bali — Visual Art 1',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/2.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/2.webp',
         desc: 'Desain visual art & materi promosi 2.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 2',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/3.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/3.webp',
         desc: 'Desain visual art & materi promosi 3.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 3',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/4.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/4.webp',
         desc: 'Desain visual art & materi promosi 4.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 4',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/5.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/5.webp',
         desc: 'Desain visual art & materi promosi 5.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 5',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/6.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/6.webp',
         desc: 'Desain visual art & materi promosi 6.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 6',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/7.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/7.webp',
         desc: 'Desain visual art & materi promosi 7.png.'
       },
       {
         name: 'Saren Indah Bali — Visual Art 7',
-        img: 'assets/andrey-graphic-design/saren-indah-bali/8.png',
+        img: 'assets/andrey-graphic-design/saren-indah-bali/8.webp',
         desc: 'Desain visual art & materi promosi 8.png.'
       }
     ]
@@ -2374,7 +2374,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'UOB Bank',
     metric: '7 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/uob-bank/1.png',
+    thumbnail: 'assets/andrey-graphic-design/uob-bank/1.webp',
     shortDesc: 'Folder Desain Grafis UOB Bank — 7 Aset Visual & Creative Design.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk UOB Bank dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 7 aset desain visual art, banner promosi, dan materi media sosial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran UOB Bank yang konsisten dan menarik.',
@@ -2389,31 +2389,31 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/uob-bank/1.png',
+    embedVideo: 'assets/andrey-graphic-design/uob-bank/1.webp',
     items: [
       {
         name: 'UOB Bank — Visual Art 1',
-        img: 'assets/andrey-graphic-design/uob-bank/1.png',
+        img: 'assets/andrey-graphic-design/uob-bank/1.webp',
         desc: 'Desain visual art & materi promosi 1.png.'
       },
       {
         name: 'UOB Bank — Visual Art 2',
-        img: 'assets/andrey-graphic-design/uob-bank/2.png',
+        img: 'assets/andrey-graphic-design/uob-bank/2.webp',
         desc: 'Desain visual art & materi promosi 2.png.'
       },
       {
         name: 'UOB Bank — Visual Art 3',
-        img: 'assets/andrey-graphic-design/uob-bank/3.png',
+        img: 'assets/andrey-graphic-design/uob-bank/3.webp',
         desc: 'Desain visual art & materi promosi 3.png.'
       },
       {
         name: 'UOB Bank — Visual Art 4',
-        img: 'assets/andrey-graphic-design/uob-bank/4.png',
+        img: 'assets/andrey-graphic-design/uob-bank/4.webp',
         desc: 'Desain visual art & materi promosi 4.png.'
       },
       {
         name: 'UOB Bank — Visual Art 5',
-        img: 'assets/andrey-graphic-design/uob-bank/5.png',
+        img: 'assets/andrey-graphic-design/uob-bank/5.webp',
         desc: 'Desain visual art & materi promosi 5.png.'
       },
       {
@@ -2423,7 +2423,7 @@ const PROJECTS = [
       },
       {
         name: 'UOB Bank — Visual Art 7',
-        img: 'assets/andrey-graphic-design/uob-bank/7.png',
+        img: 'assets/andrey-graphic-design/uob-bank/7.webp',
         desc: 'Desain visual art & materi promosi 7.png.'
       }
     ]
@@ -2709,7 +2709,7 @@ const PROJECTS = [
     categoryName: 'Video Editing',
     client: 'andreydigital.id',
     metric: '5 Video Commercial • Bunny Stream',
-    thumbnail: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+    thumbnail: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
     shortDesc: 'Folder Video Editing Make Money with Digital Product Video Ads — 5 Seri Iklan Video Edukasi & Konversi via Bunny Stream CDN.',
     fullDesc: 'Folder koleksi resmi Video Editing untuk Make Money with Digital Product Video Ads andreydigital.id yang terhubung langsung ke Bunny Stream CDN. Menampilkan 5 video iklan komersial berkonversi tinggi dengan hook dinamis, visual editing ritmis, dan call-to-action tegas.',
     challenge: 'Membuat 5 variasi video iklan komersial produk digital dengan retensi tinggi pada 3 detik pertama untuk memaksimalkan ROAS campaign.',
@@ -2731,31 +2731,31 @@ const PROJECTS = [
     items: [
       {
         name: 'Bongkar Rahasia Nambah 3 JUTA Per Minggu.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         video: 'https://iframe.mediadelivery.net/embed/756896/dc1f31c5-e84d-4d4c-9360-3d8e130a411e',
         desc: 'Bongkar Rahasia Nambah 3 JUTA Per Minggu.mp4 — Video iklan komersial konversi tinggi.'
       },
       {
         name: 'BONGKAR STRATEGI HASILKAN JUTAAN RUPIAH PER MINGGU.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         video: 'https://iframe.mediadelivery.net/embed/756896/56331c85-d576-4f7e-98ba-7fb748cf660b',
         desc: 'BONGKAR STRATEGI HASILKAN JUTAAN RUPIAH PER MINGGU.mp4 — Video promosi strategi produk digital.'
       },
       {
         name: 'Monetisasi Skill Jadi Cuan dari Produk Digital.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         video: 'https://iframe.mediadelivery.net/embed/756896/38bedd3e-61ff-4faa-9f04-8d1c8f7ce060',
         desc: 'Monetisasi Skill Jadi Cuan dari Produk Digital.mp4 — Video edukasi monetisasi keahlian.'
       },
       {
         name: 'MMDP Video Ads 3 CP 3.mov',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         video: 'https://iframe.mediadelivery.net/embed/756896/15a0c8db-7e01-455f-ac31-c98214e48d9c',
         desc: 'MMDP Video Ads 3 CP 3.mov — Copywriting visual & dynamic pacing.'
       },
       {
         name: 'MMDP Video Ads 4 CP 6.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         video: 'https://iframe.mediadelivery.net/embed/756896/0b8dcc66-12de-4365-9df8-2c5d29f4dbd7',
         desc: 'MMDP Video Ads 4 CP 6.mp4 — Fast-paced kinetic typography & strong call-to-action.'
       }
@@ -2971,7 +2971,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'Aussie Sawit',
     metric: '6 Aset AI Visual & Carousel',
-    thumbnail: 'assets/aussie-sawit/1. 1.1 - Salin.png',
+    thumbnail: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
     shortDesc: 'Folder AI Design Aussie Sawit — Generative AI Visuals, Single Image & Carousel Posts, Social Media Feeds & Promotional Art.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Aussie Sawit dari folder Aussie Sawit Single Image & Carousel. Di dalamnya berisi 6 aset desain AI visual art & carousel Instagram ber-CTR tinggi.',
     challenge: 'Menyajikan komunikasi visual edukasi & promosi industri perkebunan kelapa sawit secara estetik dan modern menggunakan AI.',
@@ -2986,36 +2986,36 @@ const PROJECTS = [
       'Photoshop',
       'Canva'
     ],
-    embedVideo: 'assets/aussie-sawit/1. 1.1 - Salin.png',
+    embedVideo: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
     items: [
       {
         name: 'Aussie Sawit — Single Image & Carousel Art 1',
-        img: 'assets/aussie-sawit/1. 1.1 - Salin.png',
+        img: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
         desc: 'Desain poster utama Single Image / Cover Carousel Aussie Sawit.'
       },
       {
         name: 'Aussie Sawit — Promotional Visual Concept 2',
-        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 10, 2026, 08_00_19 PM - Salin.png',
+        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 10, 2026, 08_00_19 PM - Salin.webp',
         desc: 'Desain visual promosi & edukasi industri kelapa sawit.'
       },
       {
         name: 'Aussie Sawit — Educational Carousel Slide 3',
-        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 23, 2026, 07_49_43 PM.png',
+        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 23, 2026, 07_49_43 PM.webp',
         desc: 'Desain slide carousel postingan media sosial Aussie Sawit.'
       },
       {
         name: 'Aussie Sawit — Branding Visual Art 4',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 24, 2026, 08_32_26 PM.png',
+        img: 'assets/aussie-sawit/ChatGPT Image Jul 24, 2026, 08_32_26 PM.webp',
         desc: 'Karya seni grafis visual branding Aussie Sawit.'
       },
       {
         name: 'Aussie Sawit — Social Feeds Art 5',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_32_59 PM.png',
+        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_32_59 PM.webp',
         desc: 'Desain feed postingan media sosial & promosi.'
       },
       {
         name: 'Aussie Sawit — Creative Carousel Slide 6',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_50_57 PM.png',
+        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_50_57 PM.webp',
         desc: 'Desain slide informasi & penutup carousel Aussie Sawit.'
       }
     ]
@@ -3027,7 +3027,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'Belayang Food Bali',
     metric: '3 Aset AI Visual',
-    thumbnail: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.png',
+    thumbnail: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.webp',
     shortDesc: 'Folder AI Design Belayang Food Bali — Generative Culinary AI Artwork, ChatGPT Image Design & Culinary Branding.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Belayang Food Bali. Berisi 3 aset gambar generasi ChatGPT & AI visual art untuk branding & pemasaran produk kuliner Bali.',
     challenge: 'Membuat visualisasi hidangan & branding kuliner Bali bernuansa menggiurkan dengan AI tanpa melakukan sesi foto fisik.',
@@ -3041,21 +3041,21 @@ const PROJECTS = [
       'Leonardo AI',
       'Photoshop'
     ],
-    embedVideo: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.png',
+    embedVideo: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.webp',
     items: [
       {
         name: 'Belayang Food Bali — Culinary AI Concept 1',
-        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.png',
+        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.24.webp',
         desc: 'Desain visual AI Culinary Art Belayang Food Bali.'
       },
       {
         name: 'Belayang Food Bali — Culinary AI Concept 2',
-        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.37.png',
+        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 20.30.37.webp',
         desc: 'Desain branding visual & hidangan khas Bali buatan AI.'
       },
       {
         name: 'Belayang Food Bali — Culinary AI Concept 3',
-        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 21.05.34.png',
+        img: 'assets/belayang-food-bali/ChatGPT Image 14 Jul 2026, 21.05.34.webp',
         desc: 'Visualisasi estetis produk kuliner Belayang Food Bali.'
       }
     ]
@@ -3067,7 +3067,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'Bhakti Utama Foundation',
     metric: '6 Aset AI Visual',
-    thumbnail: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.png',
+    thumbnail: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.webp',
     shortDesc: 'Folder AI Design Bhakti Utama Foundation — Generative Institutional AI Visuals, Humanitarian Digital Art & Campaign Artwork.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Bhakti Utama Foundation dari folder Bhakti Utama Foundation. Di dalamnya berisi 6 aset desain visual art karya AI (ChatGPT & prompt engineering) untuk kampanye sosial, kemanusiaan, dan publikasi yayasan.',
     challenge: 'Menciptakan visualisasi pesan sosial & kemanusiaan berestetika tinggi yang menggugah empati publik melalui teknologi AI.',
@@ -3081,36 +3081,36 @@ const PROJECTS = [
       'Leonardo AI',
       'Photoshop'
     ],
-    embedVideo: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.png',
+    embedVideo: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.webp',
     items: [
       {
         name: 'Bhakti Utama Foundation — AI Artwork 1',
-        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.41.webp',
         desc: 'Desain visual AI Digital Art utama Bhakti Utama Foundation.'
       },
       {
         name: 'Bhakti Utama Foundation — AI Artwork 2',
-        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.53.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.53.webp',
         desc: 'Desain visual kampanye sosial & kemanusiaan buatan AI.'
       },
       {
         name: 'Bhakti Utama Foundation — AI Artwork 3',
-        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.58.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.17.58.webp',
         desc: 'Karya seni digital AI publikasi yayasan Bhakti Utama.'
       },
       {
         name: 'Bhakti Utama Foundation — AI Artwork 4',
-        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.18.44.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 10 Jul 2026, 22.18.44.webp',
         desc: 'Visualisasi artistik program pengabdian masyarakat.'
       },
       {
         name: 'Bhakti Utama Foundation — AI Artwork 5',
-        img: 'assets/bhakti-utama/ChatGPT Image 9 Jul 2026, 22.08.23.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 9 Jul 2026, 22.08.23.webp',
         desc: 'Desain poster digital art AI bertema kebaikan sosial.'
       },
       {
         name: 'Bhakti Utama Foundation — AI Artwork 6',
-        img: 'assets/bhakti-utama/ChatGPT Image 9 Jul 2026, 22.28.16.png',
+        img: 'assets/bhakti-utama/ChatGPT Image 9 Jul 2026, 22.28.16.webp',
         desc: 'Visualisasi edukatif & inspiratif Bhakti Utama Foundation.'
       }
     ]
@@ -3122,7 +3122,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'Rio Ramadhan',
     metric: '3 Aset AI Visual',
-    thumbnail: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.png',
+    thumbnail: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.webp',
     shortDesc: 'Folder AI Design Freelancer E-Course with Rio Ramadhan — Generative Educational AI Artwork, Branding & Digital Art.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Freelancer E-Course with Rio Ramadhan. Berisi 3 aset desain visual art karya AI (ChatGPT & prompt engineering) untuk branding kelas e-course, poster promosi, dan materi edukasi digital.',
     challenge: 'Menciptakan identitas visual e-course edukasi freelancing yang profesional, modern, dan menarik minat calon peserta.',
@@ -3137,21 +3137,21 @@ const PROJECTS = [
       'Photoshop',
       'Canva'
     ],
-    embedVideo: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.png',
+    embedVideo: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.webp',
     items: [
       {
         name: 'Freelancer E-Course — AI Visual Art 1',
-        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.png',
+        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.webp',
         desc: 'Desain visual AI Digital Art utama Freelancer E-Course dengan Rio Ramadhan.'
       },
       {
         name: 'Freelancer E-Course — AI Visual Art 2',
-        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.53.49.png',
+        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.53.49.webp',
         desc: 'Desain poster promosi & branding modul e-course buatan AI.'
       },
       {
         name: 'Freelancer E-Course — AI Visual Art 3',
-        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.54.43.png',
+        img: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.54.43.webp',
         desc: 'Visualisasi estetis materi edukasi digital freelancing.'
       }
     ]
@@ -3163,7 +3163,7 @@ const PROJECTS = [
     categoryName: 'AI Visual Design',
     client: 'PT. Howell Niaga Indonesia',
     metric: '12 Aset AI Visual & Banners',
-    thumbnail: 'assets/howell-flash-sale/1.png',
+    thumbnail: 'assets/howell-flash-sale/1.webp',
     shortDesc: 'Folder AI Design Howell Flash Sale — Generative Commercial AI Artwork, E-Commerce Banners & Flash Sale Visuals.',
     fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Howell Flash Sale dari folder Howell Flash Sale. Di dalamnya berisi 12 aset desain banner promosi Flash Sale & karya AI visual art (ChatGPT & Midjourney/Leonardo) berkonversi tinggi untuk PT. Howell Niaga Indonesia.',
     challenge: 'Merancang aset visual kampanye Flash Sale yang mencolok, dinamis, dan bernuansa futuristik untuk meningkatkan angka penjualan e-commerce.',
@@ -3178,66 +3178,66 @@ const PROJECTS = [
       'Photoshop',
       'Illustrator'
     ],
-    embedVideo: 'assets/howell-flash-sale/1.png',
+    embedVideo: 'assets/howell-flash-sale/1.webp',
     items: [
       {
         name: 'Howell Flash Sale — Commercial Banner 1',
-        img: 'assets/howell-flash-sale/1.png',
+        img: 'assets/howell-flash-sale/1.webp',
         desc: 'Desain banner utama promo Howell Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — Promotional Visual 2',
-        img: 'assets/howell-flash-sale/2.png',
+        img: 'assets/howell-flash-sale/2.webp',
         desc: 'Desain visual promosi produk Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — E-Commerce Art 3',
-        img: 'assets/howell-flash-sale/3.png',
+        img: 'assets/howell-flash-sale/3.webp',
         desc: 'Aset banner e-commerce & marketplace online.'
       },
       {
         name: 'Howell Flash Sale — Product Feature 4',
-        img: 'assets/howell-flash-sale/4.png',
+        img: 'assets/howell-flash-sale/4.webp',
         desc: 'Desain fitur unggulan produk diskon Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — Social Feeds Art 5',
-        img: 'assets/howell-flash-sale/5.png',
+        img: 'assets/howell-flash-sale/5.webp',
         desc: 'Desain postingan feeds Instagram Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — Campaign Poster 6',
-        img: 'assets/howell-flash-sale/6.png',
+        img: 'assets/howell-flash-sale/6.webp',
         desc: 'Poster penutupan & pengumuman diskon Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 7',
-        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 10_54_29 AM.png',
+        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 10_54_29 AM.webp',
         desc: 'Desain visual buatan AI untuk baliho / banner Flash Sale.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 8',
-        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 10_55_47 AM.png',
+        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 10_55_47 AM.webp',
         desc: 'Karya seni AI visualisasi penawaran terbatas.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 9',
-        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 10_57_08 AM.png',
+        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 10_57_08 AM.webp',
         desc: 'Visualisasi estetis produk perkakas & teknik Howell.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 10',
-        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 11_14_36 AM.png',
+        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 11_14_36 AM.webp',
         desc: 'Desain visual promosi flash deal khusus.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 11',
-        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 11_19_39 AM.png',
+        img: 'assets/howell-flash-sale/ChatGPT Image Jul 25, 2026, 11_19_39 AM.webp',
         desc: 'Karya seni digital AI promo e-commerce Howell.'
       },
       {
         name: 'Howell Flash Sale — AI Concept Artwork 12',
-        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 11_19_41 AM.png',
+        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 11_19_41 AM.webp',
         desc: 'Aset visual branding penutup kampanye Howell Flash Sale.'
       }
     ]
@@ -3284,7 +3284,7 @@ const PROJECTS = [
     categoryName: 'Advertising',
     client: 'andreydigital.id',
     metric: '11 Aset Visual Ads & Landing Page',
-    thumbnail: 'assets/advertising-campaigns/andreydigital-make-money/10.png',
+    thumbnail: 'assets/advertising-campaigns/andreydigital-make-money/10.webp',
     shortDesc: 'Folder Advertising andreydigital.id — Digital Product Image Ads, E-Book Cover Design, Landing Page Visuals & Webinar Ads.',
     fullDesc: 'Folder koleksi resmi Advertising untuk andreydigital.id dari folder assets/ADVERTISING/ANDREY/andreydigital.id Make Money with Digital Product Image Ads. Berisi 11 aset desain visual periklanan produk digital, cover e-book blueprint marketing, materi webinar gratis, dan grafik landing page.',
     challenge: 'Meningkatkan CTR dan konversi penjualan kampanye periklanan andreydigital.id.',
@@ -3299,36 +3299,36 @@ const PROJECTS = [
       'Canva',
       'Premiere Pro'
     ],
-    embedVideo: 'assets/advertising-campaigns/andreydigital-make-money/10.png',
+    embedVideo: 'assets/advertising-campaigns/andreydigital-make-money/10.webp',
     items: [
       {
         name: 'andreydigital.id — Creative Ad 1',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/10.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/10.webp',
         desc: 'Desain visual iklan periklanan 10.png.'
       },
       {
         name: 'andreydigital.id — Creative Ad 2',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/11.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/11.webp',
         desc: 'Desain visual iklan periklanan 11.png.'
       },
       {
         name: 'andreydigital.id — Creative Ad 3',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/12.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/12.webp',
         desc: 'Desain visual iklan periklanan 12.png.'
       },
       {
         name: 'andreydigital.id — Creative Ad 4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/13.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/13.webp',
         desc: 'Desain visual iklan periklanan 13.png.'
       },
       {
         name: 'andreydigital.id — Creative Ad 5',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/8.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/8.webp',
         desc: 'Desain visual iklan periklanan 8.png.'
       },
       {
         name: 'andreydigital.id — Creative Ad 6',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/9.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/9.webp',
         desc: 'Desain visual iklan periklanan 9.png.'
       },
       {
@@ -3338,7 +3338,7 @@ const PROJECTS = [
       },
       {
         name: 'andreydigital.id — Creative Ad 8',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/KONTEN LANDING PAGE FREE WEBIANR.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/KONTEN LANDING PAGE FREE WEBIANR.webp',
         desc: 'Desain visual iklan periklanan KONTEN LANDING PAGE FREE WEBIANR.png.'
       },
       {
@@ -3353,7 +3353,7 @@ const PROJECTS = [
       },
       {
         name: 'andreydigital.id — Creative Ad 11',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.png',
+        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
         desc: 'Desain visual iklan periklanan MMDP Square.png.'
       }
     ]
@@ -3365,7 +3365,7 @@ const PROJECTS = [
     categoryName: 'Advertising',
     client: 'Aussie Sawit',
     metric: '6 Image Ad Creatives',
-    thumbnail: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.png',
+    thumbnail: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.webp',
     shortDesc: 'Folder Advertising Aussie Sawit — High-CTR Commercial Image Ads, Carousel Ad Banners & Promotional Visuals.',
     fullDesc: 'Folder koleksi resmi Advertising untuk Aussie Sawit dari folder assets/ADVERTISING/ANDREY/Aussie Sawit Image Ads. Di dalamnya berisi 6 aset desain visual iklan komersial ber-CTR tinggi untuk kampanye periklanan Meta & TikTok Ads.',
     challenge: 'Meningkatkan CTR dan konversi penjualan kampanye periklanan Aussie Sawit.',
@@ -3380,36 +3380,36 @@ const PROJECTS = [
       'Canva',
       'Premiere Pro'
     ],
-    embedVideo: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.png',
+    embedVideo: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.webp',
     items: [
       {
         name: 'Aussie Sawit — Creative Ad 1',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/1.2.webp',
         desc: 'Desain visual iklan periklanan 1.2.png.'
       },
       {
         name: 'Aussie Sawit — Creative Ad 2',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/2.2.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/2.2.webp',
         desc: 'Desain visual iklan periklanan 2.2.png.'
       },
       {
         name: 'Aussie Sawit — Creative Ad 3',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/3.1.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/3.1.webp',
         desc: 'Desain visual iklan periklanan 3.1.png.'
       },
       {
         name: 'Aussie Sawit — Creative Ad 4',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/4.1.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/4.1.webp',
         desc: 'Desain visual iklan periklanan 4.1.png.'
       },
       {
         name: 'Aussie Sawit — Creative Ad 5',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/5.2.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/5.2.webp',
         desc: 'Desain visual iklan periklanan 5.2.png.'
       },
       {
         name: 'Aussie Sawit — Creative Ad 6',
-        img: 'assets/advertising-campaigns/aussie-sawit-ads/6.2.png',
+        img: 'assets/advertising-campaigns/aussie-sawit-ads/6.2.webp',
         desc: 'Desain visual iklan periklanan 6.2.png.'
       }
     ]
@@ -3421,7 +3421,7 @@ const PROJECTS = [
     categoryName: 'Advertising',
     client: 'PT. Howell Niaga Indonesia',
     metric: '6 E-Commerce Ad Visuals',
-    thumbnail: 'assets/advertising-campaigns/howell-official-store/11.png',
+    thumbnail: 'assets/advertising-campaigns/howell-official-store/11.webp',
     shortDesc: 'Folder Advertising Howell Official Store — Portrait & Square E-Commerce Product Ads, Promotional Banners & Marketplace Art.',
     fullDesc: 'Folder koleksi resmi Advertising untuk PT. Howell Niaga Indonesia dari folder assets/ADVERTISING/ANDREY/Howell Official Store Image Ads. Berisi 6 aset iklan produk e-commerce rasio Portrait & Square.',
     challenge: 'Meningkatkan CTR dan konversi penjualan kampanye periklanan PT. Howell Niaga Indonesia.',
@@ -3436,36 +3436,36 @@ const PROJECTS = [
       'Canva',
       'Premiere Pro'
     ],
-    embedVideo: 'assets/advertising-campaigns/howell-official-store/11.png',
+    embedVideo: 'assets/advertising-campaigns/howell-official-store/11.webp',
     items: [
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 1',
-        img: 'assets/advertising-campaigns/howell-official-store/11.png',
+        img: 'assets/advertising-campaigns/howell-official-store/11.webp',
         desc: 'Desain visual iklan periklanan 11.png.'
       },
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 2',
-        img: 'assets/advertising-campaigns/howell-official-store/14.png',
+        img: 'assets/advertising-campaigns/howell-official-store/14.webp',
         desc: 'Desain visual iklan periklanan 14.png.'
       },
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 3',
-        img: 'assets/advertising-campaigns/howell-official-store/16.png',
+        img: 'assets/advertising-campaigns/howell-official-store/16.webp',
         desc: 'Desain visual iklan periklanan 16.png.'
       },
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 4',
-        img: 'assets/advertising-campaigns/howell-official-store/4.png',
+        img: 'assets/advertising-campaigns/howell-official-store/4.webp',
         desc: 'Desain visual iklan periklanan 4.png.'
       },
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 5',
-        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 10_57_08 AM.png',
+        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 10_57_08 AM.webp',
         desc: 'Desain visual iklan periklanan ChatGPT Image Jul 25, 2026, 10_57_08 AM.png.'
       },
       {
         name: 'PT. Howell Niaga Indonesia — Creative Ad 6',
-        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 11_19_41 AM.png',
+        img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 11_19_41 AM.webp',
         desc: 'Desain visual iklan periklanan ChatGPT Image Jul 25, 2026, 11_19_41 AM.png.'
       }
     ]
@@ -3503,13 +3503,13 @@ const PROJECTS = [
       },
       {
         name: 'Doa Bangsa TV — Channel Homepage & Liputan FKDB',
-        img: 'assets/Youtube/doa-bangsa-tv-cover.png',
+        img: 'assets/Youtube/doa-bangsa-tv-cover.webp',
         desc: 'Tampilan saluran resmi YouTube Doa Bangsa TV dengan 80.1 rb subscriber & 1,2 rb video.',
         url: 'https://www.youtube.com/@DoaBangsatv/videos'
       },
       {
         name: 'Program Liputan FKDB Doa Bangsa TV',
-        img: 'assets/fkdb-graphic-design/35.png',
+        img: 'assets/fkdb-graphic-design/35.webp',
         desc: 'Kumpulan program liputan & materi acara inspiratif Doa Bangsa TV.',
         url: 'https://www.youtube.com/@DoaBangsatv/videos'
       }
@@ -4949,6 +4949,7 @@ function initPortfolio() {
   function closeZoomModal() {
     if (!zoomModal) return;
     zoomModal.classList.remove('active');
+    if (zoomImg) zoomImg.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
     resetZoomState();
     const projectModal = document.getElementById('project-modal');
     if (!projectModal || !projectModal.classList.contains('active')) {
