@@ -1218,6 +1218,108 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'ai-design-bluesportswear',
+    title: 'Bluesportswear',
+    category: 'ai-visual',
+    categoryName: 'AI Visual Design',
+    client: 'Bluesportswear',
+    metric: '15 Aset AI Visual Fashion',
+    thumbnail: 'assets/ai-design-bluesportswear/7.jpg',
+    shortDesc: 'Folder AI Visual Design Bluesportswear — 15 Aset Fotografi Fashion Generatif AI, Outdoor Outerwear Lookbook & Editorial Campaign Visuals.',
+    fullDesc: 'Folder koleksi resmi AI Visual Design untuk Bluesportswear. Berisi 15 aset visual AI fashion editorial meliputi seri corduroy streetwear, jaket outdoor alam terbuka, knitwear musim dingin alpine Courchevel, dan lookbook kampanye media sosial Bluesportswear.',
+    challenge: 'Menghasilkan rangkaian foto kampanye fashion editorial beresolusi tinggi dengan konsistensi model, tekstur kain, dan atmosfer latar lokasi secara cepat tanpa sesi pemotretan konvensional.',
+    solution: 'Generasi visual fashion AI fotorealistik dengan kontrol detail material pakaian (korduroi, rajutan wol, jaket teknis outdoor) serta pencahayaan editorial alami.',
+    results: [
+      '15 Aset AI Visual Fashion Editorial Resmi Terintegrasi di Folder Bluesportswear',
+      'Konsistensi Karakter & Detail Pakaian Lintas Lokasi Kampanye',
+      'Digunakan untuk lookbook media sosial, katalog digital & materi iklan fashion'
+    ],
+    tools: [
+      'Nano Banana',
+      'Kling AI',
+      'ChatGPT',
+      'Photoshop'
+    ],
+    embedVideo: 'assets/ai-design-bluesportswear/7.jpg',
+    items: [
+      {
+        name: 'Bluesportswear — Corduroy Street Look 01',
+        img: 'assets/ai-design-bluesportswear/1.jpg',
+        desc: 'Visual AI fashion jaket korduroi bernuansa editorial klasik.'
+      },
+      {
+        name: 'Bluesportswear — Outdoor Mountain Trail 02',
+        img: 'assets/ai-design-bluesportswear/2.jpg',
+        desc: 'Visual AI lifestyle outerwear Bluesportswear di jalur pegunungan.'
+      },
+      {
+        name: 'Bluesportswear — Urban Cycling Lookbook 03',
+        img: 'assets/ai-design-bluesportswear/3.jpg',
+        desc: 'Visual AI fashion street style bersama sepeda kota bergaya Eropa.'
+      },
+      {
+        name: 'Bluesportswear — Alpine Trail Portrait 04',
+        img: 'assets/ai-design-bluesportswear/4.jpg',
+        desc: 'Potret visual AI outerwear outdoor dengan latar perbukitan alami.'
+      },
+      {
+        name: 'Bluesportswear — Knitwear Lounge Editorial 05',
+        img: 'assets/ai-design-bluesportswear/5.jpg',
+        desc: 'Visual AI detail tekstur knitwear navy zip-up Bluesportswear.'
+      },
+      {
+        name: 'Bluesportswear — Winter Travel Departure 06',
+        img: 'assets/ai-design-bluesportswear/6.jpg',
+        desc: 'Visual AI fashion winter travel dengan sweater rajut & koper.'
+      },
+      {
+        name: 'Bluesportswear — Gondola Ski Editorial 07',
+        img: 'assets/ai-design-bluesportswear/7.jpg',
+        desc: 'Visual AI kampanye utama Bluesportswear di kereta gantung pegunungan salju.'
+      },
+      {
+        name: 'Bluesportswear — Hooded Parka Portrait 08',
+        img: 'assets/ai-design-bluesportswear/8.jpg',
+        desc: 'Potret visual AI outerwear parka berkerudung krem dengan latar dinding kayu.'
+      },
+      {
+        name: 'Bluesportswear — Snowy Forest Knitwear 09',
+        img: 'assets/ai-design-bluesportswear/9.jpg',
+        desc: 'Visual AI winter look knitwear navy Bluesportswear di hutan bersalju.'
+      },
+      {
+        name: 'Bluesportswear — Layered Jacket Studio 10',
+        img: 'assets/ai-design-bluesportswear/10.jpg',
+        desc: 'Visual AI layering jaket krem & rajutan bergaris depan dinding kayu.'
+      },
+      {
+        name: 'Bluesportswear — Misty Highland Hooded Look 11',
+        img: 'assets/ai-design-bluesportswear/11.jpg',
+        desc: 'Potret close-up visual AI jaket hoodie tahan angin di dataran tinggi berkabut.'
+      },
+      {
+        name: 'Bluesportswear — Street Corduroy & Shades 12',
+        img: 'assets/ai-design-bluesportswear/12.jpg',
+        desc: 'Visual AI street style jaket korduroi cokelat dan kacamata hitam.'
+      },
+      {
+        name: 'Bluesportswear — Parisian Doorway Portrait 13',
+        img: 'assets/ai-design-bluesportswear/13.jpg',
+        desc: 'Potret visual AI setelan korduroi Bluesportswear di depan pintu klasik Eropa.'
+      },
+      {
+        name: 'Bluesportswear — Sidewalk Full Look 14',
+        img: 'assets/ai-design-bluesportswear/14.jpg',
+        desc: 'Visual AI full-body lookbook setelan korduroi kasual di jalanan kota.'
+      },
+      {
+        name: 'Bluesportswear — Editorial Close-Up 15',
+        img: 'assets/ai-design-bluesportswear/15.jpg',
+        desc: 'Potret close-up AI fashion streetwear Bluesportswear dengan kacamata hitam.'
+      }
+    ]
+  },
+  {
     id: 'advertising-saratoga-landing-page',
     title: 'Saratoga — Landing Page & Funnel Ads',
     category: 'ads',

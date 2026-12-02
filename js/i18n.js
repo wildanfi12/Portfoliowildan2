@@ -559,6 +559,16 @@
         'Used for YUN’TEA promotional media & visual branding'
       ]
     },
+    'ai-design-bluesportswear': {
+      shortDesc: '15 photorealistic AI fashion editorial visuals, outdoor outerwear lookbooks & seasonal campaigns.',
+      challenge: 'Producing high-resolution editorial fashion campaign photography with consistent model identity, fabric textures, and multi-location outdoor/winter atmospheres without a full studio shoot.',
+      solution: 'Crafted photorealistic AI fashion visuals maintaining garment fidelity across corduroy, knitwear, and technical outerwear with natural editorial lighting.',
+      results: [
+        '15 Official AI Fashion Editorial Visuals Integrated in the Bluesportswear Collection',
+        'Consistent Model & Garment Detail Across Diverse Campaign Settings',
+        'Used for social lookbooks, digital catalogs & fashion campaign creatives'
+      ]
+    },
     'advertising-saratoga-landing-page': {
       shortDesc: 'Product specification graphics, how-it-works visuals & high-conversion landing page ads.',
       challenge: 'Increasing CTR and sales conversion for Saratoga advertising campaigns.',
