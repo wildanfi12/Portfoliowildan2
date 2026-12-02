@@ -4915,7 +4915,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=4.15">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.0">
 </head>
 <body>
 
@@ -6118,7 +6118,23 @@
        ========================================================================== -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="collection-title" data-lenis-prevent>
     <div class="modal-content" data-lenis-prevent>
-      <button class="modal-close" id="modal-close" aria-label="Close Case Study">✕</button>
+      <header class="modal-topbar" id="modal-topbar">
+        <div class="modal-topbar-meta">
+          <span class="modal-topbar-kicker" id="modal-topbar-kicker"></span>
+          <h2 class="modal-project-title" id="collection-title"></h2>
+        </div>
+        <div class="modal-topbar-actions">
+          <span class="modal-item-counter" id="modal-item-counter" hidden>01 / 01</span>
+          <div class="modal-step-group" id="modal-step-group" hidden>
+            <button type="button" class="modal-step-btn" id="modal-prev-item" aria-label="Previous item"><span aria-hidden="true">‹</span></button>
+            <button type="button" class="modal-step-btn" id="modal-next-item" aria-label="Next item"><span aria-hidden="true">›</span></button>
+          </div>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close project viewer">
+            <span class="modal-close-text" data-i18n="navClose">Close</span>
+            <span class="modal-close-glyph" aria-hidden="true">✕</span>
+          </button>
+        </div>
+      </header>
       <div class="modal-body" id="modal-body-content" data-lenis-prevent>
         <!-- Content injected dynamically via portfolio.js -->
       </div>
@@ -6154,10 +6170,10 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.38"></script>
+  <script src="js/i18n.js?v=5.39"></script>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.39"></script>
+  <script src="js/portfolio.js?v=5.40"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js"></script>
@@ -6232,12 +6248,12 @@
 
     /* Handle wheel events on outer backdrop without hijacking native inner scrolling */
     const projectModal = document.getElementById('project-modal');
-    const projectContent = projectModal ? projectModal.querySelector('.modal-content') : null;
-    if (projectModal && projectContent) {
+    const projectScrollBody = document.getElementById('modal-body-content');
+    if (projectModal && projectScrollBody) {
       projectModal.addEventListener('wheel', (e) => {
         if (projectModal.classList.contains('active') && e.target === projectModal) {
           e.preventDefault();
-          projectContent.scrollBy({ top: e.deltaY, behavior: 'auto' });
+          projectScrollBody.scrollBy({ top: e.deltaY, behavior: 'auto' });
         }
       }, { passive: false });
     }

@@ -3710,6 +3710,12 @@ function initPortfolio() {
   const modalBackdrop = document.getElementById('project-modal');
   const modalClose = document.getElementById('modal-close');
   const modalBody = document.getElementById('modal-body-content');
+  const modalTopbarKicker = document.getElementById('modal-topbar-kicker');
+  const modalTopbarTitle = document.getElementById('collection-title');
+  const modalItemCounter = document.getElementById('modal-item-counter');
+  const modalStepGroup = document.getElementById('modal-step-group');
+  const modalPrevItem = document.getElementById('modal-prev-item');
+  const modalNextItem = document.getElementById('modal-next-item');
 
   if (!grid) return;
 
@@ -3723,9 +3729,13 @@ function initPortfolio() {
   let currentFilter = 'all';
   let modalVideoObserver = null;
   let currentModalProject = null;
+  let currentModalIndex = 0;
+  let currentModalIsVideo = false;
+  let lastFocusedBeforeModal = null;
 
   function uiText(key, fallback) {
-    return typeof window.getPortfolioUIText === 'function' ? window.getPortfolioUIText(key) : fallback;
+    const val = typeof window.getPortfolioUIText === 'function' ? window.getPortfolioUIText(key) : '';
+    return val || fallback;
   }
 
   function catLabel(p) {
@@ -3845,6 +3855,7 @@ function initPortfolio() {
       .replace(/\s*\(Library ID:[^)]+\)/gi, '')
       .replace(/\b(?:terhubung|terintegrasi|terkoneksi)(?:\s+langsung)?\s*(?:ke|dengan)?\s*(?=[.,]|$)/gi, '')
       .replace(/\bIntegrasi\s+(?:video\s+)?streaming\s*(?:berkecepatan tinggi)?\s*,?\s*/gi, '')
+      .replace(/\s*[—–]\s*/g, ': ')
       .replace(/\s+([,.])/g, '$1')
       .replace(/\s*[•|]\s*$/g, '')
       .replace(/\s{2,}/g, ' ')
@@ -4120,39 +4131,184 @@ function initPortfolio() {
   }, { passive: true });
 
 
+  function escapeHtmlAttr(str = '') {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
+  function isItemVideoMedia(item) {
+    if (!item) return false;
+    const media = item.video || item.img || '';
+    return Boolean(
+      item.video ||
+      /\.(?:mp4|mov|webm)(?:#|\?|$)/i.test(media) ||
+      media.includes('mediadelivery.net') ||
+      media.includes('bunny')
+    );
+  }
+
+  function cleanItemDesc(desc, fallback) {
+    const cleaned = cleanPortfolioCopy(desc || fallback || '')
+      .replace(/^[^:]+\.(?:mp4|mov|webm|jpe?g|png|webp)\s*:\s*/i, '')
+      .trim();
+    return cleaned;
+  }
+
+  function buildBunnyEmbedUrl(rawUrl, fallbackLibraryId, fallbackVideoId) {
+    let base = '';
+    if (rawUrl && (rawUrl.includes('iframe.mediadelivery.net') || rawUrl.includes('player.mediadelivery.net'))) {
+      base = rawUrl.replace('player.mediadelivery.net/play/', 'iframe.mediadelivery.net/embed/');
+    } else if (fallbackLibraryId && fallbackVideoId) {
+      base = `https://iframe.mediadelivery.net/embed/${fallbackLibraryId}/${fallbackVideoId}`;
+    }
+    if (!base) return '';
+    const sep = base.includes('?') ? '&' : '?';
+    return `${base}${sep}autoplay=true&loop=false&muted=false&preload=true`;
+  }
+
+  function findInitialItemIndex(project) {
+    if (!project || !Array.isArray(project.items) || project.items.length === 0) return 0;
+    const targetVideoId = project.bunnyVideoId || '';
+    const targetEmbed = project.embedVideo || '';
+    const targetThumb = project.thumbnail || '';
+    let idx = -1;
+    if (targetVideoId) {
+      idx = project.items.findIndex(it => it.video && it.video.includes(targetVideoId));
+    }
+    if (idx === -1 && targetEmbed) {
+      idx = project.items.findIndex(it => it.video === targetEmbed || it.img === targetEmbed);
+    }
+    if (idx === -1 && targetThumb) {
+      idx = project.items.findIndex(it => it.img === targetThumb);
+    }
+    return idx >= 0 ? idx : 0;
+  }
+
+  function applyVideoRatio(thumbSrc, frameEl, stageEl, queueListEl, defaultPortrait) {
+    if (!frameEl || !stageEl) return;
+    const setMode = (mode) => {
+      frameEl.classList.remove('ratio-portrait', 'ratio-square', 'ratio-landscape');
+      frameEl.classList.add('ratio-' + mode);
+      if (mode === 'landscape') {
+        stageEl.classList.add('is-landscape-stage');
+        if (queueListEl) queueListEl.classList.add('is-landscape-queue');
+      } else {
+        stageEl.classList.remove('is-landscape-stage');
+        if (queueListEl) queueListEl.classList.remove('is-landscape-queue');
+      }
+    };
+
+    setMode(defaultPortrait ? 'portrait' : 'landscape');
+    if (!thumbSrc || /\.(?:mp4|mov|webm)(?:#|\?|$)/i.test(thumbSrc)) return;
+
+    const probe = new Image();
+    probe.onload = () => {
+      if (!probe.naturalWidth || !probe.naturalHeight) return;
+      const ratio = probe.naturalHeight / probe.naturalWidth;
+      if (ratio > 1.18) setMode('portrait');
+      else if (ratio >= 0.85 && ratio <= 1.18) setMode('square');
+      else setMode('landscape');
+    };
+    probe.src = thumbSrc;
+  }
+
+  function updateTopbarCounter(index, total) {
+    if (!modalItemCounter || !modalStepGroup) return;
+    if (total > 1) {
+      modalItemCounter.hidden = false;
+      modalItemCounter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+      modalStepGroup.hidden = false;
+    } else if (total === 1) {
+      modalItemCounter.hidden = false;
+      modalItemCounter.textContent = '01 / 01';
+      modalStepGroup.hidden = true;
+    } else {
+      modalItemCounter.hidden = true;
+      modalStepGroup.hidden = true;
+    }
+  }
+
+  function buildDossierMarkup(project, localizedChallenge, localizedSolution, localizedResults) {
+    const toolsList = (project.tools || []).filter(t => !/bunny stream/i.test(t));
+    const hasNarrative = Boolean(localizedChallenge || localizedSolution);
+    const hasSpecs = Boolean((localizedResults && localizedResults.length > 0) || toolsList.length > 0);
+    if (!hasNarrative && !hasSpecs) return '';
+
+    return `
+      <section class="project-dossier" aria-label="${escapeHtmlAttr(uiText('modalProjectSummary', 'Project overview'))}">
+        <div class="dossier-narrative">
+          ${localizedChallenge ? `
+            <div class="dossier-block">
+              <h4 class="dossier-label">${uiText('modalChallenge', 'Challenge')}</h4>
+              <p class="dossier-text">${localizedChallenge}</p>
+            </div>
+          ` : ''}
+          ${localizedSolution ? `
+            <div class="dossier-block">
+              <h4 class="dossier-label">${uiText('modalSolution', 'Creative approach')}</h4>
+              <p class="dossier-text">${localizedSolution}</p>
+            </div>
+          ` : ''}
+        </div>
+        ${hasSpecs ? `
+          <div class="dossier-specs">
+            ${localizedResults && localizedResults.length > 0 ? `
+              <div class="dossier-block">
+                <h4 class="dossier-label">${uiText('modalResults', 'Project outcomes')}</h4>
+                <ol class="dossier-outcomes-list">
+                  ${localizedResults.map((r, i) => `
+                    <li class="dossier-outcomes-item">
+                      <span class="dossier-outcomes-idx">${String(i + 1).padStart(2, '0')}</span>
+                      <span>${cleanPortfolioCopy(r)}</span>
+                    </li>
+                  `).join('')}
+                </ol>
+              </div>
+            ` : ''}
+            ${toolsList.length > 0 ? `
+              <div class="dossier-block">
+                <h4 class="dossier-label">${uiText('modalToolsHeading', 'Tools used')}</h4>
+                <div class="dossier-tools-list">
+                  ${toolsList.map(tool => `<span class="dossier-tool-tag">${cleanPortfolioCopy(tool)}</span>`).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
+      </section>
+    `;
+  }
+
   // Modal Open Function for Brand Folders & Artwork Assets
   function openModal(project) {
     if (!modalBackdrop || !modalBody) return;
+
+    if (!modalBackdrop.classList.contains('active')) {
+      lastFocusedBeforeModal = document.activeElement;
+    }
     currentModalProject = project;
 
-    // Capture exact scroll position before opening modal
     const curY = (window.lenis && typeof window.lenis.scroll === 'number')
       ? window.lenis.scroll
       : (window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0);
     if (curY > 0) {
       window.savedScrollPosition = curY;
     }
-    
-    const isLiveWebsite = !!project.websiteUrl && !project.websitePreviewImage;
-    const isBunny = !!project.bunnyVideoId || (project.embedVideo && (project.embedVideo.includes('iframe.mediadelivery.net') || project.embedVideo.includes('player.mediadelivery.net') || project.embedVideo.includes('bunny') || project.embedVideo.includes('mediadelivery')));
-    const isVideo = !isBunny && project.embedVideo && (project.embedVideo.endsWith('.mp4') || project.embedVideo.endsWith('.mov'));
-    const isVideoCollection = !!(project.items && project.items.some(item => {
-      const media = item.video || item.img || '';
-      return !!item.video || /\.(?:mp4|mov|webm)(?:#|$)/i.test(media);
-    }));
-    const initialEmbedBg = project.embedBg || (project.items && project.items[0] && project.items[0].bg) || '#f4f4f2';
-    const isInitialLogo = !!project.embedBg || (project.items && project.items[0] && !!project.items[0].bg);
 
-    let bunnyEmbedSrc = '';
-    if (isBunny) {
-      if (project.bunnyLibraryId && project.bunnyVideoId) {
-        bunnyEmbedSrc = `https://iframe.mediadelivery.net/embed/${project.bunnyLibraryId}/${project.bunnyVideoId}?autoplay=true&loop=false&muted=false&preload=true`;
-      } else if (project.embedVideo) {
-        let url = project.embedVideo.replace('player.mediadelivery.net/play/', 'iframe.mediadelivery.net/embed/');
-        const sep = url.includes('?') ? '&' : '?';
-        bunnyEmbedSrc = `${url}${sep}autoplay=true&loop=false&muted=false&preload=true`;
-      }
-    }
+    const isLiveWebsite = Boolean(project.websiteUrl && !project.websitePreviewImage);
+    const isWebProject = project.category === 'web' || isLiveWebsite || Boolean(project.websitePreviewImage);
+    const isBunnyProject = Boolean(
+      project.bunnyVideoId ||
+      (project.embedVideo && (project.embedVideo.includes('mediadelivery.net') || project.embedVideo.includes('bunny')))
+    );
+    const isDirectVideoProject = !isBunnyProject && Boolean(project.embedVideo && /\.(?:mp4|mov|webm)(?:#|\?|$)/i.test(project.embedVideo));
+    const hasItems = Array.isArray(project.items) && project.items.length > 0;
+    const isVideoCollection = isBunnyProject || isDirectVideoProject || (hasItems && project.items.some(isItemVideoMedia));
+    currentModalIsVideo = isVideoCollection;
+    currentModalIndex = hasItems ? findInitialItemIndex(project) : 0;
 
     const localizedCat = catLabel(project);
     const localizedChallenge = cleanPortfolioCopy(projField(project, 'challenge') || '');
@@ -4161,98 +4317,181 @@ function initPortfolio() {
     const localizedRole = cleanPortfolioCopy(projField(project, 'role') || 'Website development');
     const localizedDeployment = cleanPortfolioCopy(projField(project, 'deployment') || (project.websiteUrl ? uiText('cardLiveWeb', 'Public website') : 'Internal'));
 
-    modalBody.innerHTML = `
-      <div class="collection-intro"><span>${localizedCat} / ${project.client}</span><h2 class="modal-project-title" id="collection-title">${projectTitle(project.title)}</h2><p>${project.items?.length ? project.items.length + ' ' + uiText('modalWorksInCollection', 'karya dalam koleksi') : (project.internalProject ? uiText('modalInternalVps', 'Aplikasi internal • VPS') : (project.websiteUrl ? uiText('modalLiveWeb', 'Website live') : uiText('modalProjectSummary', 'Ringkasan proyek')))}</p></div>
-      <div class="modal-media" id="modal-main-media" style="position:relative; background:${initialEmbedBg};" onclick="${(!isVideo && !isBunny && !isLiveWebsite) ? `window.openZoomViewerForProject('${project.id}', 0)` : ''}">
-        ${isLiveWebsite ? `
-          <iframe src="${project.websiteUrl}" title="Website live ${projectTitle(project.title)}" loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; inset:0; width:100%; height:100%; border:0;" allowfullscreen></iframe>
-        ` : isBunny ? `
-          <div class="bunny-player-box" style="position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
-            <iframe src="${bunnyEmbedSrc}" loading="lazy" style="border:0; position:absolute; top:0; left:0; height:100%; width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
-          </div>
-        ` : isVideo ? `
-          <video id="modal-video-player" src="${project.embedVideo}" controls autoplay loop muted preload="metadata" playsinline style="width:100%; height:100%; object-fit:contain; background:#000;"></video>
-        ` : `
-          <img id="modal-main-image" src="${project.embedVideo}" alt="${projectTitle(project.title)}" loading="lazy" style="${isInitialLogo ? 'object-fit: contain; padding: 2rem; width: 100%; height: 100%;' : ''}">
-          <div class="modal-media-zoom-overlay">${uiText('modalZoomOverlay', 'Perbesar karya ↗')}</div>
-        `}
-      </div>
-      <div class="modal-header-text" style="margin-bottom: 1.5rem;">
-        <p class="collection-summary" id="modal-active-caption" style="font-size: 1.15rem; font-weight: 600; color: #1a1a1a; margin-bottom: 0.5rem; letter-spacing: -0.01em;">${project.items && project.items[0] ? itemDisplayLabel(project.items[0], project.client, isVideo) : collectionSummary(project)}</p>
-        ${project.youtubeUrl ? `
-          <div>
-            <a href="${project.youtubeUrl}" target="_blank" class="btn btn-primary" style="background:#ff0000; border-color:#ff0000; color:#fff; font-weight:700; font-size:0.95rem; padding:0.7rem 1.3rem; display:inline-flex; align-items:center; gap:0.6rem; text-decoration:none; border-radius:12px; box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3); max-width:100%; word-break:break-word;">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" style="flex-shrink:0;"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              ${uiText('modalYoutubeBtn', '▶ Kunjungi Channel YouTube')} ${project.title}
-            </a>
-          </div>
-        ` : ''}
-      </div>
+    if (modalTopbarKicker) {
+      modalTopbarKicker.textContent = project.client && project.client.toLowerCase() !== projectTitle(project.title).toLowerCase()
+        ? `${localizedCat} · ${project.client}`
+        : localizedCat;
+    }
+    if (modalTopbarTitle) {
+      modalTopbarTitle.textContent = projectTitle(project.title);
+    }
+    if (modalPrevItem) modalPrevItem.setAttribute('aria-label', uiText('modalPrevAria', 'Previous item'));
+    if (modalNextItem) modalNextItem.setAttribute('aria-label', uiText('modalNextAria', 'Next item'));
+    if (modalClose) modalClose.setAttribute('aria-label', uiText('modalCloseAria', 'Close project viewer'));
 
-      <!-- INSIDE BRAND FOLDER: ARTWORK & VIDEO ITEMS GRID -->
-      ${project.items && project.items.length > 0 ? `
-        <section class="collection-gallery ${isVideoCollection ? 'is-video-gallery' : 'is-image-gallery'}">
-          <div class="collection-gallery-heading"><h3>${uiText('modalCollectionHeading', 'Koleksi karya')} <span>${String(project.items.length).padStart(2, '0')}</span></h3><p>${isVideoCollection ? uiText('modalSelectVideo', 'Pilih video untuk memutar') : uiText('modalSelectImage', 'Pilih karya untuk memperbesar')} ↗</p></div>
-          <div class="modal-items-grid">
-            ${project.items.map((item, idx) => {
-              const isBunnyItem = item.video && (item.video.includes('mediadelivery.net') || item.video.includes('bunny') || item.video.includes('mediadelivery'));
-              const isDirectVid = item.video && (item.video.endsWith('.mp4') || item.video.endsWith('.mov'));
-              const isItemVid = isBunnyItem || isDirectVid || (item.img && (item.img.endsWith('.mp4') || item.img.endsWith('.mov')));
-              const mediaSrc = item.video || item.img;
-              const coverSrc = item.img || (project.thumbnail && !project.thumbnail.endsWith('.mp4') ? project.thumbnail : '');
-              const itemBg = item.bg || '#f2f2ef';
-              const isLogoItem = !!item.bg;
+    const totalItems = hasItems ? project.items.length : 0;
+    updateTopbarCounter(currentModalIndex, totalItems);
 
-              return `
-                <button type="button" class="modal-folder-item ${isItemVid ? 'is-video-item' : 'is-image-item'}" onclick="window.onItemClick('${project.id}', ${idx}, ${isItemVid})" aria-label="${isItemVid ? uiText('modalPlayAria', 'Putar') : uiText('modalEnlargeAria', 'Perbesar')} ${itemDisplayLabel(item, project.client, isItemVid)}">
-                  <div class="collection-artwork" style="background: ${itemBg};">
-                    ${isBunnyItem ? 
-                      `<img src="${coverSrc}" alt="Preview ${itemDisplayLabel(item, project.client, true)}" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
-                       <div class="video-poster-fallback" style="opacity: 1; display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; background: rgba(0,0,0,0.35);">
-                         <div class="video-poster-icon" style="width:36px;height:36px;font-size:1rem; border-radius:50%; background:rgba(207,128,71,0.95); color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 15px rgba(207,128,71,0.5);">▶</div>
-                       </div>` : 
-                      isDirectVid ? 
-                      `<div class="video-poster-fallback"><div class="video-poster-icon" style="width:32px;height:32px;font-size:1rem;">▶</div></div>
-                       <video poster="${coverSrc}" data-src="${mediaSrc.includes('#t=') ? mediaSrc : mediaSrc + '#t=1.0'}" class="card-video-thumb modal-video-lazy" loop muted playsinline preload="none"></video>` : 
-                      `<img src="${coverSrc || item.img}" alt="${artworkLabel(item.name, project.client)}" loading="lazy" decoding="async" style="width: 100%; height: 100%; ${isLogoItem ? 'object-fit: contain; padding: 0.85rem;' : 'object-fit: contain; padding: 0.75rem;'}">
-                       <div class="modal-media-zoom-overlay" style="bottom:0.5rem; right:0.5rem; font-size:0.75rem; padding:0.25rem 0.6rem;">↗</div>`
-                    }
-                  </div>
-                  <span class="collection-item-caption"><span class="collection-item-number">${String(idx + 1).padStart(2, '0')}</span><span class="collection-item-name">${itemDisplayLabel(item, project.client, isItemVid)}</span></span>
-                </button>
-              `;
-            }).join('')}
-          </div>
-        </section>
-      ` : ''}
+    const dossierHtml = buildDossierMarkup(project, localizedChallenge, localizedSolution, localizedResults);
+    const youtubeActionHtml = project.youtubeUrl
+      ? `<a href="${project.youtubeUrl}" target="_blank" rel="noopener noreferrer" class="stage-action-btn">${uiText('modalYoutubeBtn', 'Visit YouTube Channel')}</a>`
+      : '';
 
-      <div class="modal-two-col-grid">
-        <div class="modal-case-box" style="padding: 1.25rem; background: #f7f7f5; border-radius: 14px; border: 1px solid #e8e8e5;">
-          <h4 class="modal-case-heading" style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">${uiText('modalChallenge', 'Tantangan')}</h4>
-          <p class="modal-case-text" style="font-size: 0.88rem; line-height: 1.6; color: #525252;">${localizedChallenge}</p>
+    let mainStageHtml = '';
+
+    if (isWebProject) {
+      mainStageHtml = `
+        <div class="web-stage-frame">
+          ${isLiveWebsite ? `
+            <iframe src="${project.websiteUrl}" title="${escapeHtmlAttr(projectTitle(project.title))}" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          ` : `
+            <img src="${project.websitePreviewImage || project.embedVideo || project.thumbnail}" alt="${escapeHtmlAttr(projectTitle(project.title))}" loading="eager">
+          `}
         </div>
-        <div class="modal-case-box" style="padding: 1.25rem; background: #f7f7f5; border-radius: 14px; border: 1px solid #e8e8e5;">
-          <h4 class="modal-case-heading" style="color: #555; margin-bottom: 0.5rem; font-size: 0.95rem; font-weight: 600;">${uiText('modalSolution', 'Pendekatan kreatif')}</h4>
-          <p class="modal-case-text" style="font-size: 0.88rem; line-height: 1.6; color: #525252;">${localizedSolution}</p>
-        </div>
-      </div>
-
-      ${project.category === 'web' ? `
-        <section class="website-project-meta" aria-label="${uiText('modalProjectSummary', 'Ringkasan proyek website')}">
+        <section class="website-project-meta" aria-label="${escapeHtmlAttr(uiText('modalProjectSummary', 'Project overview'))}">
           <div class="website-project-meta__item"><span>${uiText('modalRole', 'ROLE')}</span><strong>${localizedRole}</strong></div>
           <div class="website-project-meta__item"><span>${uiText('modalStack', 'STACK')}</span><div class="website-project-stack">${(project.stack || []).map(technology => `<span class="website-project-stack__tag">${cleanPortfolioCopy(technology)}</span>`).join('')}</div></div>
           <div class="website-project-meta__item"><span>${uiText('modalDeployment', 'DEPLOYMENT')}</span><strong>${localizedDeployment}</strong></div>
-          <div class="website-project-meta__item"><span>${uiText('modalLink', 'LINK')}</span>${project.websiteUrl ? `<a class="website-project-meta__link" href="${project.websiteUrl}" target="_blank" rel="noopener noreferrer">${uiText('modalOpenLink', 'Open')} <span aria-hidden="true">↗</span></a>` : `<strong class="website-project-meta__private">${project.internalProject ? uiText('modalPrivate', 'Private') : uiText('modalNoPublicLink', 'No public link')}</strong>`}</div>
+          <div class="website-project-meta__item"><span>${uiText('modalLink', 'LINK')}</span>${project.websiteUrl ? `<a class="website-project-meta__link" href="${project.websiteUrl}" target="_blank" rel="noopener noreferrer">${uiText('modalOpenLink', 'Open')}</a>` : `<strong class="website-project-meta__private">${project.internalProject ? uiText('modalPrivate', 'Private') : uiText('modalNoPublicLink', 'No public link')}</strong>`}</div>
         </section>
-      ` : `
-        <div class="modal-results-box" style="margin-bottom: 0.5rem;">
-          <h4 class="modal-results-heading" style="margin-bottom: 0.75rem; font-size: 1rem; font-weight: 600; color: #202020;">${uiText('modalResults', 'Hasil proyek')}</h4>
-          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
-            ${localizedResults.map(r => `<li class="modal-results-item" style="display: flex; align-items: flex-start; gap: 0.6rem; color: #525252; font-size: 0.9rem; line-height:1.6;"><span class="modal-results-check" style="color: #555; font-weight: 700;">✓</span> ${cleanPortfolioCopy(r)}</li>`).join('')}
-          </ul>
+      `;
+    } else if (isVideoCollection) {
+      const itemsList = hasItems ? project.items : [{
+        name: project.title,
+        img: project.thumbnail,
+        video: project.embedVideo,
+        desc: collectionSummary(project)
+      }];
+      const activeItem = itemsList[currentModalIndex] || itemsList[0];
+      const activeLabel = itemDisplayLabel(activeItem, project.client, true);
+      const activeDesc = cleanItemDesc(activeItem.desc, collectionSummary(project));
+
+      mainStageHtml = `
+        <div class="${itemsList.length > 1 ? 'modal-stage-split' : 'screening-column'}">
+          <div class="screening-column">
+            <div class="screening-stage" id="screening-stage">
+              <div class="screening-frame ratio-portrait" id="screening-frame">
+                <div class="stage-loading-indicator" id="stage-loading-indicator" role="status">${uiText('modalLoadingMedia', 'Loading media...')}</div>
+              </div>
+            </div>
+            <div class="stage-caption-bar">
+              <div class="stage-caption-main">
+                <div class="stage-caption-title" id="modal-active-caption">${activeLabel}</div>
+                ${activeDesc ? `<p class="stage-caption-desc" id="modal-active-desc">${activeDesc}</p>` : '<p class="stage-caption-desc" id="modal-active-desc"></p>'}
+              </div>
+              ${youtubeActionHtml}
+            </div>
+          </div>
+          ${itemsList.length > 1 ? `
+            <aside class="reel-queue" aria-label="${escapeHtmlAttr(uiText('modalQueueHeading', 'Playlist'))}">
+              <div class="reel-queue-header">
+                <h3>${uiText('modalQueueHeading', 'Playlist')}</h3>
+                <span class="reel-queue-count">${itemsList.length} ${uiText('cardWorksUnit', 'works')}</span>
+              </div>
+              <div class="reel-queue-list" id="reel-queue-list">
+                ${itemsList.map((item, idx) => {
+                  const itemIsVid = isItemVideoMedia(item);
+                  const coverSrc = item.img || (project.thumbnail && !/\.(?:mp4|mov)$/i.test(project.thumbnail) ? project.thumbnail : '');
+                  const mediaSrc = item.video || item.img || '';
+                  const isDirectVid = !mediaSrc.includes('mediadelivery.net') && /\.(?:mp4|mov|webm)(?:#|\?|$)/i.test(mediaSrc);
+                  const label = itemDisplayLabel(item, project.client, itemIsVid);
+                  const isActive = idx === currentModalIndex;
+                  return `
+                    <button type="button" class="reel-queue-item ${isActive ? 'is-active' : ''}" data-item-idx="${idx}" ${isActive ? 'aria-current="true"' : ''} onclick="window.selectModalItem(${idx})">
+                      <span class="reel-queue-num">${String(idx + 1).padStart(2, '0')}</span>
+                      <span class="reel-queue-thumb">
+                        ${isDirectVid && !coverSrc ? `
+                          <video data-src="${mediaSrc.includes('#t=') ? mediaSrc : mediaSrc + '#t=1.0'}" class="modal-video-lazy" muted playsinline preload="none"></video>
+                        ` : `
+                          <img src="${coverSrc}" alt="" loading="lazy" decoding="async">
+                        `}
+                        <span class="reel-queue-thumb-play" aria-hidden="true">▶</span>
+                      </span>
+                      <span class="reel-queue-info">
+                        <span class="reel-queue-title">${label}</span>
+                        <span class="reel-queue-state" ${isActive ? '' : 'hidden'}>${uiText('modalPlaying', 'Playing')}</span>
+                      </span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </aside>
+          ` : ''}
         </div>
-      `}
-    `;
+      `;
+    } else {
+      const imageItems = hasItems
+        ? project.items.filter(it => it.img && !it.video)
+        : (project.embedVideo || project.thumbnail ? [{ name: project.title, img: project.embedVideo || project.thumbnail, bg: project.embedBg, desc: collectionSummary(project) }] : []);
+
+      if (imageItems.length === 0) {
+        mainStageHtml = `<div class="modal-empty-state">${uiText('modalEmptyCollection', 'No media items in this project yet.')}</div>`;
+      } else {
+        if (currentModalIndex >= imageItems.length) currentModalIndex = 0;
+        const activeImgItem = imageItems[currentModalIndex];
+        const activeTitle = artworkLabel(activeImgItem.name || project.title, project.client);
+        const activeDesc = cleanPortfolioCopy(activeImgItem.desc || collectionSummary(project));
+        const activeBg = activeImgItem.bg || project.embedBg || '';
+        const isPhotoCategory = project.category === 'ai-visual';
+
+        mainStageHtml = `
+          <div class="gallery-stage-wrap">
+            <div class="gallery-hero-stage" id="gallery-hero-stage" ${activeBg ? `style="background:${activeBg};"` : ''}>
+              ${imageItems.length > 1 ? `
+                <button type="button" class="stage-nav-btn stage-nav-prev" onclick="window.stepModalItem(-1)" aria-label="${escapeHtmlAttr(uiText('modalPrevAria', 'Previous item'))}"><span aria-hidden="true">‹</span></button>
+                <button type="button" class="stage-nav-btn stage-nav-next" onclick="window.stepModalItem(1)" aria-label="${escapeHtmlAttr(uiText('modalNextAria', 'Next item'))}"><span aria-hidden="true">›</span></button>
+              ` : ''}
+              <div class="stage-loading-indicator is-hidden" id="stage-loading-indicator" role="status">${uiText('modalLoadingMedia', 'Loading media...')}</div>
+              <button type="button" class="gallery-stage-trigger ${activeBg ? 'is-logo-stage' : ''}" id="gallery-stage-trigger" onclick="window.openZoomViewerForProject('${project.id}', window.getCurrentModalIndex())" aria-label="${escapeHtmlAttr(uiText('modalZoomOverlay', 'Inspect fullscreen'))}: ${escapeHtmlAttr(activeTitle)}">
+                <img id="modal-main-image" src="${activeImgItem.img}" alt="${escapeHtmlAttr(activeTitle)}" loading="eager" decoding="async">
+              </button>
+            </div>
+            <div class="stage-caption-bar">
+              <div class="stage-caption-main">
+                <div class="stage-caption-title" id="modal-active-caption">${activeTitle}</div>
+                <p class="stage-caption-desc" id="modal-active-desc">${activeDesc}</p>
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+                ${youtubeActionHtml}
+                <button type="button" class="stage-action-btn" id="stage-zoom-btn" onclick="window.openZoomViewerForProject('${project.id}', window.getCurrentModalIndex())">
+                  ${uiText('modalZoomOverlay', 'Inspect fullscreen')}
+                </button>
+              </div>
+            </div>
+          </div>
+
+          ${imageItems.length > 1 ? `
+            <section class="contact-sheet" aria-label="${escapeHtmlAttr(uiText('modalCollectionHeading', 'Contact sheet'))}">
+              <div class="contact-sheet-head">
+                <h3>${uiText('modalCollectionHeading', 'Contact sheet')}<span>${String(imageItems.length).padStart(2, '0')}</span></h3>
+                <p>${uiText('modalSelectImage', 'Select any frame to preview, or open fullscreen')}</p>
+              </div>
+              <div class="contact-sheet-grid" id="contact-sheet-grid">
+                ${imageItems.map((item, idx) => {
+                  const tileTitle = artworkLabel(item.name, project.client);
+                  const isActive = idx === currentModalIndex;
+                  const tileBg = item.bg || '';
+                  return `
+                    <button type="button" class="contact-tile ${isActive ? 'is-active' : ''}" data-item-idx="${idx}" ${isActive ? 'aria-current="true"' : ''} onclick="window.selectModalItem(${idx})">
+                      <span class="contact-tile-frame ${isPhotoCategory && !tileBg ? 'is-photo-tile' : ''}" ${tileBg ? `style="background:${tileBg};"` : ''}>
+                        <img src="${item.img}" alt="${escapeHtmlAttr(tileTitle)}" loading="lazy" decoding="async">
+                        <span class="contact-tile-badge" ${isActive ? '' : 'hidden'}>${uiText('modalViewing', 'Viewing')}</span>
+                      </span>
+                      <span class="contact-tile-meta">
+                        <span class="contact-tile-num">${String(idx + 1).padStart(2, '0')}</span>
+                        <span class="contact-tile-name">${tileTitle}</span>
+                      </span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          ` : ''}
+        `;
+      }
+    }
+
+    modalBody.innerHTML = mainStageHtml + dossierHtml;
 
     modalBackdrop.setAttribute('aria-labelledby', 'collection-title');
     modalBackdrop.classList.add('active');
@@ -4261,22 +4500,32 @@ function initPortfolio() {
     } else {
       document.body.classList.add('scroll-locked');
     }
-    const modalContentEl = modalBackdrop.querySelector('.modal-content');
-    if (modalContentEl) {
-      modalContentEl.scrollTop = 0;
-      let modalScrollTimer = null;
-      modalContentEl.onscroll = () => {
-        if (!modalContentEl.classList.contains('is-scrolling')) {
-          modalContentEl.classList.add('is-scrolling');
-        }
-        clearTimeout(modalScrollTimer);
-        modalScrollTimer = setTimeout(() => {
-          modalContentEl.classList.remove('is-scrolling');
-        }, 90);
-      };
+
+    modalBody.scrollTop = 0;
+
+    // Initialize video player inside Screening Room after DOM mount
+    if (isVideoCollection && !isWebProject) {
+      window.selectModalItem(currentModalIndex, { initial: true });
+    } else if (!isWebProject) {
+      const mainImg = document.getElementById('modal-main-image');
+      if (mainImg) {
+        mainImg.onerror = () => {
+          const stage = document.getElementById('gallery-hero-stage');
+          if (stage) {
+            const errBox = document.createElement('div');
+            errBox.className = 'stage-error-box';
+            errBox.textContent = uiText('modalMediaError', 'Preview unavailable. Select another item or retry.');
+            mainImg.replaceWith(errBox);
+          }
+        };
+      }
     }
 
-    // Attach IntersectionObserver for lazy videos inside folder modal
+    if (modalClose && typeof modalClose.focus === 'function') {
+      modalClose.focus({ preventScroll: true });
+    }
+
+    // Attach IntersectionObserver for any direct-video thumbs in queue
     if (modalVideoObserver) {
       modalVideoObserver.disconnect();
       modalVideoObserver = null;
@@ -4287,47 +4536,171 @@ function initPortfolio() {
         modalVideoObserver = new IntersectionObserver((entries) => {
           entries.forEach(entry => {
             const v = entry.target;
-            if (entry.isIntersecting) {
-              if (!v.src && v.dataset.src) {
-                v.src = v.dataset.src;
-              }
-              const p = v.play();
-              if (p !== undefined) p.catch(() => {});
-            } else {
-              if (v.src && !v.paused) v.pause();
+            if (entry.isIntersecting && !v.src && v.dataset.src) {
+              v.src = v.dataset.src;
             }
           });
-        }, {
-          root: modalContentEl,
-          rootMargin: '200px 0px 200px 0px',
-          threshold: 0.05
-        });
+        }, { root: modalBody, rootMargin: '150px 0px', threshold: 0.05 });
         modalLazyVideos.forEach(v => modalVideoObserver.observe(v));
       } else {
-        modalLazyVideos.forEach(v => {
-          if (v.dataset.src) v.src = v.dataset.src;
-        });
+        modalLazyVideos.forEach(v => { if (v.dataset.src) v.src = v.dataset.src; });
       }
     }
   }
 
-  // Helper function when an item card inside folder modal is clicked
-  window.onItemClick = function(projectId, itemIndex, isVideo) {
-    const project = PROJECTS.find(p => p.id === projectId);
-    if (!project || !project.items || !project.items[itemIndex]) return;
-    const item = project.items[itemIndex];
+  window.getCurrentModalIndex = function() {
+    return currentModalIndex;
+  };
+
+  window.selectModalItem = function(itemIndex, opts = {}) {
+    const project = currentModalProject;
+    if (!project) return;
+
+    const items = Array.isArray(project.items) && project.items.length > 0
+      ? (currentModalIsVideo ? project.items : project.items.filter(it => it.img && !it.video))
+      : [{ name: project.title, img: project.thumbnail, video: project.embedVideo, bg: project.embedBg, desc: collectionSummary(project) }];
+
+    if (items.length === 0) return;
+    const safeIdx = ((itemIndex % items.length) + items.length) % items.length;
+    currentModalIndex = safeIdx;
+    const item = items[safeIdx];
+    updateTopbarCounter(safeIdx, items.length);
+
     const captionEl = document.getElementById('modal-active-caption');
-    if (captionEl) {
-      captionEl.textContent = itemDisplayLabel(item, project.client, isVideo);
-    }
-    if (isVideo) {
-      window.viewMediaPreview(item.video || item.img, itemDisplayLabel(item, project.client, true), true);
+    const descEl = document.getElementById('modal-active-desc');
+
+    if (currentModalIsVideo) {
+      const label = itemDisplayLabel(item, project.client, true);
+      if (captionEl) captionEl.textContent = label;
+      if (descEl) descEl.textContent = cleanItemDesc(item.desc, collectionSummary(project));
+
+      const frameEl = document.getElementById('screening-frame');
+      const stageEl = document.getElementById('screening-stage');
+      const queueListEl = document.getElementById('reel-queue-list');
+
+      // Clean up previous player to prevent audio leaks
+      if (frameEl) {
+        const oldVid = frameEl.querySelector('video');
+        if (oldVid) {
+          try { oldVid.pause(); oldVid.currentTime = 0; oldVid.removeAttribute('src'); oldVid.load(); } catch (e) {}
+        }
+        const oldIframe = frameEl.querySelector('iframe');
+        if (oldIframe) {
+          try { oldIframe.src = ''; } catch (e) {}
+        }
+
+        const mediaSrc = item.video || item.img || project.embedVideo || '';
+        const isBunny = mediaSrc.includes('mediadelivery.net') || mediaSrc.includes('bunny') || Boolean(project.bunnyVideoId && !item.video);
+        const defaultPortrait = ['ai-ugc', 'ai-motion', 'video'].includes(project.category);
+        applyVideoRatio(item.img || project.thumbnail, frameEl, stageEl, queueListEl, defaultPortrait);
+
+        const loadingText = uiText('modalLoadingMedia', 'Loading media...');
+        if (isBunny) {
+          const embedUrl = buildBunnyEmbedUrl(mediaSrc, project.bunnyLibraryId, project.bunnyVideoId);
+          frameEl.innerHTML = `
+            <div class="stage-loading-indicator" id="stage-loading-indicator" role="status">${loadingText}</div>
+            <iframe src="${embedUrl}" title="${escapeHtmlAttr(label)}" loading="eager" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
+          `;
+          const iframe = frameEl.querySelector('iframe');
+          const loader = frameEl.querySelector('#stage-loading-indicator');
+          const hideLoader = () => { if (loader) loader.classList.add('is-hidden'); };
+          if (iframe) iframe.addEventListener('load', hideLoader, { once: true });
+          setTimeout(hideLoader, 2200);
+        } else if (/\.(?:mp4|mov|webm)(?:#|\?|$)/i.test(mediaSrc)) {
+          frameEl.innerHTML = `
+            <div class="stage-loading-indicator" id="stage-loading-indicator" role="status">${loadingText}</div>
+            <video src="${mediaSrc}" controls autoplay playsinline preload="metadata"></video>
+          `;
+          const vid = frameEl.querySelector('video');
+          const loader = frameEl.querySelector('#stage-loading-indicator');
+          const hideLoader = () => { if (loader) loader.classList.add('is-hidden'); };
+          if (vid) {
+            vid.addEventListener('loadeddata', hideLoader, { once: true });
+            vid.addEventListener('error', () => {
+              frameEl.innerHTML = `<div class="stage-error-box">${uiText('modalMediaError', 'Preview unavailable. Select another item or retry.')}</div>`;
+            }, { once: true });
+          }
+          setTimeout(hideLoader, 2500);
+        } else {
+          frameEl.innerHTML = `<div class="stage-error-box">${uiText('modalMediaError', 'Preview unavailable. Select another item or retry.')}</div>`;
+        }
+      }
+
+      // Sync playlist active state
+      if (queueListEl) {
+        queueListEl.querySelectorAll('.reel-queue-item').forEach((btn, i) => {
+          const active = i === safeIdx;
+          btn.classList.toggle('is-active', active);
+          if (active) btn.setAttribute('aria-current', 'true');
+          else btn.removeAttribute('aria-current');
+          const stateBadge = btn.querySelector('.reel-queue-state');
+          if (stateBadge) stateBadge.hidden = !active;
+        });
+        const activeBtn = queueListEl.querySelector(`.reel-queue-item[data-item-idx="${safeIdx}"]`);
+        if (activeBtn && !opts.initial) {
+          activeBtn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      }
+
+      if (!opts.initial && window.innerWidth <= 1023 && modalBody) {
+        modalBody.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     } else {
-      window.viewMediaPreview(item.img, artworkLabel(item.name, project.client), false, item.bg);
-      const imageItems = project.items.filter(galleryItem => galleryItem.img && !galleryItem.video);
-      const galleryIndex = Math.max(0, imageItems.indexOf(item));
-      window.openZoomViewerForProject(projectId, galleryIndex);
+      const title = artworkLabel(item.name || project.title, project.client);
+      if (captionEl) captionEl.textContent = title;
+      if (descEl) descEl.textContent = cleanPortfolioCopy(item.desc || collectionSummary(project));
+
+      const heroStage = document.getElementById('gallery-hero-stage');
+      const trigger = document.getElementById('gallery-stage-trigger');
+      const loader = document.getElementById('stage-loading-indicator');
+
+      if (heroStage && trigger) {
+        const bg = item.bg || project.embedBg || '';
+        heroStage.style.background = bg || '';
+        trigger.classList.toggle('is-logo-stage', Boolean(bg));
+        trigger.setAttribute('aria-label', `${uiText('modalZoomOverlay', 'Inspect fullscreen')}: ${title}`);
+
+        if (loader) loader.classList.remove('is-hidden');
+        const nextImg = document.createElement('img');
+        nextImg.id = 'modal-main-image';
+        nextImg.alt = title;
+        nextImg.decoding = 'async';
+        nextImg.onload = () => { if (loader) loader.classList.add('is-hidden'); };
+        nextImg.onerror = () => {
+          if (loader) loader.classList.add('is-hidden');
+          trigger.innerHTML = `<div class="stage-error-box">${uiText('modalMediaError', 'Preview unavailable. Select another item or retry.')}</div>`;
+        };
+        nextImg.src = item.img;
+        trigger.innerHTML = '';
+        trigger.appendChild(nextImg);
+      }
+
+      // Sync contact sheet active tile
+      const sheetGrid = document.getElementById('contact-sheet-grid');
+      if (sheetGrid) {
+        sheetGrid.querySelectorAll('.contact-tile').forEach((btn, i) => {
+          const active = i === safeIdx;
+          btn.classList.toggle('is-active', active);
+          if (active) btn.setAttribute('aria-current', 'true');
+          else btn.removeAttribute('aria-current');
+          const badge = btn.querySelector('.contact-tile-badge');
+          if (badge) badge.hidden = !active;
+        });
+      }
+
+      if (!opts.initial && modalBody) {
+        modalBody.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     }
+  };
+
+  window.stepModalItem = function(delta) {
+    window.selectModalItem(currentModalIndex + delta);
+  };
+
+  // Backward-compatible hook
+  window.onItemClick = function(projectId, itemIndex) {
+    window.selectModalItem(itemIndex);
   };
 
   window.openZoomViewerForProject = function(projectId, startIndex = 0) {
@@ -4346,50 +4719,12 @@ function initPortfolio() {
     }
   };
 
-  // Helper function to view media (image or video) preview inside modal
-  window.viewMediaPreview = function(mediaSrc, title, isVideo, itemBg = null) {
-    const mediaContainer = document.getElementById('modal-main-media');
-    if (mediaContainer) {
-      // Pause any previously playing video
-      const oldVideo = mediaContainer.querySelector('video');
-      if (oldVideo) {
-        try {
-          oldVideo.pause();
-          oldVideo.currentTime = 0;
-          oldVideo.src = '';
-        } catch(e){}
-      }
-      const oldIframe = mediaContainer.querySelector('iframe');
-      if (oldIframe) {
-        try { oldIframe.src = ''; } catch(e){}
-      }
-
-      if (mediaSrc && (mediaSrc.includes('iframe.mediadelivery.net') || mediaSrc.includes('player.mediadelivery.net') || mediaSrc.includes('bunny') || mediaSrc.includes('mediadelivery'))) {
-        let embedUrl = mediaSrc.replace('player.mediadelivery.net/play/', 'iframe.mediadelivery.net/embed/');
-        const sep = embedUrl.includes('?') ? '&' : '?';
-        const finalUrl = `${embedUrl}${sep}autoplay=true&loop=false`;
-        mediaContainer.style.background = '#000';
-        mediaContainer.innerHTML = `
-          <div class="bunny-player-box" style="position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
-            <iframe src="${finalUrl}" loading="lazy" style="border:0; position:absolute; top:0; left:0; height:100%; width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
-          </div>
-        `;
-      } else if (isVideo) {
-        mediaContainer.style.background = '#000';
-        mediaContainer.innerHTML = `<video src="${mediaSrc}" controls autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: contain; background: #000;"></video>`;
-      } else {
-        const bg = itemBg || '#000';
-        const padStyle = itemBg ? 'object-fit: contain; padding: 2rem;' : 'object-fit: contain;';
-        mediaContainer.style.background = bg;
-        mediaContainer.innerHTML = `<img src="${mediaSrc}" alt="${title}" style="width: 100%; height: 100%; ${padStyle} background: ${bg};">
-        <div class="modal-media-zoom-overlay">${uiText('modalZoomFullOverlay', '🔍 Klik untuk Zoom Fullscreen')}</div>`;
-      }
-      const modalContentEl = document.querySelector('#project-modal .modal-content');
-      if (modalContentEl) {
-        modalContentEl.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-    }
-  };
+  if (modalPrevItem) {
+    modalPrevItem.addEventListener('click', () => window.stepModalItem(-1));
+  }
+  if (modalNextItem) {
+    modalNextItem.addEventListener('click', () => window.stepModalItem(1));
+  }
 
   // --- PROFESSIONAL FULL-SCREEN IMAGE ZOOM LIGHTBOX SYSTEM ---
   const zoomModal = document.getElementById('image-zoom-modal');
@@ -4656,8 +4991,20 @@ function initPortfolio() {
       } else if (e.key === '0' || e.key.toLowerCase() === 'r') {
         resetZoomState();
       }
-    } else if (e.key === 'Escape' && modalBackdrop && modalBackdrop.classList.contains('active')) {
-      closeModal();
+    } else if (modalBackdrop && modalBackdrop.classList.contains('active')) {
+      if (e.key === 'Escape') {
+        closeModal();
+      } else if (e.key === 'ArrowLeft' && currentModalProject && currentModalProject.items && currentModalProject.items.length > 1) {
+        if (!['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) {
+          e.preventDefault();
+          window.stepModalItem(-1);
+        }
+      } else if (e.key === 'ArrowRight' && currentModalProject && currentModalProject.items && currentModalProject.items.length > 1) {
+        if (!['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) {
+          e.preventDefault();
+          window.stepModalItem(1);
+        }
+      }
     }
   });
 
@@ -4697,6 +5044,11 @@ function initPortfolio() {
       if (typeof window.savedScrollPosition === 'number' && window.savedScrollPosition > 0) {
         window.scrollTo({ top: window.savedScrollPosition, behavior: 'instant' });
       }
+    }
+
+    if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === 'function') {
+      try { lastFocusedBeforeModal.focus({ preventScroll: true }); } catch (e) {}
+      lastFocusedBeforeModal = null;
     }
   }
   window.closeModal = closeModal;
