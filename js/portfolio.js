@@ -1090,6 +1090,84 @@ const PROJECTS = [
     ]
   },
   {
+    id: "ai-ugc-blue-sportswear",
+    title: "Blue Sportswear",
+    category: "ai-ugc",
+    categoryName: "AI UGC Videos",
+    client: "Blue Sportswear",
+    metric: "8 Video AI UGC Fashion & Lifestyle • Bunny Stream",
+    thumbnail: "assets/blue-sportswear/blue_sportswear_7.jpg",
+    shortDesc: "Folder AI UGC Videos Blue Sportswear — 8 Video AI UGC Fashion, Outdoor & Editorial Lifestyle (Analog Nature, Courchevel Winter & Paris Street Style) via Bunny Stream CDN.",
+    fullDesc: "Folder koleksi resmi AI UGC Videos untuk Blue Sportswear yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 8 aset video vertikal 9:16 bertema fashion & lifestyle outerwear meliputi seri Analog Nature, Courchevel Alpine Winter, Blue Sportswear Lookbook, dan Chic Parisian Street Style.",
+    challenge: "Menghadirkan visual fashion lookbook & lifestyle AI UGC untuk Blue Sportswear dengan estetika sinematik lintas latar lokasi (hutan organik, pegunungan bersalju Courchevel, hingga jalanan Paris).",
+    solution: "Generasi video AI fashion beresolusi tinggi berformat vertikal 9:16 dengan konsistensi karakter & tekstur pakaian, pacing editorial elegan, serta integrasi Bunny Stream CDN.",
+    results: [
+      "8 Aset Video AI UGC Fashion & Lifestyle Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
+      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
+      "Format Vertikal 9:16 Optimal untuk Instagram Reels, TikTok Ads & Fashion Lookbook"
+    ],
+    tools: [
+      "Kling AI",
+      "Veo",
+      "Premiere Pro",
+      "CapCut Pro",
+      "Bunny Stream"
+    ],
+    bunnyVideoId: "a164ad6e-9b65-464a-a26a-8a62917e55ca",
+    bunnyLibraryId: "756896",
+    embedVideo: "https://iframe.mediadelivery.net/embed/756896/a164ad6e-9b65-464a-a26a-8a62917e55ca",
+    items: [
+      {
+        name: "3.2 Analog Nature.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_1.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/a164ad6e-9b65-464a-a26a-8a62917e55ca",
+        desc: "3.2 Analog Nature — Video AI UGC fashion outerwear bernuansa alam organik."
+      },
+      {
+        name: "3.1 Analog Nature.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_2.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/b66290b5-eb39-4a27-8ca3-7630f6d42b97",
+        desc: "3.1 Analog Nature — Video AI UGC aplikasi gaya outdoor kasual Blue Sportswear."
+      },
+      {
+        name: "2.1 Courchevel.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_3.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/5a1365e2-a106-487f-b6d3-dd1872403d12",
+        desc: "2.1 Courchevel — Video AI UGC tampilan luxury winter look di pegunungan salju."
+      },
+      {
+        name: "2.2 Courchevel.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_4.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/a1cdad92-197c-41a0-836e-82fcbb4312be",
+        desc: "2.2 Courchevel — Video AI UGC momen musim dingin Courchevel."
+      },
+      {
+        name: "2.2 Blue Sportswear.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_5.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/861cb555-da65-4f6f-9062-4fea30f4c3f6",
+        desc: "2.2 Blue Sportswear — Video AI UGC detail rajutan & momen musim dingin Blue Sportswear."
+      },
+      {
+        name: "2.1 Blue Sportswear.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_6.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/d3b7a2d9-f0d5-4f77-9007-037d08b77d87",
+        desc: "2.1 Blue Sportswear — Video AI UGC alpine winter outfit diary Blue Sportswear."
+      },
+      {
+        name: "1.2 Paris.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_7.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/b68b7aed-9e56-48ce-996c-3872b78d568b",
+        desc: "1.2 Paris — Video AI UGC chic Parisian street style Blue Sportswear."
+      },
+      {
+        name: "1.1 Paris.mp4",
+        img: "assets/blue-sportswear/blue_sportswear_8.jpg",
+        video: "https://iframe.mediadelivery.net/embed/756896/d30392a9-7aa8-4470-8cb1-3765d8c1c40b",
+        desc: "1.1 Paris — Video AI UGC lookbook editorial jalanan kota Paris."
+      }
+    ]
+  },
+  {
     id: 'ai-design-yuntea',
     title: 'YUN’TEA',
     category: 'ai-visual',

@@ -540,6 +540,16 @@
         'Optimized in 9:16 Format for TikTok Ads, Reels & Product Showcases'
       ]
     },
+    'ai-ugc-blue-sportswear': {
+      shortDesc: '8 vertical AI UGC fashion & lifestyle videos across Analog Nature, Courchevel & Paris themes.',
+      challenge: 'Producing editorial AI UGC lookbook videos for Blue Sportswear across distinct outdoor and urban settings while preserving garment detail and consistent styling.',
+      solution: 'Generated 9:16 AI fashion creatives spanning Analog Nature, Alpine Winter Courchevel, and Chic Parisian Street Style themes with refined pacing and fast CDN streaming.',
+      results: [
+        '8 Official Fashion & Lifestyle AI UGC Assets Integrated',
+        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
+        'Optimized in 9:16 Format for Instagram Reels, TikTok Ads & Fashion Lookbooks'
+      ]
+    },
     'ai-design-yuntea': {
       shortDesc: 'Generative beverage AI artwork, ChatGPT image design & tea branding.',
       challenge: 'Creating refreshing, aesthetic, and modern tea beverage product visualizations using generative AI technology.',
