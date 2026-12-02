@@ -49,11 +49,9 @@ main, footer {
 .collection-meta span:last-child { white-space: nowrap; }
 #works .project-title { font-size: 19px; line-height: 1.35; letter-spacing: -.035em; font-weight: 500; margin: 0; color: #222; }
 #works .project-desc { color: #71716a; font-size: 12px; line-height: 1.5; margin: 0; }
-.collection-open { position: absolute; right: 12px; bottom: 12px; width: 36px; height: 36px; display: grid; place-items: center; background: #fffffff0; color: #222; border-radius: 50%; font-size: 20px; box-shadow: 0 2px 8px #00000010; transition: transform .25s ease; }
 @media (hover: hover) and (pointer: fine) {
   #works .project-card:hover { transform: translateY(-3px); box-shadow: none; }
-  #works .project-card:hover .project-thumb img, #works .project-card:hover .project-thumb video { transform: scale(1.025); }
-  #works .project-card:hover .collection-open { transform: rotate(45deg); }
+  #works .project-card:hover .project-thumb img, #works .project-thumb video { transform: scale(1.025); }
 }
 #works .project-card:focus-visible { outline: 2px solid #333; outline-offset: 6px; border-radius: 14px; }
 /* ==========================================================================

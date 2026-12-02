@@ -3721,8 +3721,7 @@ function initPortfolio() {
 
   // Dynamic Breakpoint-aware initial & increment count
   function getInitialCount() {
-    // Render the complete collection; image payloads stay lazy-loaded below the fold.
-    return PROJECTS.length;
+    return 6;
   }
 
   let visibleCount = getInitialCount();
@@ -3757,15 +3756,29 @@ function initPortfolio() {
 
     const baseCount = getInitialCount();
     const remaining = totalFiltered - visibleCount;
+    const isExpanded = visibleCount > baseCount && totalFiltered > baseCount;
 
-    if (remaining > 0) {
-      showMoreWrap.innerHTML = `
-        <button class="btn-show-more" id="btn-show-more">
-          <span>${uiText('showMore', 'Show More')}</span>
-          <span class="show-more-count">(${remaining} ${uiText('showMoreSuffix', 'more')})</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-      `;
+    if (remaining > 0 || isExpanded) {
+      let html = '';
+      if (remaining > 0) {
+        html += `
+          <button type="button" class="btn-show-more" id="btn-show-more">
+            <span>${uiText('showMore', 'Show More')}</span>
+            <span class="show-more-count">(${remaining} ${uiText('showMoreSuffix', 'more')})</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        `;
+      }
+      if (isExpanded) {
+        html += `
+          <button type="button" class="btn-show-more btn-show-less" id="btn-show-less">
+            <span>${uiText('showLess', 'Show Less')}</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+          </button>
+        `;
+      }
+      showMoreWrap.innerHTML = html;
+
       const btnMore = document.getElementById('btn-show-more');
       if (btnMore) {
         btnMore.addEventListener('click', () => {
@@ -3773,13 +3786,6 @@ function initPortfolio() {
           renderProjects(currentFilter, false);
         });
       }
-    } else if (visibleCount > baseCount && totalFiltered > baseCount) {
-      showMoreWrap.innerHTML = `
-        <button class="btn-show-more btn-show-less" id="btn-show-less">
-          <span>${uiText('showLess', 'Show Less')}</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;"><path d="M18 15l-6-6-6 6"/></svg>
-        </button>
-      `;
       const btnLess = document.getElementById('btn-show-less');
       if (btnLess) {
         btnLess.addEventListener('click', () => {
@@ -4015,7 +4021,6 @@ function initPortfolio() {
         ` : `
           <img src="${p.thumbnail}" alt="Preview ${projectTitle(p.title)}" ${loadingAttr} ${decodingAttr}${thumbImgStyle}>
         `}
-        <span class="collection-open" aria-hidden="true">↗</span>
       </div>
       <div class="project-content">
         <div class="collection-meta"><span>${localizedCat}</span><span>${p.items?.length ? p.items.length + ' ' + uiText('cardWorksUnit', 'karya') : (p.internalProject ? uiText('cardInternalVps', 'Internal • VPS') : (p.websiteUrl ? uiText('cardLiveWeb', 'Website live') : uiText('cardViewProj', 'Lihat proyek')))}</span></div>
