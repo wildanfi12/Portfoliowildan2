@@ -13,7 +13,7 @@
       navContact: 'Contact',
       navMenu: 'Menu',
       navClose: 'Close',
-      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic & AI Visual · YouTube · Website',
+      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic Design · YouTube · Website',
       heroRoleSub: 'Creative Designer, Video Editor & AI Creator · 500+ projects delivered',
       heroCtaTalk: 'Message on WhatsApp',
       heroCtaWork: 'View Selected Work',
@@ -26,13 +26,12 @@
       pill6: 'AI Creative',
       portfolioEyebrow: 'Portfolio',
       portfolioTitle: 'Selected Work',
-      portfolioDesc: 'Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, AI Visual Design, YouTube, and Web & Landing Pages.',
+      portfolioDesc: 'Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, YouTube, and Web & Landing Pages.',
       filterAll: 'All Projects',
       filterVideo: 'Video Editing',
       filterAiUgc: 'AI UGC Videos',
       filterAiMotion: 'AI Motion Videos',
       filterDesign: 'Graphic Design',
-      filterAiVisual: 'AI Visual Design',
       filterYoutube: 'YouTube',
       filterWeb: 'Website & Landing Pages',
       servicesEyebrow: 'Services',
@@ -59,11 +58,6 @@
       srv4Text: 'I design visual assets for brands, products, and digital campaigns, including social media posts, promotional banners, posters, carousels, product visuals, packaging concepts, and other marketing materials.',
       srv4Focus: 'Poster · Flyer · Logo · Banner · Carousel',
       srv4Link: 'View design works',
-      srv5Title: 'AI Visual Design',
-      srv5Desc: 'AI product photography, AI fashion concepts, and commercial visual campaigns.',
-      srv5Text: 'I produce commercial-grade visual assets using generative AI image generation, including studio-quality AI product photography, AI fashion editorials, visual campaigns, and realistic digital concepts for e-commerce and brand marketing.',
-      srv5Focus: 'AI Product Photography · AI Fashion · Visual Campaign',
-      srv5Link: 'View AI visual works',
       srv7Title: 'YouTube',
       srv7Desc: 'Long-form video, Shorts, and thumbnail design.',
       srv7Text: 'I handle end-to-end YouTube content production, from editing and storytelling to subtitles, sound design, pacing, thumbnails, and long-form video optimization for a stronger viewing experience.',
@@ -232,7 +226,7 @@
       navContact: 'Kontak',
       navMenu: 'Menu',
       navClose: 'Tutup',
-      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic & AI Visual · YouTube · Website',
+      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic Design · YouTube · Website',
       heroRoleSub: 'Creative Designer, Video Editor & Kreator AI · 500+ proyek selesai',
       heroCtaTalk: 'Hubungi via WhatsApp',
       heroCtaWork: 'Lihat Karya',
@@ -245,13 +239,12 @@
       pill6: 'Kreatif AI',
       portfolioEyebrow: 'Portofolio',
       portfolioTitle: 'Karya Pilihan',
-      portfolioDesc: 'Jelajahi proyek Video Editing, Video AI UGC, Video AI Motion, Desain Grafis, Desain Visual AI, YouTube, serta Website & Landing Page.',
+      portfolioDesc: 'Jelajahi proyek Video Editing, Video AI UGC, Video AI Motion, Desain Grafis, YouTube, serta Website & Landing Page.',
       filterAll: 'Semua Proyek',
       filterVideo: 'Video Editing',
       filterAiUgc: 'Video AI UGC',
       filterAiMotion: 'Video AI Motion',
       filterDesign: 'Desain Grafis',
-      filterAiVisual: 'Desain Visual AI',
       filterYoutube: 'YouTube',
       filterWeb: 'Website & Landing Page',
       servicesEyebrow: 'Layanan',
@@ -278,11 +271,6 @@
       srv4Text: 'Saya merancang aset visual untuk brand, produk, dan kampanye digital, termasuk unggahan media sosial, banner promosi, poster, carousel, visual produk, konsep kemasan, serta materi pemasaran lainnya.',
       srv4Focus: 'Poster · Flyer · Logo · Banner · Carousel',
       srv4Link: 'Lihat karya desain',
-      srv5Title: 'Desain Visual AI',
-      srv5Desc: 'Fotografi produk AI, konsep fashion AI, dan kampanye visual komersial.',
-      srv5Text: 'Saya memproduksi aset visual berstandar komersial menggunakan generasi gambar AI, mencakup fotografi produk AI setara studio, editorial fashion AI, kampanye visual, dan konsep digital realistis untuk e-commerce serta pemasaran brand.',
-      srv5Focus: 'Fotografi Produk AI · Fashion AI · Kampanye Visual',
-      srv5Link: 'Lihat karya visual AI',
       srv7Title: 'YouTube',
       srv7Desc: 'Video durasi panjang, Shorts, dan desain thumbnail.',
       srv7Text: 'Saya menangani produksi konten YouTube dari awal hingga akhir, mulai dari editing dan penceritaan hingga subtitel, tata suara, pengaturan tempo, thumbnail, serta optimasi video berdurasi panjang untuk pengalaman menonton yang kuat.',
@@ -448,7 +436,6 @@
       'ai-ugc': 'AI UGC Videos',
       'ai-motion': 'AI Motion Videos',
       'design': 'Graphic Design',
-      'ai-visual': 'AI Visual Design',
       'youtube': 'YouTube',
       'web': 'Website & Landing Pages'
     },
@@ -457,7 +444,6 @@
       'ai-ugc': 'Video AI UGC',
       'ai-motion': 'Video AI Motion',
       'design': 'Desain Grafis',
-      'ai-visual': 'Desain Visual AI',
       'youtube': 'YouTube',
       'web': 'Website & Landing Page'
     }
@@ -615,42 +601,6 @@
       results: [
         '9 Official Design Assets Integrated in the Howell Niaga Indonesia Collection',
         'Used for B2B marketing communications & trade exhibitions'
-      ]
-    },
-    'graphic-design-lamis-resto': {
-      shortDesc: 'Menu design, promotional posters, social media feeds & culinary banners.',
-      challenge: 'Presenting culinary menus and restaurant promotions in a visually appetizing way.',
-      solution: 'High-contrast culinary photography, clean menu typography, and warm color composition.',
-      results: [
-        '3 Official Design Assets Integrated in the Lamis Resto Collection',
-        'Used for restaurant promotions & social media'
-      ]
-    },
-    'graphic-design-andrey-juice-united': {
-      shortDesc: '12 visual & creative design assets for Juice United.',
-      challenge: 'Creating a consistent and attractive visual identity and marketing communication for Juice United.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
-      results: [
-        '12 Official Graphic Design Assets Integrated in the Juice United Collection',
-        'Used for promotional media & digital publications'
-      ]
-    },
-    'graphic-design-andrey-kalceri-cafe': {
-      shortDesc: '16 culinary menu & promotional visual assets for Kalceri Cafe.',
-      challenge: 'Creating an appetizing and aesthetic menu visual identity and promotional materials for Kalceri Cafe.',
-      solution: 'Professional graphic design with warm color composition, appetizing food photography, and structured menu layouts.',
-      results: [
-        '16 Official Graphic Design Assets Integrated in the Kalceri Cafe Collection',
-        'Used for promotional media, menu lists & social media publications'
-      ]
-    },
-    'graphic-design-andrey-lamis-resto': {
-      shortDesc: '9 visual & creative design assets for Lamis Resto.',
-      challenge: 'Creating a consistent and attractive visual identity and marketing communication for Lamis Resto.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
-      results: [
-        '9 Official Graphic Design Assets Integrated in the Lamis Resto Collection',
-        'Used for promotional media & digital publications'
       ]
     },
     'graphic-design-andrey-mind-mastery-tiktok': {

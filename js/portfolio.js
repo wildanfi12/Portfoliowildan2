@@ -1205,8 +1205,8 @@ const PROJECTS = [
   {
     id: 'ai-design-yuntea',
     title: 'YUN’TEA',
-    category: 'ai-visual',
-    categoryName: 'AI Visual Design',
+    category: 'design',
+    categoryName: 'Graphic Design',
     client: 'YUN’TEA',
     metric: '5 Aset AI Visual',
     thumbnail: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
@@ -1255,8 +1255,8 @@ const PROJECTS = [
   {
     id: 'ai-design-bluesportswear',
     title: 'Bluesportswear',
-    category: 'ai-visual',
-    categoryName: 'AI Visual Design',
+    category: 'design',
+    categoryName: 'Graphic Design',
     client: 'Bluesportswear',
     metric: '15 Aset AI Visual Fashion',
     thumbnail: 'assets/ai-design-bluesportswear/7.jpg',
@@ -1643,308 +1643,6 @@ const PROJECTS = [
         name: 'Howell — Commercial Greeting Poster 7',
         img: 'assets/howell/7.webp',
         desc: 'Desain poster ucapan komersial & acara perusahaan.'
-      }
-    ]
-  },
-  {
-    id: 'graphic-design-lamis-resto',
-    title: 'Lamis Resto',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Lamis Resto',
-    metric: '3 Aset Desain',
-    thumbnail: 'assets/lamis-resto/1.webp',
-    shortDesc: 'Folder Desain Grafis Lamis Resto — Menu Design, Promotional Posters, Social Media Feeds & Culinary Banners.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Lamis Resto. Mencakup desain poster menu spesial, materi promosi F&B, dan banner media sosial.',
-    challenge: 'Menyajikan menu kuliner dan promo restoran secara visual menggugah selera audiens.',
-    solution: 'Penggunaan fotografi kuliner kontras tinggi, tipografi menu yang bersih, dan komposisi warna hangat.',
-    results: [
-      '3 Aset Desain Resmi Terintegrasi di Folder Lamis Resto',
-      'Digunakan untuk promosi restoran & media sosial'
-    ],
-    tools: [
-      'Photoshop',
-      'Illustrator'
-    ],
-    embedVideo: 'assets/lamis-resto/1.webp',
-    items: [
-      {
-        name: 'Lamis Resto — Menu & Culinary Promo 1',
-        img: 'assets/lamis-resto/1.webp',
-        desc: 'Desain poster promosi menu spesial & culinary promo Lamis Resto.'
-      },
-      {
-        name: 'Lamis Resto — Culinary Special Poster 2',
-        img: 'assets/lamis-resto/2.webp',
-        desc: 'Desain poster promosi hidangan andalan Lamis Resto.'
-      },
-      {
-        name: 'Lamis Resto — Social Media Feeds 3',
-        img: 'assets/lamis-resto/3.webp',
-        desc: 'Desain banner feeds media sosial & materi cetak Lamis Resto.'
-      }
-    ]
-  },
-  {
-    id: 'graphic-design-andrey-juice-united',
-    title: 'Juice United — Product Highlight & Promo Series',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Juice United',
-    metric: '12 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
-    shortDesc: 'Folder Desain Grafis Juice United — 12 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Juice United dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 12 aset desain visual art, banner promosi, dan materi media sosial.',
-    challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Juice United yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
-    results: [
-      '12 Aset Desain Grafis Resmi Terintegrasi di Folder Juice United',
-      'Digunakan untuk media promosi & publikasi digital'
-    ],
-    tools: [
-      'Photoshop',
-      'Illustrator',
-      'Canva',
-      'Figma'
-    ],
-    embedVideo: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
-    items: [
-      {
-        name: 'Juice United — Visual Art 1',
-        img: 'assets/andrey-graphic-design/juice-united/1 Juni.webp',
-        desc: 'Desain visual art & materi promosi 1 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 2',
-        img: 'assets/andrey-graphic-design/juice-united/11 Juni.png',
-        desc: 'Desain visual art & materi promosi 11 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 3',
-        img: 'assets/andrey-graphic-design/juice-united/12.webp',
-        desc: 'Desain visual art & materi promosi 12.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 4',
-        img: 'assets/andrey-graphic-design/juice-united/13 Juni.webp',
-        desc: 'Desain visual art & materi promosi 13 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 5',
-        img: 'assets/andrey-graphic-design/juice-united/13.webp',
-        desc: 'Desain visual art & materi promosi 13.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 6',
-        img: 'assets/andrey-graphic-design/juice-united/15 Juni.png',
-        desc: 'Desain visual art & materi promosi 15 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 7',
-        img: 'assets/andrey-graphic-design/juice-united/19 Juni.webp',
-        desc: 'Desain visual art & materi promosi 19 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 8',
-        img: 'assets/andrey-graphic-design/juice-united/21 Juni.webp',
-        desc: 'Desain visual art & materi promosi 21 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 9',
-        img: 'assets/andrey-graphic-design/juice-united/3 Juni.png',
-        desc: 'Desain visual art & materi promosi 3 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 10',
-        img: 'assets/andrey-graphic-design/juice-united/5 Juni (2).webp',
-        desc: 'Desain visual art & materi promosi 5 Juni (2).png.'
-      },
-      {
-        name: 'Juice United — Visual Art 11',
-        img: 'assets/andrey-graphic-design/juice-united/7 Juni.png',
-        desc: 'Desain visual art & materi promosi 7 Juni.png.'
-      },
-      {
-        name: 'Juice United — Visual Art 12',
-        img: 'assets/andrey-graphic-design/juice-united/9 Juni.webp',
-        desc: 'Desain visual art & materi promosi 9 Juni.png.'
-      }
-    ]
-  },
-  {
-    id: 'graphic-design-andrey-kalceri-cafe',
-    title: 'Kalceri Cafe — Menu & Promotional Visuals',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Kalceri Cafe',
-    metric: '16 Aset Desain Grafis',
-    thumbnail: 'assets/kalceri-cafe/1.webp',
-    shortDesc: 'Folder Desain Grafis Kalceri Cafe — 16 Aset Menu & Visual Promosi Kuliner.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Kalceri Cafe dari folder Graphic Design/ANDREY DESIGN GRAPHIC/Kalceri Café Menu & Promotional Visuals. Berisi 16 aset desain menu cafe, promo visual kuliner, dan banner promosi media sosial.',
-    challenge: 'Menciptakan identitas visual menu dan materi promosi Kalceri Cafe yang menarik selera dan estetik.',
-    solution: 'Desain grafis profesional dengan komposisi warna hangat, fotografi makanan menggugah selera, dan tata letak menu terstruktur.',
-    results: [
-      '16 Aset Desain Grafis Resmi Terintegrasi di Folder Kalceri Cafe',
-      'Digunakan untuk media promosi, daftar menu & publikasi media sosial'
-    ],
-    tools: [
-      'Photoshop',
-      'Illustrator',
-      'Canva',
-      'Figma'
-    ],
-    embedVideo: 'assets/kalceri-cafe/1.webp',
-    items: [
-      {
-        name: 'Kalceri Cafe — Promo Visual 1 Juni Part 2',
-        img: 'assets/kalceri-cafe/1.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 1 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 1 Juni',
-        img: 'assets/kalceri-cafe/2.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 1 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 10 Juni Part 2',
-        img: 'assets/kalceri-cafe/3.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 10 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 10 Juni',
-        img: 'assets/kalceri-cafe/4.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 10 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 10',
-        img: 'assets/kalceri-cafe/5.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 10.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 13 Juni Part 2',
-        img: 'assets/kalceri-cafe/6.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 13 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 13 Juni',
-        img: 'assets/kalceri-cafe/7.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 13 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 16 Juni Part 2',
-        img: 'assets/kalceri-cafe/8.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 16 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 16 Juni',
-        img: 'assets/kalceri-cafe/9.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 16 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 19 Juni Part 2',
-        img: 'assets/kalceri-cafe/10.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 19 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 19 Juni',
-        img: 'assets/kalceri-cafe/11.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 19 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 2',
-        img: 'assets/kalceri-cafe/12.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 4 Juni Part 2',
-        img: 'assets/kalceri-cafe/13.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 4 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 4 Juni',
-        img: 'assets/kalceri-cafe/14.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 4 Juni.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 7 Juni Part 2',
-        img: 'assets/kalceri-cafe/15.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 7 Juni Part 2.'
-      },
-      {
-        name: 'Kalceri Cafe — Promo Visual 7 Juni',
-        img: 'assets/kalceri-cafe/16.webp',
-        desc: 'Desain visual art & materi promosi Kalceri Cafe 7 Juni.'
-      }
-    ]
-  },
-  {
-    id: 'graphic-design-andrey-lamis-resto',
-    title: 'Lamis Resto — Image Suite',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Lamis Resto',
-    metric: '9 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/lamis-resto/1.webp',
-    shortDesc: 'Folder Desain Grafis Lamis Resto — 9 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Lamis Resto dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 9 aset desain visual art, banner promosi, dan materi media sosial.',
-    challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Lamis Resto yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
-    results: [
-      '9 Aset Desain Grafis Resmi Terintegrasi di Folder Lamis Resto',
-      'Digunakan untuk media promosi & publikasi digital'
-    ],
-    tools: [
-      'Photoshop',
-      'Illustrator',
-      'Canva',
-      'Figma'
-    ],
-    embedVideo: 'assets/andrey-graphic-design/lamis-resto/1.webp',
-    items: [
-      {
-        name: 'Lamis Resto — Visual Art 1',
-        img: 'assets/andrey-graphic-design/lamis-resto/1.webp',
-        desc: 'Desain visual art & materi promosi 1.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 2',
-        img: 'assets/andrey-graphic-design/lamis-resto/10.webp',
-        desc: 'Desain visual art & materi promosi 10.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 3',
-        img: 'assets/andrey-graphic-design/lamis-resto/16.webp',
-        desc: 'Desain visual art & materi promosi 16.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 4',
-        img: 'assets/andrey-graphic-design/lamis-resto/2.webp',
-        desc: 'Desain visual art & materi promosi 2.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 5',
-        img: 'assets/andrey-graphic-design/lamis-resto/3.webp',
-        desc: 'Desain visual art & materi promosi 3.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 6',
-        img: 'assets/andrey-graphic-design/lamis-resto/7.webp',
-        desc: 'Desain visual art & materi promosi 7.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 7',
-        img: 'assets/andrey-graphic-design/lamis-resto/8.webp',
-        desc: 'Desain visual art & materi promosi 8.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 8',
-        img: 'assets/andrey-graphic-design/lamis-resto/9.webp',
-        desc: 'Desain visual art & materi promosi 9.png.'
-      },
-      {
-        name: 'Lamis Resto — Visual Art 9',
-        img: 'assets/andrey-graphic-design/lamis-resto/Carousel1.webp',
-        desc: 'Desain visual art & materi promosi Carousel1.png.'
       }
     ]
   },
@@ -2441,8 +2139,8 @@ const PROJECTS = [
   {
     id: 'ai-design-aussie-sawit',
     title: 'Aussie Sawit',
-    category: 'ai-visual',
-    categoryName: 'AI Visual Design',
+    category: 'design',
+    categoryName: 'Graphic Design',
     client: 'Aussie Sawit',
     metric: '6 Aset AI Visual & Carousel',
     thumbnail: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
@@ -2497,8 +2195,8 @@ const PROJECTS = [
   {
     id: 'ai-design-freelancer-ecourse',
     title: 'Freelancer E-Course with Rio Ramadhan',
-    category: 'ai-visual',
-    categoryName: 'AI Visual Design',
+    category: 'design',
+    categoryName: 'Graphic Design',
     client: 'Rio Ramadhan',
     metric: '3 Aset AI Visual',
     thumbnail: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.webp',
@@ -2538,8 +2236,8 @@ const PROJECTS = [
   {
     id: 'ai-design-howell-flash-sale',
     title: 'Howell Flash Sale',
-    category: 'ai-visual',
-    categoryName: 'AI Visual Design',
+    category: 'design',
+    categoryName: 'Graphic Design',
     client: 'PT. Howell Niaga Indonesia',
     metric: '12 Aset AI Visual & Banners',
     thumbnail: 'assets/howell-flash-sale/1.webp',
