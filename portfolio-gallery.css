@@ -1172,7 +1172,7 @@ html[data-theme="dark"] #works::before {
   opacity: 0.65;
 }
 html[data-theme="dark"] {
-  --background: #1a1a1b;
+  --background: #101012;
   --foreground: #ffffff;
   --ink: #ffffff;
   --accent: #d0ff71;
@@ -1532,7 +1532,7 @@ html:not([data-theme="dark"]) body {
 }
 
 html[data-theme="dark"] body {
-  background-color: #1a1a1b !important;
+  background-color: #101012 !important;
   color: #ffffff;
 }
 

@@ -59,17 +59,17 @@
     for (let i = 0; i < data.length; i += 4) {
       const r = Math.random();
       if (forDarkMode) {
-        if (r > 0.72) {
-          const val = 195 + Math.floor(Math.random() * 60);
+        if (r > 0.78) {
+          const val = 145 + Math.floor(Math.random() * 65);
           data[i] = val;
           data[i + 1] = val;
           data[i + 2] = val;
-          data[i + 3] = Math.floor(12 + Math.random() * 26);
-        } else if (r < 0.16) {
-          data[i] = 8;
-          data[i + 1] = 8;
-          data[i + 2] = 10;
-          data[i + 3] = Math.floor(10 + Math.random() * 20);
+          data[i + 3] = Math.floor(8 + Math.random() * 17);
+        } else if (r < 0.22) {
+          data[i] = 4;
+          data[i + 1] = 4;
+          data[i + 2] = 5;
+          data[i + 3] = Math.floor(14 + Math.random() * 24);
         } else {
           data[i + 3] = 0;
         }
