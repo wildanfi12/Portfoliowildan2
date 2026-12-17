@@ -1448,7 +1448,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'CV. Eastern Depo',
     metric: '6 Aset Desain Grafis',
-    thumbnail: 'assets/eastern-depo/1.webp',
+    thumbnail: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
     shortDesc: 'Folder Desain Grafis Eastern Depo — Promotional Flyers, Marketing Brochures, Holiday Greeting Posters & Social Feeds.',
     fullDesc: 'Folder koleksi resmi Desain Grafis untuk CV. Eastern Depo dari folder Graphic Design/Eastern Depo. Di dalamnya berisi 6 aset desain brosur promosi, poster ucapan hari besar nasional & keagamaan, serta materi publikasi media sosial.',
     challenge: 'Menyajikan komunikasi visual promosi produk & ucapan hari besar CV. Eastern Depo yang profesional dan komunikatif.',
@@ -1462,8 +1462,13 @@ const PROJECTS = [
       'Illustrator',
       'CorelDRAW'
     ],
-    embedVideo: 'assets/eastern-depo/1.webp',
+    embedVideo: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
     items: [
+      {
+        name: 'Eastern Depo — National Consumer Day Poster',
+        img: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
+        desc: 'Poster desain peringatan Hari Konsumen Nasional.'
+      },
       {
         name: 'Eastern Depo — Visual Branding & Feed 1',
         img: 'assets/eastern-depo/1.webp',
@@ -1483,11 +1488,6 @@ const PROJECTS = [
         name: 'Eastern Depo — International Labour Day Greeting',
         img: 'assets/eastern-depo/Hari Buruh Internasional (ED).webp',
         desc: 'Poster desain peringatan Hari Buruh Internasional CV. Eastern Depo.'
-      },
-      {
-        name: 'Eastern Depo — National Consumer Day Poster',
-        img: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
-        desc: 'Poster desain peringatan Hari Konsumen Nasional.'
       },
       {
         name: 'Eastern Depo — Ascension Day Celebration Poster',
@@ -1779,112 +1779,6 @@ const PROJECTS = [
     ]
   },
   {
-    id: 'graphic-design-andrey-onlymenjewellers',
-    title: 'Onlymenjewellers — Luxury Product Suite & Ads',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Onlymenjewellers',
-    metric: '16 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
-    shortDesc: 'Folder Desain Grafis Onlymenjewellers — 16 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Onlymenjewellers dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 16 aset desain visual art, banner promosi, dan materi media sosial.',
-    challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Onlymenjewellers yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
-    results: [
-      '16 Aset Desain Grafis Resmi Terintegrasi di Folder Onlymenjewellers',
-      'Digunakan untuk media promosi & publikasi digital'
-    ],
-    tools: [
-      'Photoshop',
-      'Illustrator',
-      'Canva',
-      'Figma'
-    ],
-    embedVideo: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
-    items: [
-      {
-        name: 'Onlymenjewellers — Visual Art 1',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/23.webp',
-        desc: 'Desain visual art & materi promosi 23.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 2',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.1.1.webp',
-        desc: 'Desain visual art & materi promosi 25.1.1.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 3',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.1.2.png',
-        desc: 'Desain visual art & materi promosi 25.1.2.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 4',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.1.3.png',
-        desc: 'Desain visual art & materi promosi 25.1.3.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 5',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.2.png',
-        desc: 'Desain visual art & materi promosi 25.2.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 6',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.3.1.png',
-        desc: 'Desain visual art & materi promosi 25.3.1.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 7',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.3.2.png',
-        desc: 'Desain visual art & materi promosi 25.3.2.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 8',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/25.3.3.png',
-        desc: 'Desain visual art & materi promosi 25.3.3.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 9',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.1.png',
-        desc: 'Desain visual art & materi promosi 26.1.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 10',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.2.1.webp',
-        desc: 'Desain visual art & materi promosi 26.2.1.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 11',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.2.2.png',
-        desc: 'Desain visual art & materi promosi 26.2.2.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 12',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.2.3.png',
-        desc: 'Desain visual art & materi promosi 26.2.3.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 13',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.1.webp',
-        desc: 'Desain visual art & materi promosi 26.3.1.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 14',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.2.webp',
-        desc: 'Desain visual art & materi promosi 26.3.2.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 15',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.3.png',
-        desc: 'Desain visual art & materi promosi 26.3.3.png.'
-      },
-      {
-        name: 'Onlymenjewellers — Visual Art 16',
-        img: 'assets/andrey-graphic-design/onlymenjewellers/26.3.4.webp',
-        desc: 'Desain visual art & materi promosi 26.3.4.png.'
-      }
-    ]
-  },
-  {
     id: 'graphic-design-andrey-saren-indah-bali',
     title: 'Saren Indah Bali — Resort & Travel Promotion',
     category: 'design',
@@ -2133,62 +2027,6 @@ const PROJECTS = [
         img: 'assets/elvorindo/stiker.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/a146406c-ba07-4316-99ae-22e485f46462',
         desc: 'Stiker Wa.mov — Video animasi motion graphics stiker WhatsApp Elvorindo.'
-      }
-    ]
-  },
-  {
-    id: 'ai-design-aussie-sawit',
-    title: 'Aussie Sawit',
-    category: 'design',
-    categoryName: 'Graphic Design',
-    client: 'Aussie Sawit',
-    metric: '6 Aset AI Visual & Carousel',
-    thumbnail: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
-    shortDesc: 'Folder AI Design Aussie Sawit — Generative AI Visuals, Single Image & Carousel Posts, Social Media Feeds & Promotional Art.',
-    fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Aussie Sawit dari folder Aussie Sawit Single Image & Carousel. Di dalamnya berisi 6 aset desain AI visual art & carousel Instagram ber-CTR tinggi.',
-    challenge: 'Menyajikan komunikasi visual edukasi & promosi industri perkebunan kelapa sawit secara estetik dan modern menggunakan AI.',
-    solution: 'Desain carousel nirkala & single image poster bertema perkebunan dengan tipografi bold dan ilustrasi AI presisi.',
-    results: [
-      '6 Aset AI Visual Single Image & Carousel Resmi Terintegrasi di Folder Aussie Sawit',
-      'Digunakan untuk konten publikasi & edukasi media sosial Aussie Sawit'
-    ],
-    tools: [
-      'ChatGPT',
-      'Leonardo AI',
-      'Photoshop',
-      'Canva'
-    ],
-    embedVideo: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
-    items: [
-      {
-        name: 'Aussie Sawit — Single Image & Carousel Art 1',
-        img: 'assets/aussie-sawit/1. 1.1 - Salin.webp',
-        desc: 'Desain poster utama Single Image / Cover Carousel Aussie Sawit.'
-      },
-      {
-        name: 'Aussie Sawit — Promotional Visual Concept 2',
-        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 10, 2026, 08_00_19 PM - Salin.webp',
-        desc: 'Desain visual promosi & edukasi industri kelapa sawit.'
-      },
-      {
-        name: 'Aussie Sawit — Educational Carousel Slide 3',
-        img: 'assets/aussie-sawit/4. ChatGPT Image Jul 23, 2026, 07_49_43 PM.webp',
-        desc: 'Desain slide carousel postingan media sosial Aussie Sawit.'
-      },
-      {
-        name: 'Aussie Sawit — Branding Visual Art 4',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 24, 2026, 08_32_26 PM.webp',
-        desc: 'Karya seni grafis visual branding Aussie Sawit.'
-      },
-      {
-        name: 'Aussie Sawit — Social Feeds Art 5',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_32_59 PM.webp',
-        desc: 'Desain feed postingan media sosial & promosi.'
-      },
-      {
-        name: 'Aussie Sawit — Creative Carousel Slide 6',
-        img: 'assets/aussie-sawit/ChatGPT Image Jul 29, 2026, 07_50_57 PM.webp',
-        desc: 'Desain slide informasi & penutup carousel Aussie Sawit.'
       }
     ]
   },

@@ -621,15 +621,6 @@
         'Used for promotional media & digital publications'
       ]
     },
-    'graphic-design-andrey-onlymenjewellers': {
-      shortDesc: '16 luxury product suite & advertising visual assets for Onlymenjewellers.',
-      challenge: 'Creating a consistent and attractive luxury visual identity and marketing communication for Onlymenjewellers.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
-      results: [
-        '16 Official Graphic Design Assets Integrated in the Onlymenjewellers Collection',
-        'Used for promotional media & digital publications'
-      ]
-    },
     'graphic-design-andrey-saren-indah-bali': {
       shortDesc: '7 resort & travel promotional visual assets for Saren Indah Bali.',
       challenge: 'Creating a consistent and attractive resort visual identity and marketing communication for Saren Indah Bali.',
@@ -666,15 +657,6 @@
         '2 Official Video Editing & Motion Assets Integrated',
         'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
         'Used for internal documentation & Elvorindo social media publications'
-      ]
-    },
-    'ai-design-aussie-sawit': {
-      shortDesc: 'Generative AI visuals, single image & carousel posts, social media feeds & promotional art.',
-      challenge: 'Presenting educational and promotional visual communications for the palm oil plantation industry in an aesthetic and modern way using AI.',
-      solution: 'Seamless carousel design and plantation-themed single image posters with bold typography and precise AI illustrations.',
-      results: [
-        '6 Official Single Image & Carousel AI Visual Assets Integrated',
-        'Used for Aussie Sawit social media publications & educational content'
       ]
     },
     'ai-design-freelancer-ecourse': {
