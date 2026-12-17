@@ -26,14 +26,13 @@
       pill6: 'AI Creative',
       portfolioEyebrow: 'Portfolio',
       portfolioTitle: 'Selected Work',
-      portfolioDesc: 'Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, AI Visual Design, Advertising, YouTube, and Web & Landing Pages.',
+      portfolioDesc: 'Explore projects across Video Editing, AI UGC, AI Motion, Graphic Design, AI Visual Design, YouTube, and Web & Landing Pages.',
       filterAll: 'All Projects',
       filterVideo: 'Video Editing',
       filterAiUgc: 'AI UGC Videos',
       filterAiMotion: 'AI Motion Videos',
       filterDesign: 'Graphic Design',
       filterAiVisual: 'AI Visual Design',
-      filterAds: 'Advertising',
       filterYoutube: 'YouTube',
       filterWeb: 'Website & Landing Pages',
       servicesEyebrow: 'Services',
@@ -69,7 +68,6 @@
       srv6Desc: 'Meta Ads, TikTok Ads, and promotional creatives.',
       srv6Text: 'I create visual content for digital advertising and promotional campaigns, including Meta and TikTok ad creatives, product-focused videos, promotional graphics, creative variations, and content designed to communicate offers clearly.',
       srv6Focus: 'Meta Ads · TikTok Ads · Promotional Creatives',
-      srv6Link: 'View advertising works',
       srv7Title: 'YouTube',
       srv7Desc: 'Long-form video, Shorts, and thumbnail design.',
       srv7Text: 'I handle end-to-end YouTube content production, from editing and storytelling to subtitles, sound design, pacing, thumbnails, and long-form video optimization for a stronger viewing experience.',
@@ -251,14 +249,13 @@
       pill6: 'Kreatif AI',
       portfolioEyebrow: 'Portofolio',
       portfolioTitle: 'Karya Pilihan',
-      portfolioDesc: 'Jelajahi proyek Video Editing, Video AI UGC, Video AI Motion, Desain Grafis, Desain Visual AI, Periklanan, YouTube, serta Website & Landing Page.',
+      portfolioDesc: 'Jelajahi proyek Video Editing, Video AI UGC, Video AI Motion, Desain Grafis, Desain Visual AI, YouTube, serta Website & Landing Page.',
       filterAll: 'Semua Proyek',
       filterVideo: 'Video Editing',
       filterAiUgc: 'Video AI UGC',
       filterAiMotion: 'Video AI Motion',
       filterDesign: 'Desain Grafis',
       filterAiVisual: 'Desain Visual AI',
-      filterAds: 'Periklanan',
       filterYoutube: 'YouTube',
       filterWeb: 'Website & Landing Page',
       servicesEyebrow: 'Layanan',
@@ -294,7 +291,6 @@
       srv6Desc: 'Meta Ads, TikTok Ads, dan materi kreatif promosi.',
       srv6Text: 'Saya membuat konten visual untuk periklanan digital dan kampanye promosi, termasuk materi iklan Meta dan TikTok, video fokus produk, grafik promosi, variasi kreatif, serta konten yang mengomunikasikan penawaran secara jelas.',
       srv6Focus: 'Meta Ads · TikTok Ads · Materi Kreatif Promosi',
-      srv6Link: 'Lihat karya periklanan',
       srv7Title: 'YouTube',
       srv7Desc: 'Video durasi panjang, Shorts, dan desain thumbnail.',
       srv7Text: 'Saya menangani produksi konten YouTube dari awal hingga akhir, mulai dari editing dan penceritaan hingga subtitel, tata suara, pengaturan tempo, thumbnail, serta optimasi video berdurasi panjang untuk pengalaman menonton yang kuat.',
@@ -461,7 +457,6 @@
       'ai-motion': 'AI Motion Videos',
       'design': 'Graphic Design',
       'ai-visual': 'AI Visual Design',
-      'ads': 'Advertising',
       'youtube': 'YouTube',
       'web': 'Website & Landing Pages'
     },
@@ -471,7 +466,6 @@
       'ai-motion': 'Video AI Motion',
       'design': 'Desain Grafis',
       'ai-visual': 'Desain Visual AI',
-      'ads': 'Periklanan',
       'youtube': 'YouTube',
       'web': 'Website & Landing Page'
     }
@@ -593,15 +587,6 @@
         '15 Official AI Fashion Editorial Visuals Integrated in the Bluesportswear Collection',
         'Consistent Model & Garment Detail Across Diverse Campaign Settings',
         'Used for social lookbooks, digital catalogs & fashion campaign creatives'
-      ]
-    },
-    'advertising-saratoga-landing-page': {
-      shortDesc: 'Product specification graphics, how-it-works visuals & high-conversion landing page ads.',
-      challenge: 'Increasing CTR and sales conversion for Saratoga advertising campaigns.',
-      solution: 'High-converting ad visual design with persuasive copywriting, bold color composition, and sales funnel layout.',
-      results: [
-        '11 Official Visual Advertising Assets Integrated in the Saratoga Collection',
-        'Used for Meta Ads, TikTok Ads & Landing Page campaigns'
       ]
     },
     'graphic-design-brand-logos': {
@@ -784,33 +769,6 @@
       results: [
         '12 Official AI Visual & Flash Sale Banner Assets Integrated',
         'Used for Howell Flash Sale e-commerce promotional campaigns & social media'
-      ]
-    },
-    'advertising-andreydigital-make-money': {
-      shortDesc: 'Digital product image ads, e-book cover design, landing page visuals & webinar ads.',
-      challenge: 'Increasing CTR and sales conversion for andreydigital.id advertising campaigns.',
-      solution: 'High-converting advertising visual design with persuasive copywriting, bold color composition, and sales funnel layout.',
-      results: [
-        '11 Official Visual Advertising Assets Integrated in the andreydigital.id Collection',
-        'Used for Meta Ads, TikTok Ads & Landing Page campaigns'
-      ]
-    },
-    'advertising-aussie-sawit-ads': {
-      shortDesc: 'High-CTR commercial image ads, carousel ad banners & promotional visuals.',
-      challenge: 'Increasing CTR and sales conversion for Aussie Sawit advertising campaigns.',
-      solution: 'High-converting advertising visual design with persuasive copywriting, bold color composition, and sales funnel layout.',
-      results: [
-        '6 Official Visual Advertising Assets Integrated in the Aussie Sawit Collection',
-        'Used for Meta Ads, TikTok Ads & Landing Page campaigns'
-      ]
-    },
-    'advertising-howell-official-store': {
-      shortDesc: 'Portrait & square e-commerce product ads, promotional banners & marketplace art.',
-      challenge: 'Increasing CTR and sales conversion for PT. Howell Niaga Indonesia advertising campaigns.',
-      solution: 'High-converting advertising visual design with persuasive copywriting, bold color composition, and sales funnel layout.',
-      results: [
-        '6 Official Visual Advertising Assets Integrated in the PT. Howell Niaga Indonesia Collection',
-        'Used for Meta Ads, TikTok Ads & Landing Page campaigns'
       ]
     },
     'youtube-doa-bangsa-tv': {
