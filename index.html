@@ -4887,7 +4887,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.12">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.13">
 </head>
 <body>
   <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
@@ -5265,35 +5265,36 @@
     <!-- STATS SECTION (BLACK PANEL, SCROLL COUNT-UP) -->
     <section class="stats-section" id="stats">
       <div class="shell">
-        <div class="stats-panel reveal-fade-up">
-          
-          <div class="eyebrow eyebrow-light">
-            <span data-i18n="statsEyebrow">By the numbers</span>
-          </div>
+        <div class="stats-panel stats-scroll-rise">
+          <div class="stats-panel-head">
+            <div class="eyebrow eyebrow-light stats-eyebrow">
+              <span data-i18n="statsEyebrow">By the numbers</span>
+            </div>
 
-          <h2 class="stats-h2">
-            <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="statsTitle">Proof in the work, not the words.</span></span>
-          </h2>
+            <h2 class="stats-h2">
+              <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="statsTitle">Proof in the work, not the words.</span></span>
+            </h2>
+          </div>
 
           <div class="stats-grid">
             
             <div class="stat-item reveal-fade-up" style="transition-delay: 0ms;">
               <div class="stat-val-box">
-                <span class="stat-num" data-target="500">500</span><span>+</span>
+                <span class="stat-num" data-target="500">500</span><span class="stat-suffix">+</span>
               </div>
               <p class="stat-label" data-i18n="stat1Label">Projects delivered</p>
             </div>
 
-            <div class="stat-item reveal-fade-up" style="transition-delay: 90ms;">
+            <div class="stat-item reveal-fade-up" style="transition-delay: 100ms;">
               <div class="stat-val-box">
-                <span class="stat-num" data-target="98">98</span><span>%</span>
+                <span class="stat-num" data-target="98">98</span><span class="stat-suffix">%</span>
               </div>
               <p class="stat-label" data-i18n="stat2Label">Client retention</p>
             </div>
 
-            <div class="stat-item reveal-fade-up" style="transition-delay: 180ms;">
+            <div class="stat-item reveal-fade-up" style="transition-delay: 200ms;">
               <div class="stat-val-box">
-                <span class="stat-num" data-target="30">30</span><span>+</span>
+                <span class="stat-num" data-target="30">30</span><span class="stat-suffix">+</span>
               </div>
               <p class="stat-label" data-i18n="stat3Label">Brands handled</p>
             </div>
@@ -6470,6 +6471,39 @@
         statNumbers.forEach(num => {
           num.textContent = num.getAttribute('data-target');
         });
+      }
+    }
+
+    /* Smooth scroll-driven rise for the dark stats panel (glides upward into place) */
+    const statsSectionEl = document.getElementById('stats');
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (statsSectionEl && statsPanel && !prefersReducedMotion) {
+      let statsRiseRaf = null;
+      const updateStatsRise = () => {
+        statsRiseRaf = null;
+        const rect = statsSectionEl.getBoundingClientRect();
+        const vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        const startY = vh * 1.05;
+        const endY = vh * 0.22;
+        const raw = (startY - rect.top) / Math.max(1, startY - endY);
+        const clamped = Math.max(0, Math.min(1, raw));
+        const eased = 1 - Math.pow(1 - clamped, 2.2);
+        const isCompact = window.innerWidth < 640;
+        const maxShift = isCompact ? 56 : 112;
+        const minScale = isCompact ? 0.97 : 0.94;
+        const y = (1 - eased) * maxShift;
+        const s = minScale + eased * (1 - minScale);
+        statsPanel.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) scale(${s.toFixed(4)})`;
+      };
+      const scheduleStatsRise = () => {
+        if (statsRiseRaf !== null) return;
+        statsRiseRaf = requestAnimationFrame(updateStatsRise);
+      };
+      updateStatsRise();
+      window.addEventListener('scroll', scheduleStatsRise, { passive: true });
+      window.addEventListener('resize', scheduleStatsRise, { passive: true });
+      if (lenis && typeof lenis.on === 'function') {
+        lenis.on('scroll', scheduleStatsRise);
       }
     }
 

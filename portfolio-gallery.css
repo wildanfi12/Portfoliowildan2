@@ -1767,4 +1767,155 @@ html[data-theme="dark"] .utility-divider {
   background: rgba(15, 15, 15, 0.18) !important;
 }
 
+/* ==========================================================================
+   SEAMLESS FILM-GRAIN FLOW & STATS PANEL (SCROLL-RISE + BALANCED LAYOUT)
+   ========================================================================== */
+#services,
+.stats-section,
+.experience-section,
+.tools-section,
+#testimonials,
+.marquee-section,
+.faq-section,
+html[data-theme="dark"] #services,
+html[data-theme="dark"] .stats-section,
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .tools-section,
+html[data-theme="dark"] #testimonials,
+html[data-theme="dark"] .marquee-section,
+html[data-theme="dark"] .faq-section {
+  background: transparent !important;
+}
+
+.stats-section {
+  padding-block: clamp(3rem, 6vw, 5.25rem) clamp(3.5rem, 6.5vw, 5.75rem) !important;
+  overflow-x: clip;
+  position: relative;
+}
+
+.stats-section .shell {
+  display: flex;
+  justify-content: center;
+}
+
+.stats-panel,
+html[data-theme="dark"] .stats-panel {
+  width: 100%;
+  margin-inline: auto;
+  border-radius: clamp(1.5rem, 2.4vw, 2.25rem);
+  background: #111112 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 28px 70px -30px rgba(15, 15, 18, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  padding: clamp(2.5rem, 5vw, 4.25rem) clamp(1.5rem, 4.5vw, 4.25rem) !important;
+  color: #ffffff;
+  text-align: center;
+  transform-origin: center top;
+  will-change: transform;
+}
+
+html[data-theme="dark"] .stats-panel {
+  box-shadow: 0 32px 80px -28px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.stats-panel-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: clamp(2rem, 3.6vw, 3rem);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stats-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.stats-h2 {
+  margin: 0.85rem auto 0 !important;
+  max-width: 30ch !important;
+  text-wrap: balance;
+  font-size: clamp(1.6rem, 3.1vw, 2.5rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.16;
+  letter-spacing: -0.028em !important;
+  color: #ffffff;
+}
+
+.stats-grid {
+  margin-top: 0 !important;
+  padding-top: clamp(1.25rem, 2.5vw, 2rem);
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.stat-item + .stat-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+@media (min-width: 640px) {
+  .stats-grid {
+    padding-top: clamp(2.25rem, 3.8vw, 3.25rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .stat-item {
+    padding: 0.35rem clamp(1rem, 2.5vw, 2.5rem);
+  }
+
+  .stat-item + .stat-item {
+    border-top: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+.stat-val-box {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.04em;
+  font-size: clamp(2.85rem, 5.4vw, 4.75rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.04em !important;
+  line-height: 0.98 !important;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-suffix {
+  color: #7c84ff;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .stat-suffix {
+  color: #d0ff71;
+}
+
+.stat-label {
+  margin-top: 0.8rem !important;
+  font-size: clamp(0.875rem, 1.05vw, 0.98rem) !important;
+  color: rgba(255, 255, 255, 0.64) !important;
+  letter-spacing: -0.005em;
+  line-height: 1.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stats-panel.stats-scroll-rise {
+    transform: none !important;
+    will-change: auto;
+  }
+}
+
 
