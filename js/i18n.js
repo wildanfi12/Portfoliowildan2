@@ -13,12 +13,10 @@
       navContact: 'Contact',
       navMenu: 'Menu',
       navClose: 'Close',
-      heroEyebrow: 'Creative Designer & AI Specialist',
-      heroTitle1: 'Turning Ideas Into',
-      heroTitle2: 'Visual Stories.',
-      heroRating: '500+ projects delivered',
-      heroCtaTalk: "Let's Talk",
-      heroCtaWork: 'View Work',
+      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic & AI Visual · Advertising · YouTube · Website',
+      heroRoleSub: 'Creative Designer, Video Editor & AI Creator · 500+ projects delivered',
+      heroCtaTalk: 'Message on WhatsApp',
+      heroCtaWork: 'View Selected Work',
       heroFlipTitle: 'Show next photo',
       pill1: 'Content Creator',
       pill2: 'Video Editor',
@@ -161,7 +159,7 @@
       overlaySocialsLabel: 'Socials',
       overlayWaDirect: 'Direct WhatsApp Chat',
       overlayLocalTime: 'Local time',
-      overlayStartLink: 'Direct WhatsApp Chat →',
+      overlayStartLink: 'Direct WhatsApp Chat',
       reqEyebrow: 'Start a project',
       reqTitle: "Tell us what you're building.",
       reqNameLabel: 'Name',
@@ -240,11 +238,9 @@
       navContact: 'Kontak',
       navMenu: 'Menu',
       navClose: 'Tutup',
-      heroEyebrow: 'Desainer Kreatif & Spesialis AI',
-      heroTitle1: 'Mengubah Ide Menjadi',
-      heroTitle2: 'Cerita Visual.',
-      heroRating: '500+ proyek terselesaikan',
-      heroCtaTalk: 'Mari Diskusi',
+      heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic & AI Visual · Advertising · YouTube · Website',
+      heroRoleSub: 'Creative Designer, Video Editor & Kreator AI · 500+ proyek selesai',
+      heroCtaTalk: 'Hubungi via WhatsApp',
       heroCtaWork: 'Lihat Karya',
       heroFlipTitle: 'Tampilkan foto berikutnya',
       pill1: 'Kreator Konten',
@@ -388,7 +384,7 @@
       overlaySocialsLabel: 'Media Sosial',
       overlayWaDirect: 'Chat WhatsApp Langsung',
       overlayLocalTime: 'Waktu lokal',
-      overlayStartLink: 'Chat WhatsApp Langsung →',
+      overlayStartLink: 'Chat WhatsApp Langsung',
       reqEyebrow: 'Mulai proyek',
       reqTitle: 'Ceritakan apa yang ingin Anda bangun.',
       reqNameLabel: 'Nama',
@@ -522,12 +518,22 @@
         'Optimized for TikTok, Instagram Reels & YouTube Shorts'
       ]
     },
+    'video-editing-global-brand-video-ads': {
+      shortDesc: '5 commercial video ads & product showcases for global brands (DJI Power 1000, Besque, Boost Ecom, HyperShell).',
+      challenge: 'Turning key product features across tech hardware, skincare/wellness, e-commerce, and outdoor gear into high-converting 9:16 vertical video ads.',
+      solution: 'Motion specification callouts, rhythmic 60fps pacing, clean kinetic typography, and crisp commercial sound design.',
+      results: [
+        '5 Official Global Brand Commercial Video Ads Integrated',
+        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
+        'Optimized for Instagram Reels, TikTok Ads & Meta Ads'
+      ]
+    },
     'video-editing-howell-video-product': {
-      shortDesc: 'Collection of 14 Howell product videos.',
-      challenge: 'Compiling 14 Howell product showcase videos into a unified, accessible project gallery.',
+      shortDesc: 'Collection of 10 Howell product videos.',
+      challenge: 'Compiling 10 Howell product showcase videos into a unified, accessible project gallery.',
       solution: 'Each product video is streamed directly in high definition with instant playlist navigation.',
       results: [
-        '14 product videos available in the project gallery.'
+        '10 product videos available in the project gallery.'
       ]
     },
     'video-editing-mid-layer': {
@@ -596,16 +602,6 @@
       results: [
         '11 Official Visual Advertising Assets Integrated in the Saratoga Collection',
         'Used for Meta Ads, TikTok Ads & Landing Page campaigns'
-      ]
-    },
-    'video-editing-andrey-ai-video-bootcamp': {
-      shortDesc: '7 AI video collections, motion graphics & prompt engineering showcases.',
-      challenge: 'Delivering all 7 AI Video Bootcamp works in HD/4K quality with instant streaming, zero buffering, and no watermarks.',
-      solution: 'High-speed video player integration, interactive 7-video playlist navigation inside the modal, and global CDN optimization.',
-      results: [
-        '7 Official Showcase Videos Integrated',
-        'Precision Thumbnails & Ad-Free HD Player',
-        'Content Format Ready for Social Media (Reels, TikTok, Shorts & Portfolio)'
       ]
     },
     'graphic-design-brand-logos': {
@@ -735,16 +731,6 @@
         'Optimized for Social Media Publications, Corporate Documentation & Official Archives'
       ]
     },
-    'video-editing-cari-tofu': {
-      shortDesc: '19 animation, parody, Shorts/Reels & sound design videos.',
-      challenge: 'Creating entertaining and viral comedy parody animations and video edits for TikTok & Instagram Reels.',
-      solution: 'Dynamic character animation keyframing, rhythmic comedy dialogue, kinetic captions, and comedic sound design.',
-      results: [
-        '19 Official Animation & Commercial Reels Video Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Boosted viewer engagement & organic social media reach'
-      ]
-    },
     'video-editing-elvorindo': {
       shortDesc: 'Event gathering coverage video & animated WhatsApp stickers.',
       challenge: 'Documenting memorable moments from the Elvorindo Gathering event and creating creative animated sticker content.',
@@ -753,46 +739,6 @@
         '2 Official Video Editing & Motion Assets Integrated',
         'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
         'Used for internal documentation & Elvorindo social media publications'
-      ]
-    },
-    'video-editing-andrey-andreydigital-make-money-vads': {
-      shortDesc: '5 educational & high-conversion digital product video ad variations.',
-      challenge: 'Creating 5 commercial video ad variations for digital products with high first-3-second retention to maximize campaign ROAS.',
-      solution: 'Kinetic typography, rhythmic editing pacing, and professional sound design.',
-      results: [
-        '5 Official Commercial Video Ads Integrated',
-        'Instant HD Playback with Zero Buffering & Ad-Free',
-        'Video Ad Format Ready for Instagram Reels, TikTok Ads & Facebook Ads'
-      ]
-    },
-    'video-editing-andrey-content-creator-ai': {
-      shortDesc: 'Commercial video series & educational AI vlogs.',
-      challenge: 'Packaging cheerful educational vlog content and commercial recipes with dynamic pacing and strong visual hooks.',
-      solution: 'Dynamic cuts, trending audio integration, and crisp HD delivery.',
-      results: [
-        '2 Official Commercial AI Videos Integrated',
-        'Instant HD Playback with Zero Buffering & Ad-Free',
-        'Format Ready for YouTube Shorts, Instagram Reels & TikTok'
-      ]
-    },
-    'video-editing-andrey-food-vlog-ai': {
-      shortDesc: '6 cinematic culinary generative AI video assets.',
-      challenge: 'Presenting appetizing generative AI culinary visuals with fast editing tempo and high visual fidelity.',
-      solution: 'Appetizing food visual optimization, rhythmic motion cuts, and responsive playback.',
-      results: [
-        '6 Official Culinary AI Commercial Videos Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free',
-        'Optimized for Instagram Reels, TikTok & YouTube Shorts'
-      ]
-    },
-    'video-editing-andrey-ponds-acne-solution': {
-      shortDesc: '11 commercial AI skincare video assets.',
-      challenge: 'Packaging clinical skincare messaging and aesthetic acne care visuals into convincing high-resolution commercial video content.',
-      solution: 'Glowing and healthy skin visual optimization, clean pacing, and responsive HD playback.',
-      results: [
-        '11 Official Skincare Commercial Videos Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free',
-        'Optimized for Instagram Reels, TikTok & YouTube Shorts'
       ]
     },
     'ai-design-aussie-sawit': {
@@ -838,16 +784,6 @@
       results: [
         '12 Official AI Visual & Flash Sale Banner Assets Integrated',
         'Used for Howell Flash Sale e-commerce promotional campaigns & social media'
-      ]
-    },
-    'motion-graphics-se-indonesia': {
-      shortDesc: '1 commercial motion short clip & AI food motion video.',
-      challenge: 'Packaging visual storytelling and Se_Indonesia food motion animation into a high-energy promotional clip.',
-      solution: 'Rhythmic motion editing, AI food motion generation, kinetic title animation, and professional color grading.',
-      results: [
-        '1 Official Commercial Motion Graphics Video Asset Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free',
-        'Used for Se_Indonesia social media publications & promotional campaigns'
       ]
     },
     'advertising-andreydigital-make-money': {
@@ -1129,6 +1065,7 @@
     if (typeof window.refreshPortfolioLanguage === 'function') {
       window.refreshPortfolioLanguage();
     }
+    window.dispatchEvent(new CustomEvent('portfolioLangChange', { detail: { lang } }));
   };
 
   function initLangSystem() {

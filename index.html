@@ -8,7 +8,7 @@
   <meta name="author" content="Wildan Firdaus" />
   <meta name="keywords" content="Wildan Firdaus, video editor, content creator, motion designer, graphic designer, AI creative, social media specialist, portfolio, Indonesia" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="theme-color" content="#1a1a1b" />
 
   <link rel="canonical" href="https://wildanportfolio.site/" />
 
@@ -39,10 +39,10 @@
   <!-- Bunny Stream CDN: preconnect for faster video loading -->
   <link rel="preconnect" href="https://iframe.mediadelivery.net" crossorigin>
 
-  <!-- Google Fonts: Onest -->
+  <!-- Google Fonts: Onest + Syne -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 
   <!-- Instant Theme Initialization (Prevents Flash of Unstyled Theme) -->
   <script>
@@ -87,16 +87,16 @@
        ========================================================================== */
     :root {
       --background: #ffffff;
-      --foreground: #111111;
-      --ink: #0a0a0a;
-      --muted: #8d8d8d;
-      --subtle: #b6b6b6;
+      --foreground: #303030;
+      --ink: #1a1a1b;
+      --muted: #6e6e73;
+      --subtle: #9e9ea6;
       --line: #e6e5e2;
-      --surface: #f1f0ee;
-      --surface-2: #e3e2df;
-      --accent: #b15f2c;
-      --accent-from: #cf8047;
-      --accent-to: #97501f;
+      --surface: #f5f5f7;
+      --surface-2: #e8e8ec;
+      --accent: #5e67e6;
+      --accent-from: #5e67e6;
+      --accent-to: #4c55d6;
       --hero-from: #ecebe9;
       --hero-to: #c9c9c9;
 
@@ -358,26 +358,14 @@
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
       font-size: 0.875rem;
       font-weight: 500;
-    }
-    .eyebrow-dot {
-      width: 0.375rem;
-      height: 0.375rem;
-      border-radius: var(--radius-pill);
     }
     .eyebrow-dark {
       color: rgba(17, 17, 17, 0.7);
     }
-    .eyebrow-dark .eyebrow-dot {
-      background: rgba(17, 17, 17, 0.5);
-    }
     .eyebrow-light {
       color: rgba(255, 255, 255, 0.7);
-    }
-    .eyebrow-light .eyebrow-dot {
-      background: rgba(255, 255, 255, 0.6);
     }
     .eyebrow-badge {
       border: 1px solid var(--line);
@@ -2223,17 +2211,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: rgba(17, 17, 17, 0.45);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-    .service-expand-label::before {
-      content: '';
       display: inline-block;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
     }
 
     .service-expand-text {
@@ -3333,16 +3311,7 @@
     .overlay-badge-dot-wrap {
       display: flex;
       align-items: center;
-      gap: 0.4rem;
       margin-bottom: 0.2rem;
-    }
-    .overlay-pulse-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 8px #10b981;
-      animation: pulseGreen 2s infinite;
     }
     .overlay-profile-name {
       font-size: 1.35rem;
@@ -3553,7 +3522,7 @@
     }
     .modal-control:focus-visible {
       border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(177, 95, 44, 0.16);
+      box-shadow: 0 0 0 3px rgba(94, 103, 230, 0.18);
     }
 
     .modal-footer {
@@ -4619,9 +4588,6 @@
     html[data-theme="dark"] .eyebrow-dark {
       color: rgba(244, 244, 246, 0.78);
     }
-    html[data-theme="dark"] .eyebrow-dark .eyebrow-dot {
-      background: rgba(244, 244, 246, 0.65);
-    }
     html[data-theme="dark"] .eyebrow-badge {
       background: rgba(255, 255, 255, 0.04);
       border-color: rgba(255, 255, 255, 0.12);
@@ -4921,7 +4887,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.3">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.12">
 </head>
 <body>
   <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
@@ -4991,85 +4957,51 @@
        ========================================================================== -->
   <main id="main">
 
-    <!-- HERO SECTION (#home) -->
+    <!-- HERO SECTION (#home) — OPSI 2: ICONIC CENTERED STACK -->
     <section id="home">
-      
-      <!-- Hero Content Shell -->
-      <div class="shell hero-shell">
-        
-        <!-- Left Column -->
-        <div class="hero-left">
-          
-          <div class="eyebrow eyebrow-dark reveal-fade-up" style="transition-delay: 200ms;">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="heroEyebrow">Creative Designer & AI Specialist</span>
+      <div class="hero-stacked-stage">
+        <div class="shell hero-shell hero-stacked-shell">
+          <div class="hero-portrait-col reveal-fade-up" style="transition-delay: 120ms;">
+            <!-- 3D Standalone Photo Card Stage -->
+            <div class="portrait-box" id="heroPortraitStage">
+              <div class="portrait-card-flip" id="heroPortraitFlip" role="button" tabindex="0" aria-label="Tampilkan foto berikutnya" title="Tampilkan foto berikutnya" data-i18n-title="heroFlipTitle">
+                <!-- FRONT FACE (0°) -->
+                <div class="portrait-face front">
+                  <img src="assets/1.jpg" alt="Wildan Fi — Portrait (1)" class="portrait-photo" id="frontPortraitPhoto" width="1200" height="1600" fetchpriority="high" decoding="async">
+                </div>
+
+                <!-- BACK FACE (180°) -->
+                <div class="portrait-face back">
+                  <img src="assets/2.jpg" alt="Wildan Fi — Portrait (2)" class="portrait-photo" id="backPortraitPhoto" width="960" height="1280" decoding="async">
+                </div>
+              </div>
+            </div>
           </div>
 
-          <h1 class="hero-title" id="hero-title">
-            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 250ms;" data-i18n="heroTitle1">Turning Ideas Into</span></span>
-            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 370ms;" data-i18n="heroTitle2">Visual Stories.</span></span>
+          <h1 class="hero-title hero-stacked-name" id="hero-title">
+            <span class="reveal-line-wrap"><span class="reveal-line" style="transition-delay: 180ms;">WILDAN FI<span class="hero-name-dot" aria-hidden="true">.</span></span></span>
           </h1>
 
-          <div class="rating-row reveal-fade-up" style="transition-delay: 500ms;">
-            <span class="rating-text" data-i18n="heroRating">500+ projects delivered</span>
+          <div class="hero-stacked-copy reveal-fade-up" style="transition-delay: 240ms;">
+            <p class="hero-stacked-scope" data-i18n="heroScopeLine">
+              Video Editing · AI UGC &amp; Motion · Graphic &amp; AI Visual · Advertising · YouTube · Website
+            </p>
+            <p class="hero-stacked-sub" data-i18n="heroRoleSub">
+              Creative Designer, Video Editor &amp; AI Creator · 500+ projects delivered
+            </p>
           </div>
 
-          <div class="hero-ctas reveal-fade-up" style="transition-delay: 750ms;">
-            <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="btn-pill pill-dark pill-with-arrow">
-              <span class="pill-inner">
-                <span data-i18n="heroCtaTalk">Let's Talk</span>
-                <span class="pill-badge arrow-right">
-                  <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
-              </span>
+          <div class="hero-ctas reveal-fade-up" style="transition-delay: 300ms;">
+            <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="hero-btn-primary">
+              <span data-i18n="heroCtaTalk">Message on WhatsApp</span>
             </a>
 
-            <button class="btn-pill pill-outline pill-no-arrow" data-target="works">
-              <span class="pill-inner">
-                <span data-i18n="heroCtaWork">View Work</span>
-              </span>
+            <button type="button" class="hero-btn-secondary" data-target="works">
+              <span data-i18n="heroCtaWork">View Selected Work</span>
             </button>
           </div>
-
         </div>
-
-        <!-- Right Column -->
-        <div class="hero-right">
-          
-          <!-- 3D Standalone Photo Card Stage -->
-          <div class="portrait-box reveal-fade-up" id="heroPortraitStage" style="transition-delay: 350ms;">
-            <div class="portrait-card-flip" id="heroPortraitFlip" role="button" tabindex="0" aria-label="Tampilkan foto berikutnya" title="Tampilkan foto berikutnya" data-i18n-title="heroFlipTitle">
-              
-              <!-- FRONT FACE (0°) - Cafe Portrait (Foto 1) -->
-              <div class="portrait-face front">
-                <img src="assets/1.jpg" alt="Wildan — Cafe Portrait (1)" class="portrait-photo" id="frontPortraitPhoto" width="1200" height="1600" fetchpriority="high" decoding="async">
-              </div>
-
-              <!-- BACK FACE (180°) - Office Portrait (Foto 2) -->
-              <div class="portrait-face back">
-                <img src="assets/2.jpg" alt="Wildan Firdaus — Office Portrait (2)" class="portrait-photo" id="backPortraitPhoto" width="960" height="1280" decoding="async">
-              </div>
-
-            </div>
-          </div>
-
-          <!-- Micro Profile & Tags Bar below Photo Card -->
-          <div class="hero-partners-wrap reveal-fade-up" style="transition-delay: 500ms;">
-            <span class="hero-partners-label">Wildan Firdaus</span>
-            <div class="hero-partners-pills">
-              <span class="partner-pill" data-i18n="pill1">Content Creator</span>
-              <span class="partner-pill" data-i18n="pill2">Video Editor</span>
-              <span class="partner-pill" data-i18n="pill3">Social Media Specialist</span>
-              <span class="partner-pill" data-i18n="pill4">Graphic Designer</span>
-              <span class="partner-pill" data-i18n="pill5">Motion Designer</span>
-              <span class="partner-pill" data-i18n="pill6">AI Creative</span>
-            </div>
-          </div>
-
-        </div>
-
       </div>
-
     </section>
 
 
@@ -5115,7 +5047,6 @@
       <div class="shell">
         
         <div class="eyebrow eyebrow-dark reveal-fade-up">
-          <span class="eyebrow-dot"></span>
           <span data-i18n="servicesEyebrow">Services</span>
         </div>
 
@@ -5132,7 +5063,7 @@
               <h3 class="service-title" data-i18n="srv1Title">Video Editing</h3>
               <p class="service-desc" data-i18n="srv1Desc">Editing Reels, TikTok, commercial videos, and podcast production.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-01" role="region" aria-labelledby="service-header-01">
@@ -5147,7 +5078,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="video">
                       <span data-i18n="srv1Link">View video works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5162,7 +5092,7 @@
               <h3 class="service-title" data-i18n="srv2Title">AI UGC Videos</h3>
               <p class="service-desc" data-i18n="srv2Desc">AI influencer, testimonial, and high-converting product UGC video creatives.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-02" role="region" aria-labelledby="service-header-02">
@@ -5177,7 +5107,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ai-ugc">
                       <span data-i18n="srv2Link">View AI UGC works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5192,7 +5121,7 @@
               <h3 class="service-title" data-i18n="srv3Title">AI Motion Videos</h3>
               <p class="service-desc" data-i18n="srv3Desc">Image-to-video, AI cinematic storytelling, and AI-driven product animation.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-03" role="region" aria-labelledby="service-header-03">
@@ -5207,7 +5136,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ai-motion">
                       <span data-i18n="srv3Link">View AI motion works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5222,7 +5150,7 @@
               <h3 class="service-title" data-i18n="srv4Title">Graphic Design</h3>
               <p class="service-desc" data-i18n="srv4Desc">Poster, flyer, logo, banner, and social media carousels.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-04" role="region" aria-labelledby="service-header-04">
@@ -5237,7 +5165,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="design">
                       <span data-i18n="srv4Link">View design works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5252,7 +5179,7 @@
               <h3 class="service-title" data-i18n="srv5Title">AI Visual Design</h3>
               <p class="service-desc" data-i18n="srv5Desc">AI product photography, AI fashion concepts, and commercial visual campaigns.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-05" role="region" aria-labelledby="service-header-05">
@@ -5267,7 +5194,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ai-visual">
                       <span data-i18n="srv5Link">View AI visual works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5282,7 +5208,7 @@
               <h3 class="service-title" data-i18n="srv6Title">Advertising</h3>
               <p class="service-desc" data-i18n="srv6Desc">Meta Ads, TikTok Ads, and promotional creatives.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-06" role="region" aria-labelledby="service-header-06">
@@ -5297,7 +5223,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="ads">
                       <span data-i18n="srv6Link">View advertising works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5312,7 +5237,7 @@
               <h3 class="service-title" data-i18n="srv7Title">YouTube</h3>
               <p class="service-desc" data-i18n="srv7Desc">Long-form video, Shorts, and thumbnail design.</p>
               <div class="service-badge" aria-hidden="true">
-                <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="service-toggle-sign">+</span>
               </div>
             </button>
             <div class="service-expand-panel" id="service-panel-07" role="region" aria-labelledby="service-header-07">
@@ -5327,7 +5252,6 @@
                     </div>
                     <a href="#works" class="service-explore-link service-filter-link" data-filter="youtube">
                       <span data-i18n="srv7Link">View YouTube works</span>
-                      <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:12px; height:12px;"><path d="M7 17 17 7M8 7h9v9"/></svg>
                     </a>
                   </div>
                 </div>
@@ -5344,7 +5268,6 @@
         <div class="stats-panel reveal-fade-up">
           
           <div class="eyebrow eyebrow-light">
-            <span class="eyebrow-dot"></span>
             <span data-i18n="statsEyebrow">By the numbers</span>
           </div>
 
@@ -5386,7 +5309,6 @@
       <div class="shell">
         <div class="experience-header">
           <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
-            <span class="eyebrow-dot"></span>
             <span data-i18n="expEyebrow">Career History</span>
           </div>
           <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="expTitle">Work Experience</h2>
@@ -5438,7 +5360,6 @@
       <div class="shell">
         <div class="tools-header reveal-fade-up">
           <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
-            <span class="eyebrow-dot"></span>
             <span data-i18n="toolsEyebrow">Tools & Stack</span>
           </div>
           <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="toolsTitle">Software & Generative AI Stack</h2>
@@ -5712,7 +5633,6 @@
       <div class="shell">
         <div class="portfolio-header">
           <div class="eyebrow eyebrow-dark eyebrow-badge reveal-fade-up">
-            <span class="eyebrow-dot"></span>
             <span data-i18n="testiEyebrow">Client Feedback</span>
           </div>
           <h2 class="portfolio-h2">
@@ -5821,7 +5741,6 @@
       <div class="shell">
         <div class="tools-header reveal-fade-up">
           <div class="eyebrow eyebrow-dark eyebrow-badge" style="margin-bottom:0.75rem;">
-            <span class="eyebrow-dot"></span>
             <span data-i18n="faqEyebrow">Questions</span>
           </div>
           <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em;" data-i18n="faqTitle">Frequently Asked Questions</h2>
@@ -5886,12 +5805,9 @@
           <span class="reveal-line-wrap"><span class="reveal-line" data-i18n="footerCta2">Let's get to work.</span></span>
         </h2>
 
-        <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="btn-pill pill-light pill-with-arrow">
+        <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="btn-pill pill-light pill-no-arrow">
           <span class="pill-inner">
             <span data-i18n="footerWaBtn">WhatsApp Me</span>
-            <span class="pill-badge arrow-up-right">
-              <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
-            </span>
           </span>
         </a>
       </div>
@@ -6002,7 +5918,6 @@
           <img src="assets/wildan-profile.jpg" alt="Wildan" class="overlay-profile-avatar" width="768" height="1024" loading="lazy" decoding="async">
           <div>
             <div class="overlay-badge-dot-wrap">
-              <span class="overlay-pulse-dot"></span>
               <span style="font-size:0.72rem; color:#34d399; font-weight:500;" data-i18n="overlayAvail">Available for Projects</span>
             </div>
             <h3 class="overlay-profile-name">Wildan</h3>
@@ -6030,22 +5945,21 @@
           <div class="overlay-contact-item">
             <span class="overlay-contact-label" data-i18n="overlaySocialsLabel">Socials</span>
             <div style="display:flex; gap:0.75rem;">
-              <a href="https://instagram.com/wildanfii/" target="_blank" rel="noopener" style="color:var(--accent-from);">Instagram ↗</a>
-              <a href="https://www.linkedin.com/in/wildan-firdaus-bb510a3a7/" target="_blank" rel="noopener" style="color:var(--accent-from);">LinkedIn ↗</a>
+              <a href="https://instagram.com/wildanfii/" target="_blank" rel="noopener" style="color:var(--accent-from);">Instagram</a>
+              <a href="https://www.linkedin.com/in/wildan-firdaus-bb510a3a7/" target="_blank" rel="noopener" style="color:var(--accent-from);">LinkedIn</a>
             </div>
           </div>
         </div>
 
         <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="overlay-wa-btn">
           <span data-i18n="overlayWaDirect">Chat WhatsApp Langsung</span>
-          <svg class="icon icon-stroke" viewBox="0 0 24 24" style="width:1.1em; height:1.1em;"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
       </div>
     </div>
 
     <div class="shell nav-overlay-bottom">
       <span><span data-i18n="overlayLocalTime">Local time</span> — <span id="overlay-live-time">9:41am</span> • <span data-i18n="overlayLocVal">Remote Worldwide</span></span>
-      <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="overlay-start-link" data-i18n="overlayStartLink">Chat WhatsApp Langsung →</a>
+      <a href="https://wa.me/6282250561757" target="_blank" rel="noopener" class="overlay-start-link" data-i18n="overlayStartLink">Chat WhatsApp Langsung</a>
     </div>
   </div>
 
@@ -6063,7 +5977,6 @@
       <div id="modal-form-wrap">
         <div class="modal-header">
           <div class="eyebrow eyebrow-dark">
-            <span class="eyebrow-dot" style="background:var(--accent);"></span>
             <span data-i18n="reqEyebrow">Start a project</span>
           </div>
           <h2 class="modal-h2" data-i18n="reqTitle">Tell us what you're building.</h2>
@@ -6087,12 +6000,9 @@
 
           <div class="modal-footer">
             <span class="modal-reply-note" data-i18n="reqNote">Redirects to instant WhatsApp chat.</span>
-            <button type="submit" class="btn-pill pill-dark pill-with-arrow" id="modal-submit-btn">
+            <button type="submit" class="btn-pill pill-dark pill-no-arrow" id="modal-submit-btn">
               <span class="pill-inner">
                 <span id="submit-btn-text" data-i18n="reqSubmit">Send request</span>
-                <span class="pill-badge arrow-up-right">
-                  <svg class="icon icon-stroke" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                </span>
               </span>
             </button>
           </div>
@@ -6159,7 +6069,7 @@
         <button class="zoom-btn" id="zoom-out-btn" title="Perkecil" aria-label="Perkecil gambar" data-i18n-title="zoomOutTitle">−</button>
         <button class="zoom-btn" id="zoom-reset-btn" title="Atur ulang zoom" aria-label="Atur ulang zoom" data-i18n-title="zoomResetTitle">100%</button>
         <button class="zoom-btn" id="zoom-in-btn" title="Perbesar" aria-label="Perbesar gambar" data-i18n-title="zoomInTitle">+</button>
-        <button class="zoom-btn" id="zoom-open-btn" title="Buka gambar asli" aria-label="Buka gambar asli di tab baru" data-i18n-title="zoomOpenTitle">↗</button>
+        <button class="zoom-btn" id="zoom-open-btn" title="Buka gambar asli" aria-label="Buka gambar asli di tab baru" data-i18n-title="zoomOpenTitle">Full</button>
         <button class="zoom-btn zoom-close-btn" id="zoom-close-btn" title="Tutup" aria-label="Tutup pratinjau" data-i18n-title="zoomCloseTitle">✕</button>
       </div>
     </div>
@@ -6175,13 +6085,13 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.39"></script>
+  <script src="js/i18n.js?v=5.46"></script>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.42"></script>
+  <script src="js/portfolio.js?v=5.44"></script>
 
-  <!-- Interactive Studio Background Canvas -->
-  <script src="js/studio-bg.js?v=1.0"></script>
+  <!-- Animated Analog Film Grain Background -->
+  <script src="js/studio-bg.js?v=2.4"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js?v=1.0"></script>
@@ -6843,12 +6753,17 @@
 
       // Seamless bidirectional face updater:
       // Works perfectly whether scrolling down or up, clicking forward or backward
+      const counterEl = document.getElementById('hero-portrait-counter');
       function updateFaces(angle) {
         const k = Math.round(angle / 180);
         const activeIdx = ((k % 3) + 3) % 3;
         const delta = angle - k * 180;
         const neighborK = delta >= 0 ? k + 1 : k - 1;
         const neighborIdx = ((neighborK % 3) + 3) % 3;
+
+        if (counterEl) {
+          counterEl.textContent = `0${activeIdx + 1} / 03`;
+        }
 
         if (Math.abs(k % 2) === 0) {
           // Front face is visible -> shows activeIdx

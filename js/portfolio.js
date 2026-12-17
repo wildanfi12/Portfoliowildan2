@@ -144,6 +144,65 @@ const PROJECTS = [
     ]
   },
   {
+    id: 'video-editing-global-brand-video-ads',
+    title: 'Global Brand Video Ads',
+    category: 'video',
+    categoryName: 'Video Editing',
+    client: 'Global & Local Brands',
+    metric: '5 Commercial Video Ads • Bunny Stream',
+    thumbnail: 'assets/global-brand-video-ads/cover-4x3.jpg',
+    shortDesc: 'Folder Video Editing Global Brand Video Ads — 5 Video Iklan Komersial & Showcase Produk Brand Global (DJI Power 1000, Besque, Boost Ecom, HyperShell) via Bunny Stream CDN.',
+    fullDesc: 'Folder koleksi resmi Video Editing untuk Global Brand Video Ads yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 5 video iklan komersial dan product showcase berkonversi tinggi meliputi DJI Power 1000, Besque, Boost Ecom My Vital Flows, serta HyperShell NandiHills V1 & V2 dengan pacing dinamis, kinetic typography, dan sound design profesional.',
+    challenge: 'Mengemas fitur unggulan produk teknologi, skincare/wellness, e-commerce, dan outdoor gear dari berbagai brand global menjadi video iklan vertikal 9:16 yang engaging dan berkonversi tinggi.',
+    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, motion callout spesifikasi produk, pacing editing ritmis 60fps, dan sound design profesional.',
+    results: [
+      '5 Video Iklan Komersial Brand Global Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
+      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
+      'Format Optimal untuk Instagram Reels, TikTok Ads & Meta Ads'
+    ],
+    tools: [
+      'Premiere Pro',
+      'After Effects',
+      'CapCut Pro',
+      'Bunny Stream'
+    ],
+    bunnyVideoId: '6f7971f1-b497-4035-8861-192fc6d5a2aa',
+    bunnyLibraryId: '756896',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/6f7971f1-b497-4035-8861-192fc6d5a2aa',
+    items: [
+      {
+        name: 'DJI Power 1000 9x16 60fps.mp4',
+        img: 'assets/global-brand-video-ads/01_dji_power_1000.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/6f7971f1-b497-4035-8861-192fc6d5a2aa',
+        desc: 'DJI Power 1000 9x16 60fps.mp4 — Product showcase & motion callouts DJI Power 1000.'
+      },
+      {
+        name: 'Besque Assessment Portrait 9x16.mp4',
+        img: 'assets/global-brand-video-ads/02_besque.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/6a22725e-fafc-4c79-8e52-8a73107912d4',
+        desc: 'Besque Assessment Portrait 9x16.mp4 — Video iklan komersial brand Besque.'
+      },
+      {
+        name: 'Boost Ecom My Vital Flows.mp4',
+        img: 'assets/global-brand-video-ads/03_boost_ecom.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/2ae597b5-d1f7-4678-aaf0-feaae7fb7d9e',
+        desc: 'Boost Ecom My Vital Flows.mp4 — Video iklan produk e-commerce My Vital Flows.'
+      },
+      {
+        name: 'HyperShell NandiHills V2.mp4',
+        img: 'assets/global-brand-video-ads/04_hypershell_v2.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/833e3a2c-32b8-4697-a1b4-5960eb0b33c4',
+        desc: 'HyperShell NandiHills V2.mp4 — Video outdoor product showcase HyperShell versi 2.'
+      },
+      {
+        name: 'HyperShell NandiHills V1.mp4',
+        img: 'assets/global-brand-video-ads/05_hypershell_v1.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/f736c76e-b93d-4875-9954-efbaedc99d17',
+        desc: 'HyperShell NandiHills V1.mp4 — Video outdoor product showcase HyperShell versi 1.'
+      }
+    ]
+  },
+  {
     id: "motion-graphics-howell",
     title: "Howell",
     category: "ai-motion",
@@ -666,101 +725,77 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'PT. Howell Niaga Indonesia',
-    metric: '14 Video Product • Bunny Stream',
-    thumbnail: 'https://vz-6687b682-717.b-cdn.net/781b069d-d3ca-41df-a02a-cba6b8146885/thumbnail.jpg',
-    shortDesc: 'Koleksi 14 video product Howell.',
+    metric: '10 Video Product • Bunny Stream',
+    thumbnail: 'assets/howell-video-product/cover-4x3.jpg',
+    shortDesc: 'Koleksi 10 video product Howell.',
     fullDesc: 'Koleksi video product Howell yang ditautkan ke Bunny Stream.',
-    challenge: 'Mengumpulkan 14 video product Howell dalam satu halaman proyek.',
+    challenge: 'Mengumpulkan 10 video product Howell dalam satu halaman proyek.',
     solution: 'Setiap video diputar langsung dari Bunny Stream menggunakan ID yang diberikan.',
-    results: ['14 video product tersedia dalam galeri proyek.'],
+    results: ['10 video product tersedia dalam galeri proyek.'],
     tools: ['Bunny Stream'],
-    bunnyVideoId: '781b069d-d3ca-41df-a02a-cba6b8146885',
+    bunnyVideoId: '37793c88-ecec-4180-8b4e-f327819b6b0c',
     bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/781b069d-d3ca-41df-a02a-cba6b8146885',
+    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/37793c88-ecec-4180-8b4e-f327819b6b0c',
     items: [
       {
-        name: 'Howell Video Product 01',
-        img: 'https://vz-6687b682-717.b-cdn.net/781b069d-d3ca-41df-a02a-cba6b8146885/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/781b069d-d3ca-41df-a02a-cba6b8146885',
-        desc: 'Video product Howell 01.'
+        name: 'HW07.mp4',
+        img: 'assets/howell-video-product/01_hw07.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/37793c88-ecec-4180-8b4e-f327819b6b0c',
+        desc: 'HW07.mp4 — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 02',
-        img: 'https://vz-6687b682-717.b-cdn.net/2a0eb4d4-4497-4650-94e0-e62d71428992/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/2a0eb4d4-4497-4650-94e0-e62d71428992',
-        desc: 'Video product Howell 02.'
+        name: 'Mini Display Port.mp4',
+        img: 'assets/howell-video-product/02_mini_display_port.jpg',
+        video: 'https://iframe.mediadelivery.net/embed/756896/a5165d2e-ae76-4f9e-a7f6-e449d8bbfa9e',
+        desc: 'Mini Display Port.mp4 — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 03',
-        img: 'https://vz-6687b682-717.b-cdn.net/7994ef53-a6f8-4d7c-a2d4-3a44f1471608/thumbnail.jpg',
+        name: 'Kunjungan Pabrik Howell (2).mp4',
+        img: 'assets/howell-video-product/03_kunjungan_pabrik_2.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/7994ef53-a6f8-4d7c-a2d4-3a44f1471608',
-        desc: 'Video product Howell 03.'
+        desc: 'Kunjungan Pabrik Howell (2).mp4 — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 04',
-        img: 'https://vz-6687b682-717.b-cdn.net/d73cc26d-dfff-45ba-b79f-d072cf997d81/thumbnail.jpg',
+        name: 'Kunjungan Pabrik Howell (3).mov',
+        img: 'assets/howell-video-product/04_kunjungan_pabrik_3.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/d73cc26d-dfff-45ba-b79f-d072cf997d81',
-        desc: 'Video product Howell 04.'
+        desc: 'Kunjungan Pabrik Howell (3).mov — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 05',
-        img: 'https://vz-6687b682-717.b-cdn.net/1ce75c08-f8c8-4b55-9e40-9b573d6a917a/thumbnail.jpg',
+        name: 'Kunjungan Pabrik Howell - Motion.mov',
+        img: 'assets/howell-video-product/05_kunjungan_pabrik_motion.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/1ce75c08-f8c8-4b55-9e40-9b573d6a917a',
-        desc: 'Video product Howell 05.'
+        desc: 'Kunjungan Pabrik Howell - Motion.mov — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 06',
-        img: 'https://vz-6687b682-717.b-cdn.net/26adaee4-a404-4b7c-a575-7c7448f8338d/thumbnail.jpg',
+        name: 'HDMI Switcher HSAB01 (1).mov',
+        img: 'assets/howell-video-product/06_hdmi_switcher_hsab01.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/26adaee4-a404-4b7c-a575-7c7448f8338d',
-        desc: 'Video product Howell 06.'
+        desc: 'HDMI Switcher HSAB01 (1).mov — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 07',
-        img: 'https://vz-6687b682-717.b-cdn.net/b342a549-2fa5-4d2a-9b64-2eb3739723ad/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/b342a549-2fa5-4d2a-9b64-2eb3739723ad',
-        desc: 'Video product Howell 07.'
-      },
-      {
-        name: 'Howell Video Product 08',
-        img: 'https://vz-6687b682-717.b-cdn.net/61134389-53f8-495a-839a-e708f8d5b0ea/thumbnail.jpg',
+        name: 'HDMI CH0503 Talent.mov',
+        img: 'assets/howell-video-product/07_hdmi_ch0503_talent.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/61134389-53f8-495a-839a-e708f8d5b0ea',
-        desc: 'Video product Howell 08.'
+        desc: 'HDMI CH0503 Talent.mov — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 09',
-        img: 'https://vz-6687b682-717.b-cdn.net/825172fe-666d-4cec-8b1c-5360bb6c6f48/thumbnail.jpg',
+        name: 'HDMI CH0503 Motion.mov',
+        img: 'assets/howell-video-product/08_hdmi_ch0503_motion.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/825172fe-666d-4cec-8b1c-5360bb6c6f48',
-        desc: 'Video product Howell 09.'
+        desc: 'HDMI CH0503 Motion.mov — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 10',
-        img: 'https://vz-6687b682-717.b-cdn.net/ab4c14b5-0573-4a3b-8a5a-f1eedf35d63b/thumbnail.jpg',
+        name: 'Pameran Indocomtech.mp4',
+        img: 'assets/howell-video-product/09_pameran_indocomtech.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/ab4c14b5-0573-4a3b-8a5a-f1eedf35d63b',
-        desc: 'Video product Howell 10.'
+        desc: 'Pameran Indocomtech.mp4 — Video product Howell.'
       },
       {
-        name: 'Howell Video Product 11',
-        img: 'https://vz-6687b682-717.b-cdn.net/be49565c-e317-433c-8ceb-89b862e807a5/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/be49565c-e317-433c-8ceb-89b862e807a5',
-        desc: 'Video product Howell 11.'
-      },
-      {
-        name: 'Howell Video Product 12',
-        img: 'https://vz-6687b682-717.b-cdn.net/73f3b02c-ccf0-4c69-aa5d-76e871c9133e/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/73f3b02c-ccf0-4c69-aa5d-76e871c9133e',
-        desc: 'Video product Howell 12.'
-      },
-      {
-        name: 'Howell Video Product 13',
-        img: 'https://vz-6687b682-717.b-cdn.net/a1fe5c61-3b20-4493-b6ac-ee4e3bcac408/thumbnail.jpg',
+        name: 'Video produk HUB801.mp4',
+        img: 'assets/howell-video-product/10_video_produk_hub801.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/a1fe5c61-3b20-4493-b6ac-ee4e3bcac408',
-        desc: 'Video product Howell 13.'
-      },
-      {
-        name: 'Howell Video Product 14',
-        img: 'https://vz-6687b682-717.b-cdn.net/804012d5-2ddc-4be5-aa34-90eb4ed9cbaf/thumbnail.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/804012d5-2ddc-4be5-aa34-90eb4ed9cbaf',
-        desc: 'Video product Howell 14.'
+        desc: 'Video produk HUB801.mp4 — Video product Howell.'
       }
     ]
   },
@@ -1397,80 +1432,6 @@ const PROJECTS = [
         name: 'Saratoga — Creative Ad 11',
         img: 'assets/advertising-campaigns/saratoga-landing-page/9.webp',
         desc: 'Desain visual iklan periklanan 9.png.'
-      }
-    ]
-  },
-  {
-    id: 'video-editing-andrey-ai-video-bootcamp',
-    title: 'AI Video Bootcamp',
-    category: 'ai-motion',
-    categoryName: 'AI Motion Videos',
-    client: 'AI Video Bootcamp',
-    metric: '7 Video Showcase • Bunny Stream',
-    thumbnail: 'assets/ai-video-bootcamp/cover.jpg',
-    shortDesc: 'Folder Video Editing AI Video Bootcamp — 7 Koleksi Video AI, Motion Graphics & Prompt Engineering via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi AI Video Bootcamp yang terintegrasi langsung dengan streaming Bunny Stream CDN. Berisi 7 video hasil karya & masterclass: Generative AI Video, prompt engineering, fast-cut editing, motion graphics visual, color grading, dan sound design.',
-    challenge: 'Menyajikan seluruh 7 video karya AI Video Bootcamp dalam kualitas HD/4K dengan streaming instan tanpa jeda buffer dan bebas watermark.',
-    solution: 'Integrasi player Bunny Stream CDN berkecepatan tinggi, navigasi playlist 7 video interaktif dalam modal, dan optimasi CDN global.',
-    results: [
-      '7 Video Showcase Terkoneksi Langsung ke Bunny Stream CDN (Library ID: 756896)',
-      'Tersedia Thumbnail Presisi & Player HD Bebas Iklan',
-      'Format Konten Siap untuk Media Sosial (Reels, TikTok, Shorts & Portofolio)'
-    ],
-    tools: [
-      'Kling AI',
-      'Runway Gen-3',
-      'Midjourney',
-      'ElevenLabs',
-      'Premiere Pro',
-      'After Effects',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: '12742592-91d2-462a-95a4-67b794b88ba7',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/12742592-91d2-462a-95a4-67b794b88ba7',
-    items: [
-      {
-        name: '1. Phase 3 Homework',
-        img: 'assets/ai-video-bootcamp/1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/12742592-91d2-462a-95a4-67b794b88ba7',
-        desc: 'AI Video Assignment Phase 3 — Cinematic storytelling & motion visuals.'
-      },
-      {
-        name: '2. Phase 5 Homework',
-        img: 'assets/ai-video-bootcamp/2.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/2e18a091-16a4-42ff-89d7-40a0262415de',
-        desc: 'AI Video Assignment Phase 5 — Generative motion & dynamic camera angle.'
-      },
-      {
-        name: '3. Phase 6 Homework',
-        img: 'assets/ai-video-bootcamp/3.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/4c6b75a1-7dbf-4677-a8ae-4c4272159117',
-        desc: 'AI Video Assignment Phase 6 — Fast-cut editing & rhythmic sync visual.'
-      },
-      {
-        name: '4. Phase 7 Homework',
-        img: 'assets/ai-video-bootcamp/4.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/49a11ccd-9af0-4262-8a41-f699956cda98',
-        desc: 'AI Video Assignment Phase 7 — High-fidelity AI rendering and color grading.'
-      },
-      {
-        name: '5. Phase 6 Homework (Part 2)',
-        img: 'assets/ai-video-bootcamp/5.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/ebb9f145-ad0f-4163-994b-7d077dd4c3cb',
-        desc: 'AI Video Assignment Phase 6 Part 2 — Complex transitions & pacing harmony.'
-      },
-      {
-        name: '6. Prompting AI Masterclass',
-        img: 'assets/ai-video-bootcamp/6.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/fe7d4b1b-3817-4a34-ad79-e29a0d468b72',
-        desc: 'AI Prompt Engineering Masterclass — Text-to-video workflow & cinematic camera movements.'
-      },
-      {
-        name: '7. Food Vlogger Commercial',
-        img: 'assets/ai-video-bootcamp/7.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/8eb32311-11b6-4950-94ca-cb717c3e0fa0',
-        desc: 'Food Vlogger Promo — Dynamic culinary montage with AI voiceover integration.'
       }
     ]
   },
@@ -2518,150 +2479,6 @@ const PROJECTS = [
     ]
   },
   {
-    id: 'video-editing-cari-tofu',
-    title: 'Cari Tofu',
-    category: 'video',
-    categoryName: 'Video Editing',
-    client: 'Cari Tofu',
-    metric: '19 Video Reels & Animasi • Bunny Stream',
-    thumbnail: 'assets/cari-tofu/tofu_1.jpg',
-    shortDesc: 'Folder Video Editing Cari Tofu — 19 Video Animasi, Parodi, Shorts/Reels & Sound Design via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing & Animasi untuk Cari Tofu yang terhubung langsung ke Bunny Stream CDN. Di dalamnya berisi 19 aset video animasi komik karakter Tofu, parodi komedi viral, reels trending, dan sound design ritmis ber-views tinggi.',
-    challenge: 'Menciptakan animasi & editing video komedi parodi yang menghibur dan viral di TikTok & Instagram Reels.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, keyframing animasi karakter dinamis, dialog komedi ritmis, kinetic captions, dan sound design komedi.',
-    results: [
-      '19 Aset Video Animasi & Commercial Reels Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Meningkatkan engagement penonton & jangkauan organik media sosial'
-    ],
-    tools: [
-      'Premiere Pro',
-      'After Effects',
-      'CapCut Pro',
-      'Blender',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: 'ef3f0a98-8111-4a48-8ddb-1ecb017c230d',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/ef3f0a98-8111-4a48-8ddb-1ecb017c230d',
-    items: [
-      {
-        name: '2025.mp4',
-        img: 'assets/cari-tofu/tofu_1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/ef3f0a98-8111-4a48-8ddb-1ecb017c230d',
-        desc: '2025.mp4 — Video animasi kilas balik 2025 Cari Tofu.'
-      },
-      {
-        name: '2026 2.mp4',
-        img: 'assets/cari-tofu/tofu_2.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/d58649f3-fe0e-4c80-b2ac-c7dc4f3274aa',
-        desc: '2026 2.mp4 — Video animasi refleksi tahun 2026 seri 2.'
-      },
-      {
-        name: 'agak laen .mp4',
-        img: 'assets/cari-tofu/tofu_3.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/392fd04d-9cf0-4625-a093-07d0c632f842',
-        desc: 'agak laen .mp4 — Video parodi komedi animasi Agak Laen.'
-      },
-      {
-        name: 'Bansos.mp4',
-        img: 'assets/cari-tofu/tofu_4.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/1289a273-37d8-4e0f-b8e9-e9b718019ce2',
-        desc: 'Bansos.mp4 — Video animasi parodi komedi bertema Bansos.'
-      },
-      {
-        name: 'Belum ngapa ngapain. 🙂#animasi #komikindonesia #sumatera #2026 #fyp.mp4',
-        img: 'assets/cari-tofu/tofu_5.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/d5ded190-2ab6-459f-89dc-c328a79baf2c',
-        desc: 'Belum ngapa ngapain.mp4 — Video animasi komik komedi relatable Cari Tofu.'
-      },
-      {
-        name: 'Bener apa kata @gadgetins )  #animasi #tofu #karakter.mp4',
-        img: 'assets/cari-tofu/tofu_6.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/d8e35d41-8ff7-4f96-8ae7-a56a7064d53d',
-        desc: 'Bener apa kata @gadgetins.mp4 — Video animasi karakter Cari Tofu parodi Gadgetin.'
-      },
-      {
-        name: 'December again2.mp4',
-        img: 'assets/cari-tofu/tofu_7.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/464b8831-b4ff-4012-9ff3-a32cac8bf32c',
-        desc: 'December again2.mp4 — Video animasi musiman komedi December Again seri 2.'
-      },
-      {
-        name: 'Gabawa kes  #tofu #animasi #komik #komikindonesia #prayforsumatera #sumatera #aceh #acehtamiang.mp4',
-        img: 'assets/cari-tofu/tofu_8.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/b26e6259-ce4f-4a9e-9cfa-48511f2a2877',
-        desc: 'Gabawa kes.mp4 — Video animasi komik strip Cari Tofu.'
-      },
-      {
-        name: 'Horor Final.mp4',
-        img: 'assets/cari-tofu/tofu_9.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/e7b6b8a2-09d5-4f2a-ad68-af023541e841',
-        desc: 'Horor Final.mp4 — Video animasi cerita horor komedi Cari Tofu.'
-      },
-      {
-        name: 'Hujan 2.mp4',
-        img: 'assets/cari-tofu/tofu_10.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/e4ae2c78-ebd9-4ba7-97f2-f97ea787c859',
-        desc: 'Hujan 2.mp4 — Video animasi suasana musim hujan Cari Tofu seri 2.'
-      },
-      {
-        name: 'Indra Jegel 2.mp4',
-        img: 'assets/cari-tofu/tofu_11.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/d76168e7-d6e7-44df-8960-1c29c9ab1865',
-        desc: 'Indra Jegel 2.mp4 — Video animasi komedi reels Indra Jegel seri 2.'
-      },
-      {
-        name: 'Kelakuan warga +62 🙂#family #family100 #quiz #kuis #parodi #reelsindonesia #viralindonesia.mp4',
-        img: 'assets/cari-tofu/tofu_12.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/b14c3e60-a2b1-46a3-8d92-8ce309b7d817',
-        desc: 'Kelakuan warga +62.mp4 — Video parodi kuis komedi Kelakuan Warga +62.'
-      },
-      {
-        name: 'Konten sedih.mp4',
-        img: 'assets/cari-tofu/tofu_13.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/34e906d8-9e91-4d3b-8d5f-57301f870457',
-        desc: 'Konten sedih.mp4 — Video animasi storytelling drama komedi Cari Tofu.'
-      },
-      {
-        name: 'Laki laki tidak bercerita(1).mp4',
-        img: 'assets/cari-tofu/tofu_14.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/c387575e-8334-4682-a91a-2e859bb9fff3',
-        desc: 'Laki laki tidak bercerita(1).mp4 — Video animasi relatable Laki-laki Tidak Bercerita.'
-      },
-      {
-        name: 'Maafkan anakmu ini. 🙂@sumbermakmurasli #animasi #parodi #reelsindonesia #viralindonesia.mp4',
-        img: 'assets/cari-tofu/tofu_15.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/392f3ea8-8e54-4e95-b25f-a1d22ecc9ae4',
-        desc: 'Maafkan anakmu ini.mp4 — Video parodi komedi animasi Maafkan Anakmu Ini.'
-      },
-      {
-        name: 'Nyalain Lampu di mobil.mp4',
-        img: 'assets/cari-tofu/tofu_16.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/a81570f1-630a-440e-8760-2f20d9101bb0',
-        desc: 'Nyalain Lampu di mobil.mp4 — Video animasi komedi relatable di dalam mobil.'
-      },
-      {
-        name: 'Pengemis.mp4',
-        img: 'assets/cari-tofu/tofu_17.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/eeffd6e6-79c7-4b67-a4e3-c696e1f33e67',
-        desc: 'Pengemis.mp4 — Video animasi sosial komedi Pengemis.'
-      },
-      {
-        name: 'SAWIT.mp4',
-        img: 'assets/cari-tofu/tofu_18.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/29b80767-9b47-471a-80f4-75e92ff64a07',
-        desc: 'SAWIT.mp4 — Video animasi komedi spesial perkebunan SAWIT.'
-      },
-      {
-        name: 'Tips menyalurkan uang.  #tofu #animasi #komik #komikindonesia #prayforsumatera #sumatera #aceh #acehtamiang.mp4',
-        img: 'assets/cari-tofu/tofu_19.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/a6bb83ea-aa75-432b-9978-4a025795af84',
-        desc: 'Tips menyalurkan uang.mp4 — Video edukasi dan animasi komik Cari Tofu.'
-      }
-    ]
-  },
-  {
     id: 'video-editing-elvorindo',
     title: 'Elvorindo',
     category: 'video',
@@ -2699,268 +2516,6 @@ const PROJECTS = [
         img: 'assets/elvorindo/stiker.jpg',
         video: 'https://iframe.mediadelivery.net/embed/756896/a146406c-ba07-4316-99ae-22e485f46462',
         desc: 'Stiker Wa.mov — Video animasi motion graphics stiker WhatsApp Elvorindo.'
-      }
-    ]
-  },
-  {
-    id: 'video-editing-andrey-andreydigital-make-money-vads',
-    title: 'Make Money with Digital Product Video Ads',
-    category: 'video',
-    categoryName: 'Video Editing',
-    client: 'andreydigital.id',
-    metric: '5 Video Commercial • Bunny Stream',
-    thumbnail: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-    shortDesc: 'Folder Video Editing Make Money with Digital Product Video Ads — 5 Seri Iklan Video Edukasi & Konversi via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Make Money with Digital Product Video Ads andreydigital.id yang terhubung langsung ke Bunny Stream CDN. Menampilkan 5 video iklan komersial berkonversi tinggi dengan hook dinamis, visual editing ritmis, dan call-to-action tegas.',
-    challenge: 'Membuat 5 variasi video iklan komersial produk digital dengan retensi tinggi pada 3 detik pertama untuk memaksimalkan ROAS campaign.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, kinetic typography, pacing editing ritmis, dan sound design profesional.',
-    results: [
-      '5 Video Iklan Komersial Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Pemutaran Instan Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Video Ads Siap untuk Instagram Reels, TikTok Ads & Facebook Ads'
-    ],
-    tools: [
-      'Premiere Pro',
-      'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: 'dc1f31c5-e84d-4d4c-9360-3d8e130a411e',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/dc1f31c5-e84d-4d4c-9360-3d8e130a411e',
-    items: [
-      {
-        name: 'Bongkar Rahasia Nambah 3 JUTA Per Minggu.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-        video: 'https://iframe.mediadelivery.net/embed/756896/dc1f31c5-e84d-4d4c-9360-3d8e130a411e',
-        desc: 'Bongkar Rahasia Nambah 3 JUTA Per Minggu.mp4 — Video iklan komersial konversi tinggi.'
-      },
-      {
-        name: 'BONGKAR STRATEGI HASILKAN JUTAAN RUPIAH PER MINGGU.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-        video: 'https://iframe.mediadelivery.net/embed/756896/56331c85-d576-4f7e-98ba-7fb748cf660b',
-        desc: 'BONGKAR STRATEGI HASILKAN JUTAAN RUPIAH PER MINGGU.mp4 — Video promosi strategi produk digital.'
-      },
-      {
-        name: 'Monetisasi Skill Jadi Cuan dari Produk Digital.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-        video: 'https://iframe.mediadelivery.net/embed/756896/38bedd3e-61ff-4faa-9f04-8d1c8f7ce060',
-        desc: 'Monetisasi Skill Jadi Cuan dari Produk Digital.mp4 — Video edukasi monetisasi keahlian.'
-      },
-      {
-        name: 'MMDP Video Ads 3 CP 3.mov',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-        video: 'https://iframe.mediadelivery.net/embed/756896/15a0c8db-7e01-455f-ac31-c98214e48d9c',
-        desc: 'MMDP Video Ads 3 CP 3.mov — Copywriting visual & dynamic pacing.'
-      },
-      {
-        name: 'MMDP Video Ads 4 CP 6.mp4',
-        img: 'assets/advertising-campaigns/andreydigital-make-money/MMDP Square.webp',
-        video: 'https://iframe.mediadelivery.net/embed/756896/0b8dcc66-12de-4365-9df8-2c5d29f4dbd7',
-        desc: 'MMDP Video Ads 4 CP 6.mp4 — Fast-paced kinetic typography & strong call-to-action.'
-      }
-    ]
-  },
-  {
-    id: 'video-editing-andrey-content-creator-ai',
-    title: 'Content Creator AI Vids',
-    category: 'ai-ugc',
-    categoryName: 'AI UGC Videos',
-    client: 'Content Creator AI',
-    metric: '2 Video Commercial • Bunny Stream',
-    thumbnail: 'assets/content-creator-ai/resep.jpg',
-    shortDesc: 'Folder AI Video Editing Content Creator AI Vids — Seri Video Commercial & Vlog Edukasi AI via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi AI Video Editing untuk Content Creator AI Vids yang terhubung langsung ke Bunny Stream CDN. Berisi video komersial dan vlog edukasi interaktif hasil prompt engineering, visual storytelling ceria, kinetic typography, dan sound design profesional.',
-    challenge: 'Mengemas konten vlog edukasi dan resep komersial bernuansa ceria dengan pacing dinamis dan visual hook penonton tinggi.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, cut dinamis, musik trending, dan pemutaran HD instan.',
-    results: [
-      '2 Video Komersial Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Pemutaran Instan Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Siap untuk YouTube Shorts, Instagram Reels & TikTok'
-    ],
-    tools: [
-      'Premiere Pro',
-      'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: 'f3cf936c-9ba3-427b-b25f-5904143b5fc7',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/f3cf936c-9ba3-427b-b25f-5904143b5fc7',
-    items: [
-      {
-        name: 'Resep_Vlog_Ala_Sunda_Ceria.mp4',
-        img: 'assets/content-creator-ai/resep.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/f3cf936c-9ba3-427b-b25f-5904143b5fc7',
-        desc: 'Resep_Vlog_Ala_Sunda_Ceria.mp4 — Video komersial & vlog kuliner ceria.'
-      },
-      {
-        name: 'Video_Vlog_Evaluasi_Prompt_Ceria.mp4',
-        img: 'assets/content-creator-ai/evaluasi.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/dc62b648-fc78-4fad-acba-30aa68bad11a',
-        desc: 'Video_Vlog_Evaluasi_Prompt_Ceria.mp4 — Video vlog edukasi evaluasi prompt AI.'
-      }
-    ]
-  },
-  {
-    id: 'video-editing-andrey-food-vlog-ai',
-    title: 'Food Vlog AI Video',
-    category: 'ai-ugc',
-    categoryName: 'AI UGC Videos',
-    client: 'Culinary AI',
-    metric: '6 Video Commercial • Bunny Stream',
-    thumbnail: 'assets/food-vlog-ai/1.jpg',
-    shortDesc: 'Folder AI Video Editing Food Vlog AI Video — 6 Aset Video Kuliner Sinematik Generative AI via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi AI Video Editing untuk Food Vlog AI Video yang terhubung langsung ke Bunny Stream CDN. Menampilkan 6 seri video commercial & aesthetic food vlog berbasis generative AI visual dengan motion ritmis, appetizing color grading, dan sound design dinamis.',
-    challenge: 'Menyajikan visual presentasi kuliner generative AI yang menggugah selera dengan tempo editing cepat dan kualitas visual tinggi.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, optimasi visual presentasi makanan lezat, dan pemutaran responsif.',
-    results: [
-      '6 Video Komersial Kuliner AI Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk Instagram Reels, TikTok & YouTube Shorts'
-    ],
-    tools: [
-      'Premiere Pro',
-      'After Effects',
-      'CapCut Pro',
-      'DaVinci Resolve',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: '810784b8-a614-4c4e-bd9f-6dda718cf2de',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/810784b8-a614-4c4e-bd9f-6dda718cf2de',
-    items: [
-      {
-        name: '1.mp4',
-        img: 'assets/food-vlog-ai/1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/810784b8-a614-4c4e-bd9f-6dda718cf2de',
-        desc: '1.mp4 — Video komersial kuliner Food Vlog AI Video seri 1.'
-      },
-      {
-        name: '2.mp4',
-        img: 'assets/food-vlog-ai/2.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/71192ca6-f8a3-4ab2-89d0-b0d406d19b7c',
-        desc: '2.mp4 — Video komersial kuliner Food Vlog AI Video seri 2.'
-      },
-      {
-        name: '3.mp4',
-        img: 'assets/food-vlog-ai/3.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/5bfe193f-3590-42f7-8ea4-02869816e4e0',
-        desc: '3.mp4 — Video komersial kuliner Food Vlog AI Video seri 3.'
-      },
-      {
-        name: '4.mp4',
-        img: 'assets/food-vlog-ai/4.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/f0d38f6f-8700-4cc5-b4aa-aa5af30fdd3e',
-        desc: '4.mp4 — Video komersial kuliner Food Vlog AI Video seri 4.'
-      },
-      {
-        name: '5.mp4',
-        img: 'assets/food-vlog-ai/5.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/f48a0dcc-6c21-4206-82fb-7e6d843df361',
-        desc: '5.mp4 — Video komersial kuliner Food Vlog AI Video seri 5.'
-      },
-      {
-        name: '6.mp4',
-        img: 'assets/food-vlog-ai/6.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/49ae9077-b747-479b-be51-d259c4aeb130',
-        desc: '6.mp4 — Video komersial kuliner Food Vlog AI Video seri 6.'
-      }
-    ]
-  },
-  {
-    id: 'video-editing-andrey-ponds-acne-solution',
-    title: 'Ponds Acne Solution AI Clip',
-    category: 'ai-ugc',
-    categoryName: 'AI UGC Videos',
-    client: 'Pond’s',
-    metric: '11 Video Commercial • Bunny Stream',
-    thumbnail: 'assets/ponds-acne-solution/0.jpg',
-    shortDesc: 'Folder Video Editing Ponds Acne Solution AI Clip — 11 Aset Video Komersial Skincare AI via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Ponds Acne Solution AI Clip yang terhubung langsung ke Bunny Stream CDN. Menampilkan 11 klip video komersial perawatan kulit anti-jerawat dengan sinematografi beauty shoot premium, pergerakan kamera halus, dan color grading jernih.',
-    challenge: 'Mengemas pesan klinis dan visual estetik perawatan kulit jerawat menjadi konten video komersial beresolusi tinggi yang meyakinkan konsumen.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, optimasi visual kulit glowing & sehat, serta pemutaran responsif.',
-    results: [
-      '11 Video Komersial Skincare Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk Instagram Reels, TikTok & YouTube Shorts'
-    ],
-    tools: [
-      'Premiere Pro',
-      'After Effects',
-      'CapCut Pro',
-      'DaVinci Resolve',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: '576dee0b-e400-4509-adf2-38e1accb32db',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/576dee0b-e400-4509-adf2-38e1accb32db',
-    items: [
-      {
-        name: '0.mp4',
-        img: 'assets/ponds-acne-solution/0.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/576dee0b-e400-4509-adf2-38e1accb32db',
-        desc: '0.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 0.'
-      },
-      {
-        name: '1.mp4',
-        img: 'assets/ponds-acne-solution/1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/852874f1-1166-4a7a-b453-4a0e40f61e63',
-        desc: '1.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 1.'
-      },
-      {
-        name: '1 (1).mp4',
-        img: 'assets/ponds-acne-solution/1_alt.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/bbd833ab-7ff9-4963-bc72-c6a86bd6beb8',
-        desc: '1 (1).mp4 — Video komersial kecantikan Pond’s Acne Solution variasi 1.'
-      },
-      {
-        name: '2.mp4',
-        img: 'assets/ponds-acne-solution/2.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/a8dccfe4-a1f2-4c20-96d7-46da60784689',
-        desc: '2.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 2.'
-      },
-      {
-        name: '2.1.mp4',
-        img: 'assets/ponds-acne-solution/2_1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/f2669c28-5eea-4774-ac75-7a5da78f65a9',
-        desc: '2.1.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 2.1.'
-      },
-      {
-        name: '2.2.mp4',
-        img: 'assets/ponds-acne-solution/2_2.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/8356b238-780d-47c3-85af-e8e32076ec73',
-        desc: '2.2.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 2.2.'
-      },
-      {
-        name: '3.mp4',
-        img: 'assets/ponds-acne-solution/3.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/d963468e-4f67-4981-8d7d-a6a636049bb4',
-        desc: '3.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 3.'
-      },
-      {
-        name: '3 (1).mp4',
-        img: 'assets/ponds-acne-solution/3_alt.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/e0613f7c-2c88-4b11-bbc9-da364ee07148',
-        desc: '3 (1).mp4 — Video komersial kecantikan Pond’s Acne Solution variasi 3.'
-      },
-      {
-        name: '4.mp4',
-        img: 'assets/ponds-acne-solution/4.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/07291511-c2c3-4c19-90bf-794203a3fd24',
-        desc: '4.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 4.'
-      },
-      {
-        name: '5.mp4',
-        img: 'assets/ponds-acne-solution/5.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/0523294d-d7eb-4733-9c71-78c8ee9d1a9d',
-        desc: '5.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 5.'
-      },
-      {
-        name: '6.mp4',
-        img: 'assets/ponds-acne-solution/6.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/db9edec9-8bf3-4a91-a2fc-39d970dc1f1a',
-        desc: '6.mp4 — Video komersial kecantikan Pond’s Acne Solution seri 6.'
       }
     ]
   },
@@ -3239,41 +2794,6 @@ const PROJECTS = [
         name: 'Howell Flash Sale — AI Concept Artwork 12',
         img: 'assets/advertising-campaigns/howell-official-store/ChatGPT Image Jul 25, 2026, 11_19_41 AM.webp',
         desc: 'Aset visual branding penutup kampanye Howell Flash Sale.'
-      }
-    ]
-  },
-  {
-    id: 'motion-graphics-se-indonesia',
-    title: 'Motion Se_Indonesia',
-    category: 'ai-motion',
-    categoryName: 'AI Motion Videos',
-    client: 'Se_Indonesia',
-    metric: '1 Video Motion Commercial • Bunny Stream',
-    thumbnail: 'assets/motion-se-indonesia/se_indonesia_motion_1.jpg',
-    shortDesc: 'Folder Motion Graphics Se_Indonesia — 1 Video Motion Commercial Short Clip, Food Motion AI via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Motion Graphics untuk Motion Se_Indonesia yang terhubung langsung ke Bunny Stream CDN. Di dalamnya berisi 1 aset video motion graphics promosi produk kuliner Se_Indonesia dengan motion typography kinetik, efek visual makanan ber-retensi tinggi, dan AI food motion.',
-    challenge: 'Mengemas visual cerita & animasi gerakan makanan Se_Indonesia menjadi tayangan promosi berenergi tinggi.',
-    solution: 'Integrasi video streaming via Bunny Stream CDN berkecepatan tinggi, editing motion ritmis, generasi AI food motion, animasi judul kinetik, dan penyelarasan warna profesional.',
-    results: [
-      '1 Aset Video Motion Graphics Commercial Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Digunakan untuk publikasi media sosial & kampanye promosi Se_Indonesia'
-    ],
-    tools: [
-      'After Effects',
-      'Premiere Pro',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
-    bunnyVideoId: '51314ab1-a392-4c5f-834a-549411e5e3d8',
-    bunnyLibraryId: '756896',
-    embedVideo: 'https://iframe.mediadelivery.net/embed/756896/51314ab1-a392-4c5f-834a-549411e5e3d8',
-    items: [
-      {
-        name: 'Food_Video_Generation_From_Prompts.mp4',
-        img: 'assets/motion-se-indonesia/se_indonesia_motion_1.jpg',
-        video: 'https://iframe.mediadelivery.net/embed/756896/51314ab1-a392-4c5f-834a-549411e5e3d8',
-        desc: 'Food_Video_Generation_From_Prompts.mp4 — Video motion graphics komersial food motion Se_Indonesia dari generasi AI prompt.'
       }
     ]
   },
@@ -3765,7 +3285,6 @@ function initPortfolio() {
           <button type="button" class="btn-show-more" id="btn-show-more">
             <span>${uiText('showMore', 'Show More')}</span>
             <span class="show-more-count">(${remaining} ${uiText('showMoreSuffix', 'more')})</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
         `;
       }
@@ -3773,7 +3292,6 @@ function initPortfolio() {
         html += `
           <button type="button" class="btn-show-more btn-show-less" id="btn-show-less">
             <span>${uiText('showLess', 'Show Less')}</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:0.25rem;" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
           </button>
         `;
       }
