@@ -727,24 +727,6 @@
         'Used for Aussie Sawit social media publications & educational content'
       ]
     },
-    'ai-design-belayang-food-bali': {
-      shortDesc: 'Generative culinary AI artwork, ChatGPT image design & culinary branding.',
-      challenge: 'Creating mouth-watering Balinese culinary dish visualizations and branding with AI without physical photo shoots.',
-      solution: 'High-detail AI image generation using ChatGPT & Balinese culinary visual prompt engineering.',
-      results: [
-        '3 Official AI Culinary Art Assets Integrated in the Belayang Food Bali Collection',
-        'Used for Belayang Food Bali promotional media & visual branding'
-      ]
-    },
-    'ai-design-bhakti-utama': {
-      shortDesc: 'Generative institutional AI visuals, humanitarian digital art & campaign artwork.',
-      challenge: 'Creating high-aesthetic social and humanitarian visual messages that evoke public empathy through AI technology.',
-      solution: 'Meaningful digital art generation using ChatGPT and modern artistic lighting.',
-      results: [
-        '6 Official AI Digital Art Assets Integrated in the Bhakti Utama Foundation Collection',
-        'Used for social publication media & humanitarian campaigns'
-      ]
-    },
     'ai-design-freelancer-ecourse': {
       shortDesc: 'Generative educational AI artwork, branding & digital art.',
       challenge: 'Creating a professional, modern freelancing educational e-course visual identity that attracts prospective students.',
