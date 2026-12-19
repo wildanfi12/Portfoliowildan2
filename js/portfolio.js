@@ -2265,6 +2265,8 @@ const PROJECTS = [
     thumbnail: 'assets/web-projects/howell-stockflow.png',
     websitePreviewImage: 'assets/web-projects/howell-stockflow.png',
     embedVideo: 'assets/web-projects/howell-stockflow.png',
+    websiteUrl: 'https://stockflow.howellcable.site/',
+    previewFit: 'contain-light',
     internalProject: true,
     shortDesc: 'Aplikasi internal Howell untuk transaksi kasir, pemindaian barcode/SKU, dan penerbitan invoice.',
     fullDesc: 'Stockflow adalah aplikasi operasional internal Howell. Layar kasir mendukung pemindaian barcode atau SKU, keranjang belanja, pengaturan diskon, metode pembayaran, data pelanggan, dan penerbitan invoice. Data aplikasi berjalan di VPS perusahaan.',
@@ -2285,6 +2287,8 @@ const PROJECTS = [
     thumbnail: 'assets/web-projects/howell-inventory.png',
     websitePreviewImage: 'assets/web-projects/howell-inventory.png',
     embedVideo: 'assets/web-projects/howell-inventory.png',
+    websiteUrl: 'https://inventory.howellcable.site/',
+    previewFit: 'contain-light',
     internalProject: true,
     shortDesc: 'Dashboard internal Howell untuk persediaan, produk, cabang, pengiriman, dan aktivitas gudang.',
     fullDesc: 'Inventory adalah aplikasi internal Howell untuk melihat ringkasan stok, master produk, pengiriman, cabang, posisi persediaan, stok menipis, performa penjualan, dan aktivitas gudang. Data aplikasi berjalan di VPS perusahaan.',
@@ -2297,7 +2301,9 @@ const PROJECTS = [
   },
   {
     "id": "web-howell-spin-win",
-    "websitePreviewImage": "assets/web-projects/howell-spin-win-screenshot.jpg",    "title": "Howell Spin & Win",
+    "websitePreviewImage": "assets/web-projects/howell-spin-win-screenshot.jpg",
+    "previewFit": "contain",
+    "title": "Howell Spin & Win",
     "category": "web",
     "categoryName": "Website & Landing Pages",
     "role": "Website design & development",
@@ -2690,11 +2696,9 @@ function initPortfolio() {
         ${isWebsitePreview ? `
           <div class="website-preview-window">
             ${p.websitePreviewImage ? `
-              <img class="website-preview-still" src="${p.websitePreviewImage}" alt="Screenshot ${projectTitle(p.title)}" loading="lazy" decoding="async">
-              <span class="website-preview-label" aria-hidden="true">${uiText('cardWebScreenshot', 'SCREENSHOT WEBSITE')}</span>
+              <img class="website-preview-still${p.previewFit === 'contain' ? ' is-contain' : (p.previewFit === 'contain-light' ? ' is-contain-light' : '')}" src="${p.websitePreviewImage}" alt="Screenshot ${projectTitle(p.title)}" loading="lazy" decoding="async">
             ` : `
               <iframe class="website-preview-frame" src="${p.websiteUrl}" loading="lazy" title="Website live ${projectTitle(p.title)}" referrerpolicy="strict-origin-when-cross-origin" aria-hidden="true" tabindex="-1"></iframe>
-              <span class="website-preview-label" aria-hidden="true">${uiText('cardWebLive', 'WEBSITE LIVE')}</span>
             `}
           </div>
         ` : isCardVid ? `
