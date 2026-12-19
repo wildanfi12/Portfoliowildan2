@@ -18,7 +18,7 @@
   <meta property="og:site_name" content="Wildan Portfolio" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Wildan — Creative Designer, Video Editor & AI Creator" />
-  <meta property="og:description" content="Commercial video editing, generative AI motion design, high-converting advertising creatives, and brand identity projects." />
+  <meta property="og:description" content="Commercial video editing, AI UGC & motion design, graphic design, YouTube content, and interactive websites." />
   <meta property="og:image" content="https://wildanportfolio.site/assets/wildan-profile.jpg" />
   <meta property="og:image:width" content="768" />
   <meta property="og:image:height" content="1024" />
@@ -28,7 +28,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://wildanportfolio.site/" />
   <meta name="twitter:title" content="Wildan — Creative Designer, Video Editor & AI Creator" />
-  <meta name="twitter:description" content="Commercial video editing, generative AI motion design, high-converting advertising creatives, and brand identity projects." />
+  <meta name="twitter:description" content="Commercial video editing, AI UGC & motion design, graphic design, YouTube content, and interactive websites." />
   <meta name="twitter:image" content="https://wildanportfolio.site/assets/wildan-profile.jpg" />
 
   <link rel="icon" type="image/jpeg" href="assets/wildan-profile.jpg" />
@@ -74,7 +74,8 @@
       "Graphic Design",
       "AI UGC Videos",
       "AI Motion Videos",
-      "YouTube"
+      "YouTube",
+      "Website & Landing Pages"
     ]
   }
   </script>
@@ -2610,129 +2611,6 @@
     }
 
     /* ==========================================================================
-       TESTIMONIALS SECTION (#testimonials)
-       ========================================================================== */
-    #testimonials {
-      background: var(--surface);
-      padding-block: 3.5rem;
-      content-visibility: auto;
-      contain-intrinsic-size: auto 600px;
-    }
-    @media (min-width: 640px) {
-      #testimonials {
-        padding-block: 5rem;
-      }
-    }
-    @media (min-width: 1024px) {
-      #testimonials {
-        padding-block: 7rem;
-      }
-    }
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-top: 2rem;
-    }
-    @media (min-width: 640px) {
-      .testimonials-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.25rem;
-        margin-top: 2.5rem;
-      }
-    }
-    @media (min-width: 1024px) {
-      .testimonials-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1.5rem;
-      }
-    }
-    .testimonial-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-card-sm);
-      padding: 1.35rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1.25rem;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
-      transition: transform 0.3s ease;
-    }
-    @media (min-width: 640px) {
-      .testimonial-card {
-        padding: 1.75rem;
-        gap: 1.5rem;
-      }
-    }
-    @media (min-width: 1024px) {
-      .testimonial-card {
-        padding: 2rem;
-      }
-    }
-    @media (hover: hover) and (pointer: fine) {
-      .testimonial-card:hover {
-        transform: translateY(-4px);
-      }
-    }
-    .testimonial-quote {
-      font-size: 0.88rem;
-      color: rgba(17, 17, 17, 0.8);
-      line-height: 1.58;
-    }
-    @media (min-width: 640px) {
-      .testimonial-quote {
-        font-size: 0.92rem;
-        line-height: 1.6;
-      }
-    }
-    .client-info {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      border-top: 1px solid var(--line);
-      padding-top: 0.85rem;
-    }
-    @media (min-width: 640px) {
-      .client-info {
-        gap: 0.75rem;
-        padding-top: 1rem;
-      }
-    }
-    .client-avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid var(--line);
-      flex-shrink: 0;
-    }
-    @media (min-width: 640px) {
-      .client-avatar {
-        width: 44px;
-        height: 44px;
-      }
-    }
-    .client-name {
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-    @media (min-width: 640px) {
-      .client-name {
-        font-size: 0.95rem;
-      }
-    }
-    .client-role {
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-    @media (min-width: 640px) {
-      .client-role {
-        font-size: 0.75rem;
-      }
-    }
-
-    /* ==========================================================================
        CLIENT LOGOS RUNNING MARQUEE
        ========================================================================== */
     .marquee-section {
@@ -3957,13 +3835,6 @@
       }
     }
 
-    /* Testimonial card mobile padding */
-    @media (max-width: 519px) {
-      .testimonial-card {
-        padding: 1.5rem;
-      }
-    }
-
     /* Eyebrow badge responsive */
     @media (max-width: 479px) {
       .eyebrow-badge {
@@ -4804,21 +4675,6 @@
       color: #a1a1aa;
     }
 
-    /* Testimonials Section in Dark Mode */
-    html[data-theme="dark"] #testimonials {
-      background: #0e0e12;
-    }
-    html[data-theme="dark"] .testimonial-card {
-      background: #141418;
-      border-color: rgba(255, 255, 255, 0.1);
-    }
-    html[data-theme="dark"] .testimonial-quote {
-      color: rgba(244, 244, 246, 0.85);
-    }
-    html[data-theme="dark"] .client-name {
-      color: #ffffff;
-    }
-
     /* Client Logos Marquee in Dark Mode */
     html[data-theme="dark"] .marquee-section {
       background: #0b0b0e;
@@ -5140,7 +4996,7 @@
               <div class="service-expand-inner">
                 <div class="service-expand-content">
                   <span class="service-expand-label" data-i18n="whatIDo">WHAT I DO</span>
-                  <p class="service-expand-text" data-i18n="srv3Text">I produce dynamic motion visuals combining leading generative AI video models (Kling, Runway, Dreamina, VEO) with professional post-production. My work spans cinematic scene generation, dynamic AI camera moves, product animation, and rhythmic video effects.</p>
+                  <p class="service-expand-text" data-i18n="srv3Text">I produce dynamic motion visuals combining leading generative AI video models (Higgsfield, Seedance, Google Flow Labs, OpenArt) with professional post-production. My work spans cinematic scene generation, dynamic AI camera moves, product animation, and rhythmic video effects.</p>
                   <div class="service-expand-footer">
                     <div class="service-expand-focus">
                       <span class="service-focus-label" data-i18n="focusLabel">Focus:</span>
@@ -5795,7 +5651,7 @@
             <div class="faq-answer-panel">
               <div class="faq-answer-inner">
                 <div class="faq-answer" data-i18n="faq4A">
-                  Engineered with ChatGPT, Gemini, Google Flow Labs, Kling AI, Leonardo AI, and ElevenLabs to generate unique images, voiceovers, and video sequences tailored specifically to your brand.
+                  Engineered with ChatGPT, Gemini, Google Flow Labs, Higgsfield, Seedance, OpenArt, Qwen, and ElevenLabs to generate unique images, voiceovers, and video sequences tailored specifically to your brand.
                 </div>
               </div>
             </div>
@@ -5853,9 +5709,9 @@
           <p class="footer-col-title" data-i18n="footerColServices">Services</p>
           <ul class="footer-col-links">
             <li><a href="#services" class="animated-link"><span data-i18n="footerSrv1">Video Editing</span></a></li>
-            <li><a href="#services" class="animated-link"><span data-i18n="footerSrv2">Motion Graphics</span></a></li>
+            <li><a href="#services" class="animated-link"><span data-i18n="footerSrv2">AI UGC & Motion</span></a></li>
             <li><a href="#services" class="animated-link"><span data-i18n="footerSrv3">Graphic Design</span></a></li>
-            <li><a href="#services" class="animated-link"><span data-i18n="footerSrv4">AI Art Creation</span></a></li>
+            <li><a href="#services" class="animated-link"><span data-i18n="footerSrv4">Website & Landing Pages</span></a></li>
           </ul>
         </div>
 
@@ -6099,13 +5955,13 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.52"></script>
+  <script src="js/i18n.js?v=5.53"></script>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.51"></script>
+  <script src="js/portfolio.js?v=5.52"></script>
 
   <!-- Animated Analog Film Grain Background -->
-  <script src="js/studio-bg.js?v=2.5"></script>
+  <script src="js/studio-bg.js?v=2.6"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js?v=1.0"></script>

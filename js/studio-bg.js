@@ -103,6 +103,10 @@
     }
   }
 
+  let resizeRafId = null;
+  let cachedProjectModal = null;
+  let cachedZoomModal = null;
+
   function resize() {
     width = window.innerWidth;
     height = window.innerHeight;
@@ -115,10 +119,19 @@
     drawScene(performance.now());
   }
 
+  function scheduleResize() {
+    if (resizeRafId) return;
+    resizeRafId = requestAnimationFrame(() => {
+      resizeRafId = null;
+      resize();
+    });
+  }
+
   function isModalCovering() {
-    const pm = document.getElementById('project-modal');
-    const zm = document.getElementById('image-zoom-modal');
-    return (pm && pm.classList.contains('active')) || (zm && zm.classList.contains('active'));
+    if (!cachedProjectModal) cachedProjectModal = document.getElementById('project-modal');
+    if (!cachedZoomModal) cachedZoomModal = document.getElementById('image-zoom-modal');
+    return (cachedProjectModal && cachedProjectModal.classList.contains('active')) ||
+           (cachedZoomModal && cachedZoomModal.classList.contains('active'));
   }
 
   function eraseGrainCircle(x, y, radius, alpha) {
@@ -221,7 +234,8 @@
       offsetY = Math.floor(Math.random() * TILE_SIZE);
     }
 
-    if (grainDue || moved || wake.length > 0 || pulses.length > 0 || pointer.strength > 0.01) {
+    const strengthChanging = Math.abs(targetStrength - pointer.strength) > 0.005;
+    if (grainDue || moved || wake.length > 0 || pulses.length > 0 || strengthChanging) {
       drawScene(now);
     }
   }
@@ -272,7 +286,15 @@
     pointer.active = false;
   });
 
-  window.addEventListener('resize', resize, { passive: true });
+  document.addEventListener('mouseleave', () => {
+    pointer.active = false;
+  });
+
+  window.addEventListener('blur', () => {
+    pointer.active = false;
+  });
+
+  window.addEventListener('resize', scheduleResize, { passive: true });
 
   const themeObserver = new MutationObserver(() => {
     const nextDark = document.documentElement.getAttribute('data-theme') === 'dark';

@@ -3124,7 +3124,6 @@ function initPortfolio() {
         const activeTitle = artworkLabel(activeImgItem.name || project.title, project.client);
         const activeDesc = cleanPortfolioCopy(activeImgItem.desc || collectionSummary(project));
         const activeBg = activeImgItem.bg || project.embedBg || '';
-        const isPhotoCategory = project.category === 'ai-visual';
 
         mainStageHtml = `
           <div class="gallery-stage-wrap">
@@ -3165,7 +3164,7 @@ function initPortfolio() {
                   const tileBg = item.bg || '';
                   return `
                     <button type="button" class="contact-tile ${isActive ? 'is-active' : ''}" data-item-idx="${idx}" ${isActive ? 'aria-current="true"' : ''} onclick="window.selectModalItem(${idx})">
-                      <span class="contact-tile-frame ${isPhotoCategory && !tileBg ? 'is-photo-tile' : ''}" ${tileBg ? `style="background:${tileBg};"` : ''}>
+                      <span class="contact-tile-frame" ${tileBg ? `style="background:${tileBg};"` : ''}>
                         <img src="${item.img}" alt="${escapeHtmlAttr(tileTitle)}" loading="lazy" decoding="async">
                         <span class="contact-tile-badge" ${isActive ? '' : 'hidden'}>${uiText('modalViewing', 'Viewing')}</span>
                       </span>
