@@ -1735,13 +1735,30 @@ html[data-theme="dark"] .hero-btn-secondary:hover {
 }
 
 /* ==========================================================================
-   FLOATING NAVBAR — BLACK (#111112 Light) / WHITE (#ffffff Dark)
+   FLOATING NAVBAR — FLAT MODERN PILL (#111112 Light / #ffffff Dark)
    ========================================================================== */
 .floating-header-island,
-.floating-utility-island {
+.floating-utility-island,
+#main-header.scrolled .floating-header-island,
+#main-header.scrolled .floating-utility-island,
+.floating-utility-island.scrolled {
   background: #111112 !important;
-  border-color: rgba(255, 255, 255, 0.14) !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: none !important;
+}
+
+.floating-header-island::before,
+.floating-utility-island::before {
+  content: none !important;
+  display: none !important;
+  box-shadow: none !important;
+}
+
+.floating-avatar {
+  border: none !important;
+  box-shadow: none !important;
 }
 
 .floating-nav-link,
@@ -1750,7 +1767,8 @@ html[data-theme="dark"] .hero-btn-secondary:hover {
 .lang-switch-btn,
 .floating-menu-btn,
 .floating-menu-text {
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  box-shadow: none !important;
 }
 
 .floating-nav-link:hover,
@@ -1762,19 +1780,24 @@ html[data-theme="dark"] .hero-btn-secondary:hover {
 }
 
 .floating-nav-link.active {
-  background: rgba(255, 255, 255, 0.16) !important;
+  background: rgba(255, 255, 255, 0.15) !important;
   color: #ffffff !important;
+  box-shadow: none !important;
 }
 
 .floating-contact-btn,
 .lang-switch-btn.active {
   background: #ffffff !important;
   color: #111112 !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 
 .floating-contact-btn:hover {
   background: #e4e4e7 !important;
   color: #111112 !important;
+  box-shadow: none !important;
+  transform: none !important;
 }
 
 .utility-divider {
@@ -1782,10 +1805,15 @@ html[data-theme="dark"] .hero-btn-secondary:hover {
 }
 
 html[data-theme="dark"] .floating-header-island,
-html[data-theme="dark"] .floating-utility-island {
+html[data-theme="dark"] .floating-utility-island,
+html[data-theme="dark"] #main-header.scrolled .floating-header-island,
+html[data-theme="dark"] #main-header.scrolled .floating-utility-island,
+html[data-theme="dark"] .floating-utility-island.scrolled {
   background: #ffffff !important;
-  border-color: rgba(15, 15, 15, 0.1) !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(15, 15, 15, 0.08) !important;
+  box-shadow: none !important;
 }
 
 html[data-theme="dark"] .floating-nav-link,
@@ -1794,7 +1822,8 @@ html[data-theme="dark"] .theme-toggle-btn,
 html[data-theme="dark"] .lang-switch-btn,
 html[data-theme="dark"] .floating-menu-btn,
 html[data-theme="dark"] .floating-menu-text {
-  color: rgba(15, 15, 15, 0.76) !important;
+  color: rgba(15, 15, 15, 0.72) !important;
+  box-shadow: none !important;
 }
 
 html[data-theme="dark"] .floating-nav-link:hover,
@@ -1806,23 +1835,28 @@ html[data-theme="dark"] .floating-menu-btn:hover {
 }
 
 html[data-theme="dark"] .floating-nav-link.active {
-  background: rgba(15, 15, 15, 0.1) !important;
+  background: rgba(15, 15, 15, 0.08) !important;
   color: #0f0f0f !important;
+  box-shadow: none !important;
 }
 
 html[data-theme="dark"] .floating-contact-btn,
 html[data-theme="dark"] .lang-switch-btn.active {
   background: #0f0f0f !important;
   color: #ffffff !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 
 html[data-theme="dark"] .floating-contact-btn:hover {
   background: #27272a !important;
   color: #ffffff !important;
+  box-shadow: none !important;
+  transform: none !important;
 }
 
 html[data-theme="dark"] .utility-divider {
-  background: rgba(15, 15, 15, 0.18) !important;
+  background: rgba(15, 15, 15, 0.16) !important;
 }
 
 /* ==========================================================================
