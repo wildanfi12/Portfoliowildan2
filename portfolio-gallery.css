@@ -89,7 +89,8 @@ main, footer {
 #works .portfolio-header { align-items: flex-start; text-align: left; border-top: 1px solid #deded9; padding-top: 28px; }
 #works .portfolio-filter { justify-content: flex-start; gap: 8px; }
 #works .filter-btn { background: #fff; color: #555; border-color: #e5e5e2; }
-#works .filter-btn.active { background: #202020; color: #fff; border-color: #202020; transform: none; }
+#works .filter-btn.active { background: #5e67e6; color: #ffffff; border-color: #5e67e6; transform: none; }
+#works .filter-btn.active:hover { background: #4c55d6; color: #ffffff; border-color: #4c55d6; }
 #works .portfolio-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px; }
 #works .project-card { border: 0; border-bottom: 1px solid rgba(24, 24, 27, 0.16); border-radius: 0; background: transparent !important; color: #202020; overflow: visible; box-shadow: none !important; transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.25s ease; }
 #works .project-thumb { aspect-ratio: 4 / 3; border-radius: 14px; background: #f3f3f0; border: 1px solid rgba(24, 24, 27, 0.09); transition: border-color 0.25s ease; }
@@ -1181,9 +1182,9 @@ html[data-theme="dark"] {
   --accent-to: #b8ee4e;
 }
 html[data-theme="dark"] #works .eyebrow-badge {
-  background: #141418;
-  border-color: rgba(255, 255, 255, 0.12);
-  color: #d4d4d8;
+  background: #d0ff71;
+  border-color: #d0ff71;
+  color: #0f0f0f;
 }
 html[data-theme="dark"] #works .portfolio-h2 {
   color: #ffffff;
@@ -1201,9 +1202,14 @@ html[data-theme="dark"] .filter-btn:hover {
   border-color: rgba(255, 255, 255, 0.25);
   color: #ffffff;
 }
-html[data-theme="dark"] .filter-btn.active {
+html[data-theme="dark"] #works .filter-btn.active {
   background: #d0ff71;
   border-color: #d0ff71;
+  color: #0f0f0f;
+}
+html[data-theme="dark"] #works .filter-btn.active:hover {
+  background: #dcff94;
+  border-color: #dcff94;
   color: #0f0f0f;
 }
 html[data-theme="dark"] #works .project-card {
@@ -2006,6 +2012,53 @@ html[data-theme="dark"] .stat-suffix {
     transform: none !important;
     will-change: auto;
   }
+}
+
+/* ==========================================================================
+   ACCENT PILLS & BADGES — FRAMER PALETTE
+   Light Mode: #5e67e6 bg + #ffffff text
+   Dark Mode:  #d0ff71 bg + #0f0f0f text
+   Covers: .eyebrow-badge (Career History, Tools & Stack, Questions),
+           footer WhatsApp Me CTA (.footer-cta-row .btn-pill)
+   ========================================================================== */
+.eyebrow-badge {
+  background: #5e67e6 !important;
+  border-color: #5e67e6 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .eyebrow-badge {
+  background: #d0ff71 !important;
+  border-color: #d0ff71 !important;
+  color: #0f0f0f !important;
+  font-weight: 600;
+}
+
+footer .footer-cta-row .btn-pill .pill-inner {
+  background: #5e67e6 !important;
+  border: 1px solid #5e67e6 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+footer .footer-cta-row .btn-pill:hover .pill-inner {
+  background: #4c55d6 !important;
+  border-color: #4c55d6 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] footer .footer-cta-row .btn-pill .pill-inner {
+  background: #d0ff71 !important;
+  border: 1px solid #d0ff71 !important;
+  color: #0f0f0f !important;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] footer .footer-cta-row .btn-pill:hover .pill-inner {
+  background: #dcff94 !important;
+  border-color: #dcff94 !important;
+  color: #0f0f0f !important;
 }
 
 
