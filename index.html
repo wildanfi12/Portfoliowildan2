@@ -2836,7 +2836,7 @@
     .faq-icon {
       font-size: 1.125rem;
       color: var(--muted);
-      transition: transform 0.3s ease;
+      transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
       flex-shrink: 0;
     }
     @media (min-width: 640px) {
@@ -2847,26 +2847,43 @@
     .faq-item.active .faq-icon {
       transform: rotate(45deg);
     }
-    .faq-answer {
-      max-height: 0;
+    .faq-answer-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.38s cubic-bezier(0.2, 0.8, 0.2, 1);
       overflow: hidden;
-      transition: max-height 0.35s ease;
+    }
+    .faq-item.active .faq-answer-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      min-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(-8px);
+      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .faq-item.active .faq-answer-inner {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .faq-answer {
+      padding-bottom: 1.25rem;
       font-size: 0.875rem;
       color: rgba(17, 17, 17, 0.7);
       line-height: 1.6;
     }
     @media (min-width: 640px) {
       .faq-answer {
+        padding-bottom: 1.5rem;
         font-size: 0.9rem;
       }
     }
-    .faq-item.active .faq-answer {
-      max-height: 500px;
-      padding-bottom: 1.25rem;
-    }
-    @media (min-width: 640px) {
-      .faq-item.active .faq-answer {
-        padding-bottom: 1.5rem;
+    @media (prefers-reduced-motion: reduce) {
+      .faq-answer-panel,
+      .faq-answer-inner,
+      .faq-icon {
+        transition: none !important;
       }
     }
 
@@ -5733,8 +5750,12 @@
               <span data-i18n="faq1Q">What is your typical turnaround time?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq1A">
-              For short-form Reels, TikToks, and social ads, turnaround is typically 24-48 hours. Larger commercial edits and motion graphics packages take 5-10 business days depending on scope.
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                <div class="faq-answer" data-i18n="faq1A">
+                  For short-form Reels, TikToks, and social ads, turnaround is typically 24-48 hours. Larger commercial edits and motion graphics packages take 5-10 business days depending on scope.
+                </div>
+              </div>
             </div>
           </div>
 
@@ -5743,8 +5764,12 @@
               <span data-i18n="faq2Q">Do you accept remote projects?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq2A">
-              Yes! I work with clients and companies across Indonesia and globally. We communicate smoothly via WhatsApp (0822-5056-1757), Email, Slack, or Google Meet.
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                <div class="faq-answer" data-i18n="faq2A">
+                  Yes! I work with clients and companies across Indonesia and globally. We communicate smoothly via WhatsApp (0822-5056-1757), Email, Slack, or Google Meet.
+                </div>
+              </div>
             </div>
           </div>
 
@@ -5753,8 +5778,12 @@
               <span data-i18n="faq3Q">How many revisions are included?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq3A">
-              All packages include 2 rounds of full revisions to ensure your complete satisfaction. Feedback is easily marked up step by step.
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                <div class="faq-answer" data-i18n="faq3A">
+                  All packages include 2 rounds of full revisions to ensure your complete satisfaction. Feedback is easily marked up step by step.
+                </div>
+              </div>
             </div>
           </div>
 
@@ -5763,8 +5792,12 @@
               <span data-i18n="faq4Q">Can you create custom AI visual assets?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-answer" data-i18n="faq4A">
-              Engineered with ChatGPT, Gemini, Google Flow Labs, Kling AI, Leonardo AI, and ElevenLabs to generate unique images, voiceovers, and video sequences tailored specifically to your brand.
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                <div class="faq-answer" data-i18n="faq4A">
+                  Engineered with ChatGPT, Gemini, Google Flow Labs, Kling AI, Leonardo AI, and ElevenLabs to generate unique images, voiceovers, and video sequences tailored specifically to your brand.
+                </div>
+              </div>
             </div>
           </div>
         </div>
