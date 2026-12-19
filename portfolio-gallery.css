@@ -1831,14 +1831,12 @@ html[data-theme="dark"] .utility-divider {
 .stats-section,
 .experience-section,
 .tools-section,
-#testimonials,
 .marquee-section,
 .faq-section,
 html[data-theme="dark"] #services,
 html[data-theme="dark"] .stats-section,
 html[data-theme="dark"] .experience-section,
 html[data-theme="dark"] .tools-section,
-html[data-theme="dark"] #testimonials,
 html[data-theme="dark"] .marquee-section,
 html[data-theme="dark"] .faq-section {
   background: transparent !important;
