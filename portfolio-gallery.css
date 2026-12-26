@@ -1603,10 +1603,125 @@ html[data-theme="dark"] #home {
   letter-spacing: -0.04em !important;
   color: #1a1a1b;
   text-transform: uppercase;
+  overflow: visible;
+}
+
+.hero-stacked-name .reveal-line-wrap {
+  overflow: visible;
 }
 
 .hero-name-dot {
-  color: #5e67e6;
+  display: inline-block;
+  position: relative;
+  width: 0.235em;
+  height: 0.18em;
+  margin-left: 0.065em;
+  vertical-align: baseline;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  touch-action: manipulation;
+}
+
+.hero-dot-body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #5e67e6;
+  border-radius: var(--dot-radius, 0.025em);
+  transform-origin: 50% 100%;
+  transform: translate3d(var(--dot-x, 0px), var(--dot-y, 0px), 0)
+             rotate(var(--dot-rot, 0deg))
+             scale(var(--dot-sx, 1), var(--dot-sy, 1));
+  will-change: transform, border-radius;
+}
+
+.hero-name-dot:focus-visible .hero-dot-body {
+  outline: 2px solid #5e67e6;
+  outline-offset: 4px;
+}
+
+.hero-dot-eyes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22%;
+  width: 72%;
+  height: 48%;
+  opacity: 0;
+  transform: translate3d(var(--eye-x, 0px), var(--eye-y, 0px), 0);
+  transition: opacity 0.22s ease;
+  pointer-events: none;
+}
+
+.hero-name-dot.is-awake .hero-dot-eyes {
+  opacity: 1;
+}
+
+.hero-dot-eye {
+  width: 24%;
+  height: 68%;
+  border-radius: 999px;
+  background: #ffffff;
+  transform-origin: center center;
+  transition: transform 0.1s ease;
+}
+
+.hero-name-dot.is-blinking .hero-dot-eye {
+  transform: scaleY(0.14);
+}
+
+.hero-name-dot.is-happy .hero-dot-eye {
+  transform: scaleY(0.42) scaleX(1.25);
+}
+
+@media (max-width: 420px) {
+  .hero-dot-eyes {
+    display: none;
+  }
+}
+
+.hero-dot-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: -0.045em;
+  width: 100%;
+  height: 0.038em;
+  border-radius: 50%;
+  background: rgba(26, 26, 27, 0.24);
+  transform: translate3d(calc(-50% + var(--dot-x, 0px)), 0, 0)
+             scaleX(var(--shadow-sx, 0.85));
+  opacity: var(--shadow-op, 0);
+  pointer-events: none;
+}
+
+.hero-dot-spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.08em;
+  height: 0.08em;
+  border-radius: 999px;
+  background: #5e67e6;
+  pointer-events: none;
+  animation: heroDotSpark 620ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes heroDotSpark {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%)
+               translate3d(var(--sx, 0px), var(--sy, -36px), 0)
+               rotate(var(--sr, 120deg))
+               scale(0.15);
+  }
 }
 
 .hero-stacked-copy {
@@ -1682,8 +1797,36 @@ html[data-theme="dark"] .hero-stacked-name {
   color: #ffffff;
 }
 
-html[data-theme="dark"] .hero-name-dot {
-  color: #d0ff71;
+html[data-theme="dark"] .hero-dot-body {
+  background: #d0ff71;
+}
+
+html[data-theme="dark"] .hero-name-dot:focus-visible .hero-dot-body {
+  outline-color: #d0ff71;
+}
+
+html[data-theme="dark"] .hero-dot-eye {
+  background: #0f0f0f;
+}
+
+html[data-theme="dark"] .hero-dot-shadow {
+  background: rgba(208, 255, 113, 0.28);
+}
+
+html[data-theme="dark"] .hero-dot-spark {
+  background: #d0ff71;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-dot-body {
+    transform: none !important;
+    border-radius: 0.025em !important;
+  }
+  .hero-dot-eyes,
+  .hero-dot-shadow,
+  .hero-dot-spark {
+    display: none !important;
+  }
 }
 
 html[data-theme="dark"] .hero-stacked-scope {
