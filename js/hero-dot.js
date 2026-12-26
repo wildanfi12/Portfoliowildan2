@@ -1,14 +1,18 @@
 /* ==========================================================================
    PLAYFUL INTERACTIVE HERO DOT (#hero-name-dot)
-   Squash-and-stretch spring physics, magnetic cursor look-tracking with
-   minimalist peeking eyes, 4 cycling click/tap tricks with micro-sparks,
-   and gentle idle personality moves. Zero idle CPU when settled.
+   - Click 1: Hops smoothly up onto the letter "I" in "FI" ("WILDAN Fi")
+   - Click 2: Flips cheerfully back down to baseline ("WILDAN FI.")
+   - Squash-and-stretch spring physics, magnetic cursor look-tracking with
+     minimalist peeking eyes, micro-sparks, and gentle idle personality moves.
+   - Zero idle CPU when settled.
    ========================================================================== */
 (function () {
   const dot = document.getElementById('hero-name-dot');
+  const dotBody = dot ? dot.querySelector('.hero-dot-body') : null;
+  const letterI = document.getElementById('hero-letter-i');
   const heroTitle = document.getElementById('hero-title');
   const homeSection = document.getElementById('home');
-  if (!dot) return;
+  if (!dot || !dotBody) return;
 
   const reducedMotionQuery = window.matchMedia
     ? window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -34,7 +38,7 @@
 
   const sp = {
     x: createSpring(0, 290, 17),
-    y: createSpring(0, 320, 16),
+    y: createSpring(0, 310, 16),
     sx: createSpring(1, 360, 15),
     sy: createSpring(1, 360, 15),
     rot: createSpring(0, 220, 14),
@@ -45,13 +49,13 @@
 
   let rafId = null;
   let lastTs = 0;
+  let resizeRaf = null;
   let isHeroVisible = true;
   let isHovered = false;
   let isPointerNear = false;
-  let trickIndex = 0;
+  let isPerched = false;
+  let perchPos = { x: 0, y: 0 };
   let idleIndex = 0;
-  let comboCount = 0;
-  let lastClickTime = 0;
   let sleepTimer = null;
   let blinkTimer = null;
   let happyTimer = null;
@@ -59,6 +63,54 @@
   let activeSeqTimers = [];
   let seqRunning = false;
   let titlePerkCooldown = false;
+
+  const measureCanvas = document.createElement('canvas');
+  const measureCtx = measureCanvas.getContext('2d');
+
+  function homeX() {
+    return isPerched ? perchPos.x : 0;
+  }
+
+  function homeY() {
+    return isPerched ? perchPos.y : 0;
+  }
+
+  function computePerchPos() {
+    if (!letterI || !heroTitle) return;
+    const iRect = letterI.getBoundingClientRect();
+    const dRect = dot.getBoundingClientRect();
+    const cs = getComputedStyle(heroTitle);
+    const fontSize = parseFloat(cs.fontSize) || 96;
+
+    let capHeight = fontSize * 0.64;
+    if (measureCtx) {
+      measureCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      const metrics = measureCtx.measureText('I');
+      if (metrics && metrics.actualBoundingBoxAscent > 0) {
+        capHeight = metrics.actualBoundingBoxAscent;
+      }
+    }
+
+    const perchX = (iRect.left + iRect.width * 0.5) - (dRect.left + dRect.width * 0.5);
+    // Align bottom edge of the perched dot cleanly above the cap-height of "I"
+    const gap = Math.max(4, fontSize * 0.085);
+    const perchY = -(capHeight + gap);
+    perchPos = { x: perchX, y: perchY };
+
+    if (isPerched && !seqRunning) {
+      sp.x.t = perchPos.x;
+      sp.y.t = perchPos.y;
+      wakeLoop();
+    }
+  }
+
+  function schedulePerchRecalc() {
+    if (resizeRaf) return;
+    resizeRaf = requestAnimationFrame(() => {
+      resizeRaf = null;
+      computePerchPos();
+    });
+  }
 
   // Apply spring values to CSS custom properties
   function render() {
@@ -75,8 +127,9 @@
     dot.style.setProperty('--eye-x', `${sp.eyeX.v.toFixed(2)}px`);
     dot.style.setProperty('--eye-y', `${sp.eyeY.v.toFixed(2)}px`);
 
-    const lift = Math.max(0, -sp.y.v);
-    const shadowOp = Math.min(0.95, lift / 18);
+    // Show subtle floor shadow only while airborne above current surface
+    const lift = Math.max(0, homeY() - sp.y.v);
+    const shadowOp = isPerched ? 0 : Math.min(0.95, lift / 18);
     const shadowSx = Math.max(0.32, 0.92 - lift / 95);
     dot.style.setProperty('--shadow-op', shadowOp.toFixed(3));
     dot.style.setProperty('--shadow-sx', shadowSx.toFixed(3));
@@ -151,17 +204,19 @@
     happyTimer = setTimeout(() => dot.classList.remove('is-happy'), duration);
   }
 
-  function spawnSparks(count = 5, burstY = -44) {
+  function spawnSparks(count = 4, burstY = -36, ox = sp.x.v, oy = sp.y.v) {
     const rect = dot.getBoundingClientRect();
     const scale = Math.max(0.55, Math.min(1.15, rect.width / 26));
     for (let i = 0; i < count; i++) {
       const spark = document.createElement('span');
       spark.className = 'hero-dot-spark';
       const angle = (-Math.PI * 0.88) + (Math.PI * 0.76) * (i / Math.max(1, count - 1)) + (Math.random() - 0.5) * 0.25;
-      const dist = (26 + Math.random() * 24) * scale;
+      const dist = (24 + Math.random() * 22) * scale;
       const sx = Math.cos(angle) * dist;
       const sy = Math.sin(angle) * dist + (burstY * 0.35 * scale);
       const sr = (Math.random() > 0.5 ? 1 : -1) * (90 + Math.random() * 140);
+      spark.style.setProperty('--spark-ox', `${ox.toFixed(1)}px`);
+      spark.style.setProperty('--spark-oy', `${oy.toFixed(1)}px`);
       spark.style.setProperty('--sx', `${sx.toFixed(1)}px`);
       spark.style.setProperty('--sy', `${sy.toFixed(1)}px`);
       spark.style.setProperty('--sr', `${sr.toFixed(0)}deg`);
@@ -171,12 +226,12 @@
   }
 
   function resetToRest() {
-    sp.x.t = 0;
-    sp.y.t = 0;
+    sp.x.t = homeX();
+    sp.y.t = homeY();
     sp.sx.t = 1;
     sp.sy.t = 1;
     sp.rot.t = 0;
-    sp.round.t = isHovered ? 0.85 : 0;
+    sp.round.t = isHovered ? 0.85 : (isPerched ? 0.35 : 0);
     sp.eyeX.t = 0;
     sp.eyeY.t = 0;
     wakeLoop();
@@ -189,230 +244,143 @@
     return px;
   }
 
-  // Trick 0: Super Boing Somersault
-  function playSomersault(energy) {
+  // Click 1: Baseline -> Top of "I" ("WILDAN Fi")
+  function hopToI() {
+    computePerchPos();
     clearSequence();
     seqRunning = true;
-    dot.classList.add('is-awake');
-    const jumpH = -scaleByViewport(Math.min(78, 56 + energy * 8));
-    const spinDir = Math.random() > 0.2 ? 360 : -360;
+    isPerched = true;
+    dot.classList.add('is-awake', 'is-perched');
 
-    // Anticipation squish
-    sp.sx.t = 1.42;
-    sp.sy.t = 0.58;
+    // Anticipation squish at baseline
+    sp.x.t = 0;
     sp.y.t = 0;
+    sp.sx.t = 1.42;
+    sp.sy.t = 0.56;
+    sp.rot.t = 0;
     sp.round.t = 1;
+    sp.eyeX.t = -2.2;
+    sp.eyeY.t = -2;
     wakeLoop();
 
-    // Launch + flip
+    // Parabolic arc leap up & left toward "I"
     scheduleStep(95, () => {
-      sp.y.t = jumpH;
-      sp.sx.t = 0.74;
-      sp.sy.t = 1.34;
-      sp.rot.t = sp.rot.v + spinDir;
-      spawnSparks(5, jumpH * 0.45);
-      showHappy(480);
+      sp.x.t = perchPos.x * 0.48;
+      sp.y.t = perchPos.y - scaleByViewport(34);
+      sp.sx.t = 0.76;
+      sp.sy.t = 1.32;
+      sp.rot.t = -26;
+      showHappy(520);
+      spawnSparks(4, -20, 0, 0);
       wakeLoop();
     });
 
-    // Apex stretch settle
-    scheduleStep(270, () => {
-      sp.sx.t = 1.06;
-      sp.sy.t = 0.96;
+    // Bouncy landing squish on top of "I"
+    scheduleStep(260, () => {
+      sp.x.t = perchPos.x;
+      sp.y.t = perchPos.y;
+      sp.sx.t = 1.38;
+      sp.sy.t = 0.6;
+      sp.rot.t = 8;
+      spawnSparks(4, -18, perchPos.x, perchPos.y);
       wakeLoop();
     });
 
-    // Drop + landing squash
-    scheduleStep(390, () => {
+    // Elastic settle upright on top of "I"
+    scheduleStep(395, () => {
+      sp.x.t = perchPos.x;
+      sp.y.t = perchPos.y;
+      sp.sx.t = 1;
+      sp.sy.t = 1;
+      sp.rot.t = 0;
+      sp.round.t = isHovered ? 0.85 : 0.35;
+      sp.eyeX.t = 0;
+      sp.eyeY.t = 0;
+      blinkOnce(120);
+      seqRunning = false;
+      wakeLoop();
+      setAwake(isHovered || isPointerNear);
+    });
+  }
+
+  // Click 2: Top of "I" -> Baseline ("WILDAN FI.")
+  function hopToBaseline() {
+    clearSequence();
+    seqRunning = true;
+    isPerched = false;
+    dot.classList.remove('is-perched');
+    dot.classList.add('is-awake');
+
+    // Anticipation squish on top of "I"
+    sp.x.t = perchPos.x;
+    sp.y.t = perchPos.y;
+    sp.sx.t = 1.42;
+    sp.sy.t = 0.56;
+    sp.rot.t = 0;
+    sp.round.t = 1;
+    sp.eyeX.t = 2.2;
+    sp.eyeY.t = 1.6;
+    wakeLoop();
+
+    // Cheerful arc flip off "I" back down toward baseline
+    scheduleStep(95, () => {
+      sp.x.t = perchPos.x * 0.45;
+      sp.y.t = perchPos.y - scaleByViewport(28);
+      sp.sx.t = 0.76;
+      sp.sy.t = 1.3;
+      sp.rot.t = sp.rot.v + 360;
+      showHappy(520);
+      spawnSparks(4, -18, perchPos.x, perchPos.y);
+      wakeLoop();
+    });
+
+    // Landing squash at baseline
+    scheduleStep(275, () => {
+      sp.x.t = 0;
       sp.y.t = 0;
-      sp.sx.t = 1.45;
-      sp.sy.t = 0.55;
+      sp.sx.t = 1.44;
+      sp.sy.t = 0.56;
       sp.rot.v = 0;
       sp.rot.t = 0;
+      spawnSparks(5, -24, 0, 0);
       wakeLoop();
     });
 
-    // Pop back to rest
-    scheduleStep(520, () => {
+    // Settle back to crisp square period at baseline
+    scheduleStep(420, () => {
       seqRunning = false;
       resetToRest();
       setAwake(isHovered || isPointerNear);
     });
   }
 
-  // Trick 1: Mochi Jelly Squish-Wobble
-  function playJellyWobble() {
-    clearSequence();
-    seqRunning = true;
-    showHappy(680);
-
-    sp.sx.t = 1.56;
-    sp.sy.t = 0.52;
-    sp.round.t = 1;
-    sp.rot.t = -10;
-    spawnSparks(4, -22);
-    wakeLoop();
-
-    scheduleStep(130, () => {
-      sp.sx.t = 0.72;
-      sp.sy.t = 1.38;
-      sp.y.t = -scaleByViewport(22);
-      sp.rot.t = 12;
-      wakeLoop();
-    });
-
-    scheduleStep(270, () => {
-      sp.sx.t = 1.28;
-      sp.sy.t = 0.74;
-      sp.y.t = 0;
-      sp.rot.t = -8;
-      wakeLoop();
-    });
-
-    scheduleStep(400, () => {
-      sp.sx.t = 0.9;
-      sp.sy.t = 1.12;
-      sp.rot.t = 5;
-      wakeLoop();
-    });
-
-    scheduleStep(530, () => {
-      seqRunning = false;
-      resetToRest();
-      setAwake(isHovered || isPointerNear);
-    });
+  function togglePerch() {
+    if (isPerched) hopToBaseline();
+    else hopToI();
   }
 
-  // Trick 2: Happy Double-Hop + Peek
-  function playDoubleHop(energy) {
-    clearSequence();
-    seqRunning = true;
-    dot.classList.add('is-awake');
-    const h1 = -scaleByViewport(32);
-    const h2 = -scaleByViewport(Math.min(64, 48 + energy * 6));
-
-    // Hop 1
-    sp.y.t = h1;
-    sp.sx.t = 0.82;
-    sp.sy.t = 1.24;
-    sp.rot.t = -15;
-    sp.round.t = 0.95;
-    wakeLoop();
-
-    scheduleStep(170, () => {
-      sp.y.t = 0;
-      sp.sx.t = 1.36;
-      sp.sy.t = 0.64;
-      sp.rot.t = 0;
-      wakeLoop();
-    });
-
-    // Hop 2 (bigger!)
-    scheduleStep(285, () => {
-      sp.y.t = h2;
-      sp.sx.t = 0.78;
-      sp.sy.t = 1.3;
-      sp.rot.t = 16;
-      showHappy(480);
-      spawnSparks(5, h2 * 0.45);
-      wakeLoop();
-    });
-
-    scheduleStep(485, () => {
-      sp.y.t = 0;
-      sp.sx.t = 1.3;
-      sp.sy.t = 0.72;
-      sp.rot.t = 0;
-      wakeLoop();
-    });
-
-    scheduleStep(610, () => {
-      seqRunning = false;
-      resetToRest();
-      setAwake(isHovered || isPointerNear);
-    });
-  }
-
-  // Trick 3: Shy Dodge & Zip-Back
-  function playShyDodge() {
-    clearSequence();
-    seqRunning = true;
-    dot.classList.add('is-awake');
-    const side = scaleByViewport(24);
-
-    // Scoot right with tilt
-    sp.x.t = side;
-    sp.y.t = -scaleByViewport(10);
-    sp.rot.t = 22;
-    sp.sx.t = 1.18;
-    sp.sy.t = 0.85;
-    sp.round.t = 1;
-    sp.eyeX.t = -2.4;
-    wakeLoop();
-
-    scheduleStep(180, () => {
-      sp.y.t = 0;
-      sp.rot.t = -10;
-      blinkOnce(110);
-      wakeLoop();
-    });
-
-    // Zip back with skid squash
-    scheduleStep(330, () => {
-      sp.x.t = -scaleByViewport(5);
-      sp.y.t = -scaleByViewport(14);
-      sp.rot.t = -16;
-      sp.sx.t = 0.86;
-      sp.sy.t = 1.18;
-      sp.eyeX.t = 2.0;
-      spawnSparks(4, -22);
-      showHappy(420);
-      wakeLoop();
-    });
-
-    scheduleStep(490, () => {
-      seqRunning = false;
-      resetToRest();
-      setAwake(isHovered || isPointerNear);
-    });
-  }
-
-  function triggerTrick() {
-    const now = performance.now();
-    if (now - lastClickTime < 900) {
-      comboCount = Math.min(3, comboCount + 1);
-    } else {
-      comboCount = 0;
-    }
-    lastClickTime = now;
-
-    const current = trickIndex % 4;
-    trickIndex++;
-    if (current === 0) playSomersault(comboCount);
-    else if (current === 1) playJellyWobble();
-    else if (current === 2) playDoubleHop(comboCount);
-    else playShyDodge();
-  }
-
-  // Subtle idle personality moves so the dot feels gently alive
+  // Subtle idle personality moves anchored to current home (baseline or top of "I")
   function playIdleMove() {
     if (document.hidden || !isHeroVisible || seqRunning || isHovered || isPointerNear) return;
     const mode = idleIndex % 3;
     idleIndex++;
+    const hx = homeX();
+    const hy = homeY();
     seqRunning = true;
     dot.classList.add('is-awake');
 
     if (mode === 0) {
       // Cute micro-hop + blink
       sp.round.t = 0.8;
-      sp.y.t = -scaleByViewport(18);
+      sp.x.t = hx;
+      sp.y.t = hy - scaleByViewport(18);
       sp.sx.t = 0.86;
       sp.sy.t = 1.18;
       sp.rot.t = -8;
       wakeLoop();
 
       scheduleStep(160, () => {
-        sp.y.t = 0;
+        sp.y.t = hy;
         sp.sx.t = 1.22;
         sp.sy.t = 0.78;
         sp.rot.t = 0;
@@ -473,43 +441,44 @@
   }
 
   // Click / Keyboard interaction
-  dot.addEventListener('click', (e) => {
+  dotBody.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();
-    triggerTrick();
+    togglePerch();
   });
 
   dot.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      triggerTrick();
+      togglePerch();
     }
   });
 
   // Hover perk-up
   if (isFinePointer) {
-    dot.addEventListener('pointerenter', () => {
+    dotBody.addEventListener('pointerenter', () => {
       isHovered = true;
       dot.classList.add('is-awake');
       if (!seqRunning) {
+        const hy = homeY();
         sp.round.t = 1;
         sp.sx.t = 1.24;
         sp.sy.t = 0.8;
-        sp.y.t = 0;
+        sp.y.t = hy;
         blinkOnce(115);
         wakeLoop();
         setTimeout(() => {
           if (isHovered && !seqRunning) {
             sp.sx.t = 1.04;
             sp.sy.t = 1.04;
-            sp.y.t = -scaleByViewport(8);
+            sp.y.t = homeY() - scaleByViewport(8);
             wakeLoop();
           }
         }, 110);
       }
     });
 
-    dot.addEventListener('pointerleave', () => {
+    dotBody.addEventListener('pointerleave', () => {
       isHovered = false;
       if (!seqRunning && !isPointerNear) {
         resetToRest();
@@ -523,16 +492,17 @@
         if (seqRunning || titlePerkCooldown) return;
         titlePerkCooldown = true;
         setTimeout(() => { titlePerkCooldown = false; }, 1200);
+        const hy = homeY();
         dot.classList.add('is-awake');
         sp.round.t = 0.85;
-        sp.y.t = -scaleByViewport(14);
+        sp.y.t = hy - scaleByViewport(14);
         sp.sx.t = 0.88;
         sp.sy.t = 1.15;
         sp.rot.t = -10;
         wakeLoop();
         setTimeout(() => {
           if (!seqRunning) {
-            sp.y.t = 0;
+            sp.y.t = homeY();
             sp.sx.t = 1;
             sp.sy.t = 1;
             sp.rot.t = 0;
@@ -542,10 +512,10 @@
       });
     }
 
-    // Proximity magnetic lean + peeking eye tracking
+    // Proximity magnetic lean + peeking eye tracking relative to dot's visual center
     window.addEventListener('pointermove', (e) => {
       if (e.pointerType === 'touch' || !isHeroVisible) return;
-      const rect = dot.getBoundingClientRect();
+      const rect = dotBody.getBoundingClientRect();
       const cx = rect.left + rect.width * 0.5;
       const cy = rect.top + rect.height * 0.5;
       const dx = e.clientX - cx;
@@ -567,10 +537,10 @@
         sp.eyeY.t = ny * (maxEye * 0.72);
 
         if (!seqRunning && !isHovered) {
-          sp.x.t = nx * 10 * strength;
-          sp.y.t = Math.min(4, ny * 6 * strength) - strength * 3;
+          sp.x.t = homeX() + nx * 10 * strength;
+          sp.y.t = homeY() + Math.min(4, ny * 6 * strength) - strength * 3;
           sp.rot.t = nx * 11 * strength;
-          sp.round.t = Math.min(0.92, strength * 1.15);
+          sp.round.t = Math.min(0.92, (isPerched ? 0.35 : 0) + strength * 0.9);
         }
         wakeLoop();
       } else if (isPointerNear) {
@@ -583,6 +553,12 @@
     }, { passive: true });
   }
 
+  // Recompute perch position on resize and font load
+  window.addEventListener('resize', schedulePerchRecalc, { passive: true });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(computePerchPos);
+  }
+
   // Observe hero visibility so idle loop pauses offscreen
   if ('IntersectionObserver' in window && homeSection) {
     const io = new IntersectionObserver((entries) => {
@@ -593,11 +569,13 @@
 
   // Clean welcome hop shortly after load
   setTimeout(() => {
+    computePerchPos();
     if (isHeroVisible && !document.hidden && !seqRunning) {
       playIdleMove();
     }
   }, 1100);
 
+  computePerchPos();
   render();
   startIdleLoop();
 })();

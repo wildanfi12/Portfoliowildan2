@@ -1610,6 +1610,12 @@ html[data-theme="dark"] #home {
   overflow: visible;
 }
 
+.hero-letter-i {
+  display: inline;
+  padding: 0;
+  margin: 0;
+}
+
 .hero-name-dot {
   display: inline-block;
   position: relative;
@@ -1617,11 +1623,10 @@ html[data-theme="dark"] #home {
   height: 0.18em;
   margin-left: 0.065em;
   vertical-align: baseline;
-  cursor: pointer;
+  pointer-events: none;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
   outline: none;
-  touch-action: manipulation;
 }
 
 .hero-dot-body {
@@ -1632,11 +1637,20 @@ html[data-theme="dark"] #home {
   justify-content: center;
   background: #5e67e6;
   border-radius: var(--dot-radius, 0.025em);
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
   transform-origin: 50% 100%;
   transform: translate3d(var(--dot-x, 0px), var(--dot-y, 0px), 0)
              rotate(var(--dot-rot, 0deg))
              scale(var(--dot-sx, 1), var(--dot-sy, 1));
   will-change: transform, border-radius;
+}
+
+.hero-dot-body::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
 }
 
 .hero-name-dot:focus-visible .hero-dot-body {
@@ -1700,8 +1714,8 @@ html[data-theme="dark"] #home {
 
 .hero-dot-spark {
   position: absolute;
-  left: 50%;
-  top: 50%;
+  left: calc(50% + var(--spark-ox, 0px));
+  top: calc(50% + var(--spark-oy, 0px));
   width: 0.08em;
   height: 0.08em;
   border-radius: 999px;
