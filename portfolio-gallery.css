@@ -1724,6 +1724,13 @@ html[data-theme="dark"] #home {
   animation: heroDotSpark 620ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+.hero-dot-spark.is-dust {
+  width: 0.055em;
+  height: 0.055em;
+  opacity: 0.85;
+  animation-duration: 420ms;
+}
+
 @keyframes heroDotSpark {
   0% {
     opacity: 1;
