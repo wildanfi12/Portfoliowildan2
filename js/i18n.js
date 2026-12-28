@@ -854,6 +854,13 @@
       }
     });
 
+    // Language-aware CV PDF links (EN / ID)
+    const cvFile = lang === 'id' ? 'CV_Wildan_Firdaus_ID.pdf' : 'CV_Wildan_Firdaus_EN.pdf';
+    document.querySelectorAll('a[data-cv-link]').forEach(a => {
+      a.setAttribute('href', 'assets/' + cvFile);
+      a.setAttribute('download', cvFile);
+    });
+
       // Update language toggle buttons state
     document.querySelectorAll('.lang-switch-btn').forEach(btn => {
       const btnLang = btn.getAttribute('data-lang');
