@@ -2246,4 +2246,52 @@ html[data-theme="dark"] footer .footer-cta-row .btn-pill:hover .pill-inner {
   color: #0f0f0f !important;
 }
 
+.footer-cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) {
+  .footer-cta-actions {
+    align-items: stretch;
+    min-width: 185px;
+  }
+}
+
+.footer-cta-actions .btn-pill {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 639px) {
+  .footer-cta-actions .btn-pill {
+    width: auto !important;
+    min-width: 175px;
+    padding: 0 !important;
+  }
+}
+
+.footer-cta-actions .btn-pill .pill-inner {
+  width: 100%;
+  justify-content: center;
+}
+
+footer .footer-cta-row .btn-pill.footer-cv-btn .pill-inner,
+html[data-theme="dark"] footer .footer-cta-row .btn-pill.footer-cv-btn .pill-inner {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+footer .footer-cta-row .btn-pill.footer-cv-btn:hover .pill-inner,
+html[data-theme="dark"] footer .footer-cta-row .btn-pill.footer-cv-btn:hover .pill-inner {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.42) !important;
+  color: #ffffff !important;
+}
+
 
