@@ -10,26 +10,24 @@ const PROJECTS = [
     category: "ai-motion",
     categoryName: "AI Motion Videos",
     client: "Pesan Dari Langit",
-    metric: "7 Video AI Motion • Bunny Stream",
+    metric: "7 Video AI Motion",
     thumbnail: "assets/pesan-dari-langit/thumbnail-pesan-dari-langit-4x3.jpg",
-    shortDesc: "Folder AI Motion Videos Pesan Dari Langit — 7 Video AI Motion Storytelling, Visual Sinematik & Animasi Generatif via Bunny Stream CDN.",
-    fullDesc: "Folder koleksi resmi AI Motion Videos untuk Pesan Dari Langit yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 7 seri video AI motion storytelling sinematik dengan atmosfer visual dramatis, gerakan kamera AI dinamis, color grading sinematik, serta tata suara imersif.",
+    shortDesc: "7 video AI motion storytelling sinematik dan visual generatif untuk Pesan Dari Langit.",
+    fullDesc: "Rangkaian 7 episode video AI motion storytelling sinematik untuk Pesan Dari Langit dengan atmosfer visual dramatis, gerakan kamera AI dinamis, color grading konsisten, dan tata suara imersif.",
     challenge: "Merancang 7 seri video AI motion storytelling Pesan Dari Langit dengan kesinambungan atmosfer visual sinematik, komposisi pencahayaan dramatis, dan narasi emosional yang kuat.",
-    solution: "Produksi video generatif AI beresolusi tinggi yang dipadukan dengan penyuntingan ritmis, tata suara atmosferik, color grading sinematik, serta integrasi streaming HD instan bebas buffering.",
+    solution: "Produksi video generatif AI beresolusi tinggi yang dipadukan dengan penyuntingan ritmis, tata suara atmosferik, dan color grading sinematik agar setiap episode terasa satu kesatuan seri.",
     results: [
-      "7 Aset Video AI Motion Storytelling Resmi Terintegrasi di Koleksi Pesan Dari Langit",
-      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
-      "Optimal untuk kampanye media sosial, Instagram Reels, TikTok & YouTube Shorts"
+      "7 episode seri AI motion storytelling dengan pencahayaan, tone, dan narasi visual yang konsisten",
+      "Pacing visual dirancang untuk menahan perhatian audiens di 3 detik pertama",
+      "Siap tayang untuk kampanye Instagram Reels, TikTok & YouTube Shorts"
     ],
     tools: [
-      "Kling AI",
-      "Runway Gen-3",
+      "Higgsfield",
+      "Seedance",
       "Dreamina",
       "ElevenLabs",
       "Premiere Pro",
-      "After Effects",
-      "Bunny Stream"
-    ],
+      "After Effects"],
     bunnyVideoId: "08e85f71-d8b0-4add-845c-d9f107c388ef",
     bunnyLibraryId: "756896",
     embedVideo: "https://iframe.mediadelivery.net/embed/756896/08e85f71-d8b0-4add-845c-d9f107c388ef",
@@ -84,23 +82,21 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'Muzikologi',
-    metric: '6 Video Reels & Music Storytelling • Bunny Stream',
+    metric: '6 Video Reels & Music Storytelling',
     thumbnail: 'assets/muzikologi/cover.jpg',
-    shortDesc: 'Folder Video Editing Muzikologi — 6 Video Reels Musik, Pop Culture, Biografi Musisi & Storytelling via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk seri Muzikologi yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 6 episode video reels storytelling musik dan pop culture yang membahas perjalanan karya Julian Casablancas, Nirvana, XXXTENTACION, The Verve (Bitter Sweet Symphony), Gorillaz, dan Arctic Monkeys dengan dynamic editing, motion graphics, kinetic captions, dan sound design profesional.',
+    shortDesc: '6 episode reels music storytelling, budaya pop & biografi musisi untuk Muzikologi.',
+    fullDesc: 'Produksi 6 episode video pendek vertikal 9:16 untuk Muzikologi yang mengemas sejarah musik, analisis lagu, dan biografi musisi dunia secara sinematik, ritmis, dan mudah diikuti.',
     challenge: 'Mengemas kisah sejarah musik, analisis lagu ikonik, dan biografi musisi dunia ke dalam format video vertikal 9:16 yang sinematik, informatif, dan memiliki retensi penonton tinggi.',
-    solution: 'Penyuntingan video ritmis mengikuti tempo musik, tipografi kinetik, transisi visual arsip konser & pop culture, serta tata suara yang jernih dan imersif.',
+    solution: 'Penyuntingan video mengikuti tempo musik, tipografi kinetik tajam, transisi visual arsip konser & budaya pop, serta tata suara yang jernih.',
     results: [
-      '6 Episode Video Reels Muzikologi Resmi Terintegrasi (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk TikTok, Instagram Reels & YouTube Shorts'
+      "6 episode storytelling musik dengan alur hook-to-payoff yang padat",
+      "Ritme potongan disinkronkan dengan beat audio untuk menjaga retensi tonton",
+      "Format master 9:16 siap tayang di TikTok, Instagram Reels & YouTube Shorts"
     ],
     tools: [
       'Premiere Pro',
       'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
+      'CapCut Pro'],
     bunnyVideoId: '232b1d79-dc49-4217-bbdc-f1777a62ace4',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
@@ -149,23 +145,21 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'Global & Local Brands',
-    metric: '5 Commercial Video Ads • Bunny Stream',
+    metric: '5 Commercial Video Ads',
     thumbnail: 'assets/global-brand-video-ads/cover-4x3.jpg',
-    shortDesc: 'Folder Video Editing Global Brand Video Ads — 5 Video Iklan Komersial & Showcase Produk Brand Global (DJI Power 1000, Besque, Boost Ecom, HyperShell) via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Global Brand Video Ads yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 5 video iklan komersial dan product showcase berkonversi tinggi meliputi DJI Power 1000, Besque, Boost Ecom My Vital Flows, serta HyperShell NandiHills V1 & V2 dengan pacing dinamis, kinetic typography, dan sound design profesional.',
+    shortDesc: '5 video iklan komersial & showcase produk untuk brand global (DJI Power 1000, Besque, Boost Ecom, HyperShell).',
+    fullDesc: 'Produksi 5 video iklan vertikal 9:16 lintas industri — teknologi (DJI Power 1000), skincare/wellness (Besque), e-commerce (Boost Ecom), dan outdoor gear (HyperShell) — berfokus pada manfaat produk dan retensi cepat.',
     challenge: 'Mengemas fitur unggulan produk teknologi, skincare/wellness, e-commerce, dan outdoor gear dari berbagai brand global menjadi video iklan vertikal 9:16 yang engaging dan berkonversi tinggi.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, motion callout spesifikasi produk, pacing editing ritmis 60fps, dan sound design profesional.',
+    solution: 'Highlight spesifikasi berbasis motion, pacing ritmis 60fps, tipografi kinetik bersih, dan desain suara komersial sesuai karakter tiap brand.',
     results: [
-      '5 Video Iklan Komersial Brand Global Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk Instagram Reels, TikTok Ads & Meta Ads'
+      "5 materi iklan komersial lintas industri teknologi, kecantikan, e-commerce & outdoor",
+      "Hook pembuka berbasis manfaat dan callout fitur yang jelas untuk iklan berbayar",
+      "Siap digunakan pada kampanye Instagram Reels, TikTok Ads & Meta Ads"
     ],
     tools: [
       'Premiere Pro',
       'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
+      'CapCut Pro'],
     bunnyVideoId: '6f7971f1-b497-4035-8861-192fc6d5a2aa',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/6f7971f1-b497-4035-8861-192fc6d5a2aa',
@@ -208,24 +202,22 @@ const PROJECTS = [
     category: "ai-motion",
     categoryName: "AI Motion Videos",
     client: "PT. Howell Niaga Indonesia",
-    metric: "26 Video Commercial & AI Motion • Bunny Stream",
+    metric: "26 Video Commercial & AI Motion",
     thumbnail: "assets/motion-howell/howell_motion_16.jpg",
-    shortDesc: "Folder AI Motion Videos Howell — 26 Video Motion Commercial 3D/2D Product Showcase, Promo Megasale, Adapter & Cable Specs via Bunny Stream CDN.",
-    fullDesc: "Folder koleksi resmi AI Motion Videos untuk Howell (PT. Howell Niaga Indonesia) yang terhubung langsung ke Bunny Stream CDN (Collection: d22f13da-d9ff-4a24-b39d-2097295d3028). Di dalamnya berisi 26 aset video motion graphics komersial meliputi Poster Promo, Box Megasale, Spiderman Cinematic, HDMI 8K/4K, Headset HW05/HW07, Kabel Data 4in1 65W, Kabel LAN Cat 8/6, Microphone MIC001/002, Laptop Stand, DisplayPort, dan produk ekosistem Howell lainnya.",
+    shortDesc: "26 video motion graphics komersial 3D/2D, promo megasale & visual spesifikasi produk Howell.",
+    fullDesc: "Produksi 26 video motion graphics komersial untuk lini produk elektronik PT Howell Niaga Indonesia, menampilkan animasi produk 3D/2D, promo musiman, dan penjelasan spesifikasi teknis secara ringkas dan atraktif.",
     challenge: "Mempresentasikan 26 seri produk elektronik premium Howell dalam format animasi video motion graphics 3D/2D kinetik dan showcase produk ber-retensi tinggi.",
-    solution: "Integrasi video streaming berkecepatan tinggi via Bunny Stream CDN, keyframing animasi produk After Effects, motion typography spesifikasi teknis, lighting neon dinamis, dan sound design profesional.",
+    solution: "Keyframing animasi produk di After Effects, callout spesifikasi teknis yang mudah dipindai, pencahayaan aksen dinamis, dan tata suara komersial untuk feed cepat.",
     results: [
-      "26 Aset Video Motion Graphics Commercial Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
-      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
-      "Optimal untuk materi promosi marketplace, display digital store, TikTok & Instagram Reels"
+      "26 materi video motion komersial mencakup lini SKU utama Howell",
+      "Spesifikasi teknis kabel & adaptor diringkas menjadi callout visual yang mudah dipahami",
+      "Siap digunakan di listing marketplace, display toko digital, TikTok & Instagram Reels"
     ],
     tools: [
       "After Effects",
       "Premiere Pro",
       "Cinema 4D",
-      "Illustrator",
-      "Bunny Stream"
-    ],
+      "Illustrator"],
     bunnyVideoId: "fa856440-5d19-4913-945a-b37a30e24f81",
     bunnyLibraryId: "756896",
     embedVideo: "https://iframe.mediadelivery.net/embed/756896/fa856440-5d19-4913-945a-b37a30e24f81",
@@ -396,14 +388,14 @@ const PROJECTS = [
     client: 'FKDB',
     metric: '61 Aset Desain Grafis',
     thumbnail: 'assets/fkdb-graphic-design/33.webp',
-    shortDesc: 'Folder Desain Grafis FKDB — Poster, Flyers, Banner, Twibbon, Sertifikat, Feed Instagram, Mockup & Stiker.',
-    fullDesc: 'Folder koleksi lengkap Desain Grafis resmi untuk FKDB (Forum Komunikasi Doa Bangsa) dari folder assets/Graphic Design/FKDB. Berisi 61 aset desain grafis komprehensif meliputi Poster PHBN, Banner Hari Besar Nasional (HUT RI, Bhayangkara, TNI AU, Pancasila, Hardiknas), Twibbon Idul Fitri & Idul Adha, Feed Instagram Kilas Balik, Job Vacancy, Design Kemasan Tempe Azaki, Sertifikat Pelatihan, hingga Stiker Unboxing & Mockups.',
+    shortDesc: 'Poster, flyer, spanduk, twibbon, sertifikat, feed Instagram, mockup & stiker untuk FKDB.',
+    fullDesc: 'Pengembangan 61 aset desain grafis cetak dan digital untuk Forum Komunikasi Doa Bangsa (FKDB) dengan identitas visual korporat yang konsisten di seluruh kanal publikasi.',
     challenge: 'Membuat beragam aset desain visual publikasi dengan konsistensi identitas warna dan profesionalitas korporat FKDB.',
-    solution: 'Merancang tata letak grid modular di Photoshop & Illustrator untuk flyer, twibbon transparan, carousel interaktif, dan sertifikat resmi.',
+    solution: 'Sistem layout grid modular di Photoshop & Illustrator untuk flyer, twibbon transparan, carousel interaktif, dan sertifikat resmi.',
     results: [
-      '61 Aset Desain Resmi Terintegrasi di Folder FKDB',
-      'Digunakan dalam Kampanye Publikasi Nasional FKDB',
-      'Tingkat Interaksi & Simpan Media Sosial Meningkat'
+      "61 materi desain grafis terpadu lintas kanal cetak dan digital",
+      "Digunakan pada kampanye publikasi nasional dan agenda komunitas FKDB",
+      "Berbasis template modular sehingga mempercepat produksi konten acara rutin"
     ],
     tools: [
       'Photoshop',
@@ -725,14 +717,17 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'PT. Howell Niaga Indonesia',
-    metric: '10 Video Product • Bunny Stream',
+    metric: '10 Video Product',
     thumbnail: 'assets/howell-video-product/cover-4x3.jpg',
-    shortDesc: 'Koleksi 10 video product Howell.',
-    fullDesc: 'Koleksi video product Howell yang ditautkan ke Bunny Stream.',
+    shortDesc: 'Koleksi 10 video showcase produk elektronik Howell.',
+    fullDesc: 'Produksi 10 video showcase produk Howell untuk menampilkan detail fisik, fitur utama, dan keunggulan kualitas secara ringkas bagi calon pembeli.',
     challenge: 'Mengumpulkan 10 video product Howell dalam satu halaman proyek.',
-    solution: 'Setiap video diputar langsung dari Bunny Stream menggunakan ID yang diberikan.',
-    results: ['10 video product tersedia dalam galeri proyek.'],
-    tools: ['Bunny Stream'],
+    solution: 'Framing produk yang bersih, sorotan fitur utama yang singkat, dan gaya visual konsisten di seluruh 10 video.',
+    results: [
+      "10 video showcase produk ringkas siap pakai untuk marketplace & media sosial",
+      "Konsistensi framing dan pacing visual di seluruh lini produk"
+    ],
+    tools: [],
     bunnyVideoId: '37793c88-ecec-4180-8b4e-f327819b6b0c',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/37793c88-ecec-4180-8b4e-f327819b6b0c',
@@ -805,23 +800,21 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'Mid Layer',
-    metric: '15 Video Reels & Storytelling • Bunny Stream',
+    metric: '15 Video Reels & Storytelling',
     thumbnail: 'assets/mid-layer/thumbnail-mid-layer-4x3.jpg',
-    shortDesc: 'Folder Video Editing Mid Layer — 15 Video Reels Musik (Muzikologi), Edukasi, Pop Culture, Storytelling & Animasi via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Mid Layer yang terhubung langsung ke Bunny Stream CDN. Berisi 15 video reels meliputi 6 episode seri Muzikologi (Julian Casablancas, Nirvana, XXXTENTACION, Bitter Sweet, Gorillaz, Arctic Monkeys), psikologi buku, motivasi, self-development, eksplorasi sains NASA, dan mini dokumenter pop culture dengan dynamic motion, captions, dan sound design profesional.',
+    shortDesc: '15 video reels storytelling musik, edukasi, budaya pop & animasi tematik.',
+    fullDesc: 'Produksi 15 video vertikal 9:16 yang mengemas sejarah musik, edukasi, biografi, dan storytelling menjadi narasi visual cepat yang mudah dicerna.',
     challenge: 'Mengolah topik sejarah musik, edukasi, biografi, dan storytelling menjadi video format vertikal 9:16 yang engaging, cepat dipahami, dan mempertahankan retensi penonton tinggi.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, pacing editing dinamis, tipografi kinetik, animasi ilustrasi tematik, dan sound design immersive.',
+    solution: 'Pacing editing dinamis, tipografi kinetik, animasi ilustrasi tematik, dan desain suara imersif.',
     results: [
-      '15 Aset Video Reels & Storytelling Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk TikTok, Instagram Reels, dan YouTube Shorts'
+      "15 video vertikal storytelling dan edukasi dengan arahan editorial yang konsisten",
+      "Topik kompleks dirangkum menjadi narasi visual cepat yang mudah diikuti",
+      "Dioptimalkan untuk distribusi TikTok, Instagram Reels & YouTube Shorts"
     ],
     tools: [
       'Premiere Pro',
       'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
+      'CapCut Pro'],
     bunnyVideoId: '232b1d79-dc49-4217-bbdc-f1777a62ace4',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/232b1d79-dc49-4217-bbdc-f1777a62ace4',
@@ -925,24 +918,22 @@ const PROJECTS = [
     category: "ai-ugc",
     categoryName: "AI UGC Videos",
     client: "PT. Howell Niaga Indonesia",
-    metric: "15 Video Commercial & UGC Showcase • Bunny Stream",
+    metric: "15 Video Commercial & UGC Showcase",
     thumbnail: "assets/howell-ugc/howell_ugc_12.jpg",
-    shortDesc: "Folder Howell UGC — 15 Video Commercial, Product Showcase & UGC Video Content via Bunny Stream CDN.",
-    fullDesc: "Folder koleksi resmi Howell UGC untuk PT. Howell Niaga Indonesia yang terhubung langsung ke Bunny Stream CDN (Collection: 9ff55e89-9bb3-46ae-a360-2702067281ce). Berisi 15 aset video komersial & user-generated content produk Howell meliputi Kabel LAN Cat 8, Earphone HW01/HW02, Kabel Data AC0501/AC04, Kabel Power POW-102, HDMI Extender, Headset HW05, Adapter USB ADP035, HDMI 4K/8K, USB HUB 8in1, dan Wall HP0101.",
+    shortDesc: "15 video komersial, showcase produk & kreatif AI UGC untuk Howell.",
+    fullDesc: "Produksi 15 materi video UGC dan iklan komersial produk elektronik PT Howell Niaga Indonesia yang dirancang natural, persuasif, dan fokus pada konversi di feed vertikal.",
     challenge: "Membuat serangkaian video UGC dan video komersial produk elektronik Howell yang natural, meyakinkan, dan berkonversi tinggi untuk TikTok & Instagram Reels.",
-    solution: "Integrasi video streaming via Bunny Stream CDN berkecepatan tinggi, format visual UGC ber-retensi tinggi, pacing dinamis, demonstrasi fitur produk praktis, dan sound design jernih.",
+    solution: "Format visual UGC dengan retensi tinggi, pacing dinamis, demonstrasi fitur praktis, dan tata suara jernih.",
     results: [
-      "15 Aset Video UGC & Commercial Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
-      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
-      "Format Optimal untuk Iklan TikTok Ads, Reels & Showcase E-Commerce"
+      "15 materi kreatif UGC & showcase produk diproduksi cepat tanpa syuting studio penuh",
+      "Variasi hook pembuka natural siap dipakai untuk A/B testing iklan",
+      "Siap tayang di TikTok Ads, Instagram Reels & etalase e-commerce"
     ],
     tools: [
       "Premiere Pro",
       "After Effects",
       "CapCut Pro",
-      "Voice AI",
-      "Bunny Stream"
-    ],
+      "Voice AI"],
     bunnyVideoId: "1e98dad2-1939-4d9e-9ae0-d220e625cb07",
     bunnyLibraryId: "756896",
     embedVideo: "https://iframe.mediadelivery.net/embed/756896/1e98dad2-1939-4d9e-9ae0-d220e625cb07",
@@ -1045,25 +1036,23 @@ const PROJECTS = [
     category: "ai-ugc",
     categoryName: "AI UGC Videos",
     client: "Island Rituals",
-    metric: "9 Video AI UGC & Product Showcase • Bunny Stream",
+    metric: "9 Video AI UGC & Product Showcase",
     thumbnail: "assets/island-rituals/island_rituals_4.jpg",
-    shortDesc: "Folder AI UGC Videos Island Rituals — 9 Video UGC Beauty & Nail Care Routine (POV Hook, Testimonial, Progress Diary & Product Showcase) via Bunny Stream CDN.",
-    fullDesc: "Folder koleksi resmi AI UGC Videos untuk Island Rituals yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 9 aset video UGC vertikal 9:16 untuk produk perawatan kuku Island Rituals Nail Serum meliputi Weekly Self-Care, POV Hook, Testimonial, Problem-to-Routine, dan Progress Diary.",
+    shortDesc: "9 video vertikal AI UGC untuk Island Rituals Nail Serum (POV hook, testimoni & rutinitas).",
+    fullDesc: "Produksi 9 variasi video AI UGC vertikal 9:16 untuk Island Rituals Nail Serum mencakup POV hook, testimoni gaya natural, rutinitas perawatan mingguan, dan diary progres.",
     challenge: "Membuat serangkaian video AI UGC produk perawatan kuku Island Rituals Nail Serum yang terasa autentik, natural seperti ulasan pengguna asli, serta memiliki hook 3 detik awal yang kuat untuk TikTok & Reels.",
-    solution: "Produksi video AI UGC vertikal 9:16 dengan variasi angle storytelling (POV hook, testimoni, diary progres, dan rutinitas mingguan), pacing dinamis, serta integrasi Bunny Stream CDN berkecepatan tinggi.",
+    solution: "Perancangan angle kreatif beragam dengan hook 3 detik kuat, pencahayaan skincare yang kohesif, dan pacing ringkas untuk feed vertikal.",
     results: [
-      "9 Aset Video AI UGC Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
-      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
-      "Format Vertikal 9:16 Optimal untuk TikTok Ads, Instagram Reels & Showcase Produk"
+      "9 sudut kreatif 9:16 berbeda (POV hook, testimoni, rutinitas & diary) untuk uji performa iklan",
+      "Estetika skincare organik yang menyatu natural dengan feed pengguna",
+      "Siap digunakan pada TikTok Ads, Instagram Reels & halaman produk"
     ],
     tools: [
-      "Kling AI",
+      "Higgsfield",
       "Veo",
       "Premiere Pro",
       "CapCut Pro",
-      "ElevenLabs",
-      "Bunny Stream"
-    ],
+      "ElevenLabs"],
     bunnyVideoId: "d47d2fd9-28d7-4941-a320-3d6438c682a0",
     bunnyLibraryId: "756896",
     embedVideo: "https://iframe.mediadelivery.net/embed/756896/d47d2fd9-28d7-4941-a320-3d6438c682a0",
@@ -1130,24 +1119,22 @@ const PROJECTS = [
     category: "ai-ugc",
     categoryName: "AI UGC Videos",
     client: "Blue Sportswear",
-    metric: "8 Video AI UGC Fashion & Lifestyle • Bunny Stream",
+    metric: "8 Video AI UGC Fashion & Lifestyle",
     thumbnail: "assets/blue-sportswear/blue_sportswear_7.jpg",
-    shortDesc: "Folder AI UGC Videos Blue Sportswear — 8 Video AI UGC Fashion, Outdoor & Editorial Lifestyle (Analog Nature, Courchevel Winter & Paris Street Style) via Bunny Stream CDN.",
-    fullDesc: "Folder koleksi resmi AI UGC Videos untuk Blue Sportswear yang terhubung langsung ke Bunny Stream CDN (Library ID: 756896). Berisi 8 aset video vertikal 9:16 bertema fashion & lifestyle outerwear meliputi seri Analog Nature, Courchevel Alpine Winter, Blue Sportswear Lookbook, dan Chic Parisian Street Style.",
+    shortDesc: "8 video vertikal AI UGC fashion & lifestyle bertema Analog Nature, Courchevel & Paris.",
+    fullDesc: "Produksi 8 video lookbook AI UGC fashion & lifestyle 9:16 untuk Blue Sportswear di tiga latar berbeda dengan detail pakaian dan styling yang konsisten.",
     challenge: "Menghadirkan visual fashion lookbook & lifestyle AI UGC untuk Blue Sportswear dengan estetika sinematik lintas latar lokasi (hutan organik, pegunungan bersalju Courchevel, hingga jalanan Paris).",
-    solution: "Generasi video AI fashion beresolusi tinggi berformat vertikal 9:16 dengan konsistensi karakter & tekstur pakaian, pacing editorial elegan, serta integrasi Bunny Stream CDN.",
+    solution: "Kreatif fashion AI bertema Analog Nature, Alpine Winter Courchevel, dan Chic Parisian Street Style dengan pacing halus dan konsistensi warna.",
     results: [
-      "8 Aset Video AI UGC Fashion & Lifestyle Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)",
-      "Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan",
-      "Format Vertikal 9:16 Optimal untuk Instagram Reels, TikTok Ads & Fashion Lookbook"
+      "8 video lookbook fashion editorial lintas 3 latar kampanye global berbeda",
+      "Siluet pakaian, tekstur kain & akurasi warna terjaga di setiap adegan",
+      "Dirancang untuk Instagram Reels, TikTok Ads & peluncuran koleksi musiman"
     ],
     tools: [
-      "Kling AI",
+      "Higgsfield",
       "Veo",
       "Premiere Pro",
-      "CapCut Pro",
-      "Bunny Stream"
-    ],
+      "CapCut Pro"],
     bunnyVideoId: "a164ad6e-9b65-464a-a26a-8a62917e55ca",
     bunnyLibraryId: "756896",
     embedVideo: "https://iframe.mediadelivery.net/embed/756896/a164ad6e-9b65-464a-a26a-8a62917e55ca",
@@ -1210,17 +1197,17 @@ const PROJECTS = [
     client: 'YUN’TEA',
     metric: '5 Aset AI Visual',
     thumbnail: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
-    shortDesc: 'Folder AI Design YUN’TEA — Generative Beverage AI Artwork, ChatGPT Image Design & Tea Branding.',
-    fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk YUN’TEA dari folder YUN’TEA. Berisi 5 aset desain visual art buatan ChatGPT & AI modern untuk branding, poster promosi, dan visualisasi produk minuman teh estetik.',
+    shortDesc: 'Visual produk minuman teh generatif & branding modern untuk YUN’TEA.',
+    fullDesc: 'Koleksi 5 visual produk minuman teh bernuansa segar, estetik, dan modern untuk mendukung kebutuhan promosi digital dan branding YUN’TEA.',
     challenge: 'Menciptakan visualisasi produk minuman teh yang menyegarkan, estetik, dan bernuansa modern menggunakan teknologi AI.',
-    solution: 'Generasi gambar AI ber-detail tinggi dengan prompt engineering pencahayaan alami dan komposisi minuman estetik.',
+    solution: 'Eksplorasi prompt pencahayaan natural dan komposisi fotografi produk minuman yang bersih.',
     results: [
-      '5 Aset AI Beverage Art Resmi Terintegrasi di Folder YUN’TEA',
-      'Digunakan untuk media promosi & branding visual YUN’TEA'
+      "5 visual produk minuman siap kampanye yang selaras dengan karakter modern YUN’TEA",
+      "Kualitas pencahayaan dan komposisi setara studio tanpa sesi foto fisik penuh"
     ],
     tools: [
       'ChatGPT',
-      'Leonardo AI',
+      'OpenArt',
       'Photoshop'
     ],
     embedVideo: 'assets/yuntea/ChatGPT Image 9 Jul 2026, 21.48.32.webp',
@@ -1260,18 +1247,18 @@ const PROJECTS = [
     client: 'Bluesportswear',
     metric: '15 Aset AI Visual Fashion',
     thumbnail: 'assets/ai-design-bluesportswear/7.jpg',
-    shortDesc: 'Folder AI Visual Design Bluesportswear — 15 Aset Fotografi Fashion Generatif AI, Outdoor Outerwear Lookbook & Editorial Campaign Visuals.',
-    fullDesc: 'Folder koleksi resmi AI Visual Design untuk Bluesportswear. Berisi 15 aset visual AI fashion editorial meliputi seri corduroy streetwear, jaket outdoor alam terbuka, knitwear musim dingin alpine Courchevel, dan lookbook kampanye media sosial Bluesportswear.',
+    shortDesc: '15 visual fashion editorial AI fotorealistis, lookbook outerwear & kampanye musiman.',
+    fullDesc: 'Koleksi 15 visual kampanye fashion editorial beresolusi tinggi untuk Bluesportswear dengan konsistensi model, tekstur kain, dan atmosfer outdoor/winter multi-lokasi.',
     challenge: 'Menghasilkan rangkaian foto kampanye fashion editorial beresolusi tinggi dengan konsistensi model, tekstur kain, dan atmosfer latar lokasi secara cepat tanpa sesi pemotretan konvensional.',
-    solution: 'Generasi visual fashion AI fotorealistik dengan kontrol detail material pakaian (korduroi, rajutan wol, jaket teknis outdoor) serta pencahayaan editorial alami.',
+    solution: 'Produksi visual fashion AI fotorealistis yang menjaga akurasi bahan corduroy, rajut, dan technical outerwear dengan pencahayaan editorial natural.',
     results: [
-      '15 Aset AI Visual Fashion Editorial Resmi Terintegrasi di Folder Bluesportswear',
-      'Konsistensi Karakter & Detail Pakaian Lintas Lokasi Kampanye',
-      'Digunakan untuk lookbook media sosial, katalog digital & materi iklan fashion'
+      "15 visual kampanye fashion editorial lintas beragam lokasi outdoor & musim dingin",
+      "Konsistensi identitas model dan detail pakaian di seluruh seri lookbook",
+      "Siap dipakai untuk lookbook media sosial, katalog digital & materi iklan"
     ],
     tools: [
       'Nano Banana',
-      'Kling AI',
+      'Higgsfield',
       'ChatGPT',
       'Photoshop'
     ],
@@ -1360,18 +1347,18 @@ const PROJECTS = [
     category: 'design',
     categoryName: 'Graphic Design',
     client: 'Client Brands & Agencies',
-    metric: '10 Brand Logo Vector & Asset Collection',
+    metric: '10 Desain Logo',
     thumbnail: 'assets/logos/1.png',
     thumbBg: '#ffffff',
     embedVideo: 'assets/logos/1.png',
     embedBg: '#ffffff',
-    shortDesc: 'Folder Logo & Brand Identity — Koleksi Desain Logo Resmi (Vector Logos, Client Identity & Symbol Design).',
-    fullDesc: 'Folder koleksi resmi Desain Logo & Identitas Brand dari folder assets/Logo. Di dalamnya berisi 10 aset desain logo klien dan korporat resmi dengan berbagai gaya simbolis, tipografi modern, dan desain vektor presisi.',
+    shortDesc: 'Koleksi desain logo vektor, identitas visual & simbol brand untuk berbagai klien.',
+    fullDesc: 'Kumpulan 10 karya desain logo dan simbol identitas visual vektor yang dirancang presisi agar fleksibel digunakan di media cetak maupun digital.',
     challenge: 'Merancang simbol logo & identitas visual brand yang unik, modern, mudah diingat, dan dapat diaplikasikan fleksibel di berbagai media cetak & digital.',
-    solution: 'Eksplorasi bentuk geometris presisi, pemilihan warna psikologi brand yang kuat, serta pembuatan file vektor skala tinggi di Adobe Illustrator.',
+    solution: 'Eksplorasi bentuk geometris presisi, psikologi warna brand yang tepat, dan eksekusi vektor skalabel di Adobe Illustrator.',
     results: [
-      '10 Aset Desain Logo Resmi Terintegrasi di Running Marquee & Portfolio',
-      'Digunakan untuk identitas visual utama, media branding, dan e-commerce klien'
+      "10 logo vektor skalabel yang tetap tajam di media cetak maupun digital",
+      "Siluet khas yang tetap terbaca jelas dari ukuran avatar kecil hingga media luar ruang"
     ],
     tools: [
       'Illustrator',
@@ -1449,13 +1436,13 @@ const PROJECTS = [
     client: 'CV. Eastern Depo',
     metric: '6 Aset Desain Grafis',
     thumbnail: 'assets/eastern-depo/Hari Konsumen Nasional (2).webp',
-    shortDesc: 'Folder Desain Grafis Eastern Depo — Promotional Flyers, Marketing Brochures, Holiday Greeting Posters & Social Feeds.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk CV. Eastern Depo dari folder Graphic Design/Eastern Depo. Di dalamnya berisi 6 aset desain brosur promosi, poster ucapan hari besar nasional & keagamaan, serta materi publikasi media sosial.',
+    shortDesc: 'Flyer promosi, brosur pemasaran, poster ucapan hari besar & konten sosial media.',
+    fullDesc: 'Koleksi 6 materi desain grafis promosi produk dan komunikasi hari besar untuk CV. Eastern Depo dengan tata letak bersih dan komunikatif.',
     challenge: 'Menyajikan komunikasi visual promosi produk & ucapan hari besar CV. Eastern Depo yang profesional dan komunikatif.',
-    solution: 'Desain brosur promosi berestetika bersih, tata letak informasi terstruktur, serta ucapan tematik dengan warna branding khas Eastern Depo.',
+    solution: 'Desain brosur promosi rapi, hierarki informasi terstruktur, dan visual tematik sesuai palet brand Eastern Depo.',
     results: [
-      '6 Aset Desain Grafis Brosur & Poster Resmi Terintegrasi di Folder Eastern Depo',
-      'Digunakan untuk media promosi, cetak brosur & publikasi media sosial CV. Eastern Depo'
+      "6 materi promosi siap cetak dan siap unggah media sosial untuk CV. Eastern Depo",
+      "Tata letak produk & harga terstruktur agar cepat dipindai pelanggan"
     ],
     tools: [
       'Photoshop',
@@ -1504,13 +1491,13 @@ const PROJECTS = [
     client: 'Elvorindo',
     metric: '11 Aset Desain Grafis',
     thumbnail: 'assets/elvorindo-graphic-design/1.webp',
-    shortDesc: 'Folder Desain Grafis Elvorindo — Bando Qyokazu, Poster 4:3 & 9:16, Stiker Unboxing, Label Pakaian & Card QC.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Elvorindo dari folder assets/Graphic Design/Elvorindo. Di dalamnya berisi 11 aset desain pilihan meliputi branding produk Qyokazu, bando promosi, poster rasio 4:3 & 9:16, stiker unboxing, label pakaian, serta kartu Quality Control 10x15 cm.',
+    shortDesc: 'Bando kemasan Qyokazu, poster 4:3 & 9:16, stiker unboxing, label pakaian & kartu QC.',
+    fullDesc: 'Perancangan ekosistem lengkap materi promosi fisik dan kemasan Qyokazu Elvorindo dengan identitas visual yang rapi dan konsisten.',
     challenge: 'Mendesain seluruh ekosistem materi promosi fisik, stiker kemasan, dan visual produk Qyokazu Elvorindo dengan identitas brand yang konsisten dan elegan.',
-    solution: 'Merancang tata letak grafis modular untuk bando produk, stiker unboxing, label pakaian modern, dan poster promosi cetak & digital.',
+    solution: 'Layout grafis modular untuk bando produk, stiker unboxing, label pakaian modern, serta poster promosi cetak dan digital.',
     results: [
-      '11 Aset Desain Grafis Branding & Kemasan Resmi Terintegrasi di Folder Elvorindo',
-      'Digunakan untuk pencetakan bando produk, stiker kemasan unboxing & promosi media sosial'
+      "11 materi branding & kemasan siap cetak (bando, label, stiker unboxing & kartu QC)",
+      "Identitas visual seragam dari pengalaman unboxing hingga promosi media sosial"
     ],
     tools: [
       'Photoshop',
@@ -1584,13 +1571,13 @@ const PROJECTS = [
     client: 'PT. Howell Niaga Indonesia',
     metric: '9 Aset Desain',
     thumbnail: 'assets/howell/12.webp',
-    shortDesc: 'Folder Desain Grafis PT. Howell Niaga Indonesia — Corporate Branding, B2B Catalogs, Product Flyers & Commercial Banners.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk PT. Howell Niaga Indonesia. Di dalamnya berisi 9 aset desain promosi produk industri, catalog banners, flyer spesifikasi teknik, dan poster komersial.',
+    shortDesc: 'Branding korporat, katalog B2B, flyer produk & banner komersial Howell.',
+    fullDesc: 'Perancangan 9 materi komunikasi pemasaran B2B dan pameran dagang untuk PT Howell Niaga Indonesia dengan penekanan pada kejelasan informasi produk.',
     challenge: 'Menyusun katalog dan materi visual B2B perdagangan teknik dengan tingkat kejelasan produk tinggi.',
-    solution: 'Desain bertema korporat modern dengan kombinasi warna presisi dan layout informasi bertingkat.',
+    solution: 'Desain bertema korporat modern dengan kombinasi warna presisi dan hierarki informasi bertingkat.',
     results: [
-      '9 Aset Desain Resmi Terintegrasi di Folder Howell Niaga Indonesia',
-      'Digunakan untuk komunikasi pemasaran B2B & pameran dagang'
+      "9 materi pemasaran B2B & pameran dagang untuk Howell Niaga Indonesia",
+      "Tata letak teknis jelas yang membantu presentasi tim sales dan kebutuhan pameran"
     ],
     tools: [
       'Photoshop',
@@ -1654,13 +1641,13 @@ const PROJECTS = [
     client: 'Mind Mastery Academy',
     metric: '14 Aset Desain Grafis',
     thumbnail: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.png',
-    shortDesc: 'Folder Desain Grafis Mind Mastery Academy — 14 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Mind Mastery Academy dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 14 aset desain visual art, banner promosi, dan materi media sosial.',
+    shortDesc: '14 desain carousel sosial media & materi promosi untuk Mind Mastery Academy.',
+    fullDesc: 'Koleksi 14 aset desain carousel edukatif dan materi promosi digital untuk memperkuat komunikasi visual Mind Mastery Academy di TikTok dan Instagram.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Mind Mastery Academy yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
+    solution: 'Layout carousel terstruktur, hierarki tipografi mudah dibaca di layar HP, dan elemen visual modern sesuai tone akademi.',
     results: [
-      '14 Aset Desain Grafis Resmi Terintegrasi di Folder Mind Mastery Academy',
-      'Digunakan untuk media promosi & publikasi digital'
+      "14 grafis carousel edukatif & promosi yang optimal untuk pembaca mobile",
+      "Tampilan brand konsisten di seluruh pilar konten TikTok dan Instagram"
     ],
     tools: [
       'Photoshop',
@@ -1750,13 +1737,13 @@ const PROJECTS = [
     client: 'Mirini Skincare',
     metric: '2 Aset Desain Grafis',
     thumbnail: 'assets/andrey-graphic-design/mirini-skincare/5.webp',
-    shortDesc: 'Folder Desain Grafis Mirini Skincare — 2 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Mirini Skincare dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 2 aset desain visual art, banner promosi, dan materi media sosial.',
+    shortDesc: '2 desain promosi produk & feed media sosial untuk Mirini Skincare.',
+    fullDesc: 'Materi visual promosi produk dan konten feed media sosial untuk Mirini Skincare dengan gaya bersih dan fokus pada manfaat produk.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Mirini Skincare yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
+    solution: 'Layout bertema kecantikan yang menyeimbangkan sorotan produk, kejelasan informasi kandungan, dan komposisi warna lembut.',
     results: [
-      '2 Aset Desain Grafis Resmi Terintegrasi di Folder Mirini Skincare',
-      'Digunakan untuk media promosi & publikasi digital'
+      "2 aset feed promosi rapi yang menonjolkan keunggulan utama skincare",
+      "Estetika editorial siap pakai untuk posting organik maupun iklan digital"
     ],
     tools: [
       'Photoshop',
@@ -1786,13 +1773,13 @@ const PROJECTS = [
     client: 'Saren Indah Bali',
     metric: '7 Aset Desain Grafis',
     thumbnail: 'assets/andrey-graphic-design/saren-indah-bali/2.webp',
-    shortDesc: 'Folder Desain Grafis Saren Indah Bali — 7 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk Saren Indah Bali dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 7 aset desain visual art, banner promosi, dan materi media sosial.',
+    shortDesc: '7 materi visual promosi resort & pariwisata untuk Saren Indah Bali.',
+    fullDesc: 'Koleksi 7 desain promosi resort dan hospitality untuk Saren Indah Bali yang menampilkan kehangatan suasana menginap dan penawaran spesial.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Saren Indah Bali yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
+    solution: 'Layout travel-editorial bersih memadukan framing foto atmosferik dengan copy promosi yang mudah dibaca.',
     results: [
-      '7 Aset Desain Grafis Resmi Terintegrasi di Folder Saren Indah Bali',
-      'Digunakan untuk media promosi & publikasi digital'
+      "7 materi promosi resort & travel yang menonjolkan pengalaman menginap dan promo",
+      "Branding hospitality yang konsisten di seluruh kampanye media sosial"
     ],
     tools: [
       'Photoshop',
@@ -1847,13 +1834,13 @@ const PROJECTS = [
     client: 'UOB Bank',
     metric: '7 Aset Desain Grafis',
     thumbnail: 'assets/andrey-graphic-design/uob-bank/1.webp',
-    shortDesc: 'Folder Desain Grafis UOB Bank — 7 Aset Visual & Creative Design.',
-    fullDesc: 'Folder koleksi resmi Desain Grafis untuk UOB Bank dari folder Graphic Design/ANDREY DESIGN GRAPHIC. Berisi 7 aset desain visual art, banner promosi, dan materi media sosial.',
+    shortDesc: '7 desain Instagram feed & carousel perbankan untuk UOB Bank.',
+    fullDesc: 'Koleksi 7 aset desain feed dan carousel edukasi perbankan untuk UOB Bank dengan tampilan korporat yang rapi, jelas, dan kredibel.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran UOB Bank yang konsisten dan menarik.',
-    solution: 'Desain grafis profesional dengan tata letak terstruktur, komposisi warna presisi, dan elemen visual modern.',
+    solution: 'Desain carousel korporat terstruktur dengan palet warna disiplin, ikonografi bersih, dan tipografi berkontras tinggi.',
     results: [
-      '7 Aset Desain Grafis Resmi Terintegrasi di Folder UOB Bank',
-      'Digunakan untuk media promosi & publikasi digital'
+      "7 grafis carousel & feed perbankan yang mudah dipindai dari layar mobile",
+      "Estetika korporat sesuai standar komunikasi industri keuangan"
     ],
     tools: [
       'Photoshop',
@@ -1906,23 +1893,20 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'Forum Komunikasi Doa Bangsa (FKDB)',
-    metric: '10 Video Dokumentasi & Liputan • Bunny Stream',
+    metric: '10 Video Dokumentasi & Liputan',
     thumbnail: 'assets/fkdb-video/fkdb_1.jpg',
-    shortDesc: 'Folder Video Editing FKDB — 10 Video Dokumentasi Acara, Ekspor, Liputan Resmi & Motion via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Forum Komunikasi Doa Bangsa (FKDB) yang terhubung langsung ke Bunny Stream CDN. Berisi 10 aset video dokumentasi kegiatan kemandirian ekonomi, pelepasan ekspor perdana, kunjungan pimpinan lembaga, sinergi ketahanan pangan Polri, dan program pendidikan binaan FKDB.',
+    shortDesc: '10 video dokumentasi acara, liputan resmi & motion untuk FKDB.',
+    fullDesc: 'Produksi 10 video liputan dan dokumentasi kegiatan berskala nasional untuk FKDB dengan penyusunan narasi jurnalistik dan kualitas audio-visual profesional.',
     challenge: 'Mendokumentasikan berbagai kegiatan skala nasional dan corporate events FKDB secara profesional dengan kualitas audio-visual prima.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, penyelarasan narasi jurnalistik yang jelas, dan color grading standar dokumenter resmi.',
+    solution: 'Alur narasi jurnalistik yang jernih, penyuntingan dinamis, dan color grading standar dokumenter.',
     results: [
-      '10 Video Liputan Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Format Optimal untuk Publikasi Media Sosial, Dokumentasi Korporat & Arsip Resmi'
+      "10 video dokumentasi & liputan korporat siap rilis resmi",
+      "Penyampaian audio-visual rapi untuk komunikasi publik dan arsip organisasi"
     ],
     tools: [
       'Premiere Pro',
       'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
+      'CapCut Pro'],
     bunnyVideoId: 'edaa2a09-729e-4523-987e-395b5f2e42c0',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/edaa2a09-729e-4523-987e-395b5f2e42c0',
@@ -1995,23 +1979,20 @@ const PROJECTS = [
     category: 'video',
     categoryName: 'Video Editing',
     client: 'Elvorindo',
-    metric: '2 Video Commercial & Motion • Bunny Stream',
+    metric: '2 Video Commercial & Motion',
     thumbnail: 'assets/elvorindo/gathering.jpg',
-    shortDesc: 'Folder Video Editing Elvorindo — Video Event Gathering & Animasi Stiker WhatsApp via Bunny Stream CDN.',
-    fullDesc: 'Folder koleksi resmi Video Editing untuk Elvorindo yang terhubung langsung ke Bunny Stream CDN. Berisi video event coverage Gathering Elvorindo dan animasi stiker WhatsApp berformat gerak ritmis.',
+    shortDesc: 'Video liputan gathering & stiker animasi WhatsApp untuk Elvorindo.',
+    fullDesc: 'Dokumentasi momen penting acara Elvorindo Gathering sekaligus pembuatan stiker animasi kustom untuk kebutuhan komunikasi internal dan media sosial.',
     challenge: 'Mendokumentasikan momen kebersamaan acara Gathering Elvorindo dan membuat konten stiker animasi kreatif dengan kualitas streaming tinggi.',
-    solution: 'Integrasi video streaming melalui Bunny Stream CDN berkecepatan tinggi, editing video dokumentasi acara dengan transisi sinematik, dan animasi motion stiker.',
+    solution: 'Editing video dokumentasi acara dengan transisi sinematik serta animasi stiker motion kustom.',
     results: [
-      '2 Aset Video Editing & Motion Resmi Terkoneksi ke Bunny Stream CDN (Library ID: 756896)',
-      'Streaming Cepat Kualitas HD Bebas Buffering & Bebas Iklan',
-      'Digunakan untuk dokumentasi internal & publikasi media sosial Elvorindo'
+      "2 deliverable budaya brand: video recap acara & paket stiker animasi kustom",
+      "Memperkuat interaksi internal dan kehadiran media sosial Elvorindo"
     ],
     tools: [
       'Premiere Pro',
       'After Effects',
-      'CapCut Pro',
-      'Bunny Stream'
-    ],
+      'CapCut Pro'],
     bunnyVideoId: '1cf27b72-e6ac-4332-843f-f0cb3a468d1e',
     bunnyLibraryId: '756896',
     embedVideo: 'https://iframe.mediadelivery.net/embed/756896/1cf27b72-e6ac-4332-843f-f0cb3a468d1e',
@@ -2038,17 +2019,17 @@ const PROJECTS = [
     client: 'Rio Ramadhan',
     metric: '3 Aset AI Visual',
     thumbnail: 'assets/freelancer-ecourse/ChatGPT Image 14 Jul 2026, 20.30.29.webp',
-    shortDesc: 'Folder AI Design Freelancer E-Course with Rio Ramadhan — Generative Educational AI Artwork, Branding & Digital Art.',
-    fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Freelancer E-Course with Rio Ramadhan. Berisi 3 aset desain visual art karya AI (ChatGPT & prompt engineering) untuk branding kelas e-course, poster promosi, dan materi edukasi digital.',
+    shortDesc: '3 visual AI edukasi, branding & digital art untuk Freelancer E-Course Rio Ramadhan.',
+    fullDesc: 'Koleksi 3 visual digital art untuk mendukung identitas dan promosi kelas Freelancer E-Course bersama Rio Ramadhan agar tampil modern dan menarik.',
     challenge: 'Menciptakan identitas visual e-course edukasi freelancing yang profesional, modern, dan menarik minat calon peserta.',
-    solution: 'Generasi seni digital AI berestetika tinggi dipadukan dengan aksen warna branding e-course modern.',
+    solution: 'Pembuatan visual digital art bernuansa modern yang dipadukan dengan aksen warna branding e-course.',
     results: [
-      '3 Aset AI Digital Art Resmi Terintegrasi di Folder Freelancer E-Course',
-      'Digunakan untuk media promosi & branding e-course Rio Ramadhan'
+      "3 visual promosi berdampak tinggi untuk Freelancer E-Course Rio Ramadhan",
+      "Hook visual modern untuk meningkatkan daya tarik halaman promosi kelas"
     ],
     tools: [
       'ChatGPT',
-      'Leonardo AI',
+      'OpenArt',
       'Photoshop',
       'Canva'
     ],
@@ -2079,17 +2060,17 @@ const PROJECTS = [
     client: 'PT. Howell Niaga Indonesia',
     metric: '12 Aset AI Visual & Banners',
     thumbnail: 'assets/howell-flash-sale/1.webp',
-    shortDesc: 'Folder AI Design Howell Flash Sale — Generative Commercial AI Artwork, E-Commerce Banners & Flash Sale Visuals.',
-    fullDesc: 'Folder koleksi resmi AI Video & Digital Art untuk Howell Flash Sale dari folder Howell Flash Sale. Di dalamnya berisi 12 aset desain banner promosi Flash Sale & karya AI visual art (ChatGPT & Midjourney/Leonardo) berkonversi tinggi untuk PT. Howell Niaga Indonesia.',
+    shortDesc: '12 visual promosi AI, banner e-commerce & materi kampanye Howell Flash Sale.',
+    fullDesc: 'Koleksi 12 desain banner promosi Flash Sale dan visual komersial untuk kampanye musiman PT Howell Niaga Indonesia di e-commerce dan media sosial.',
     challenge: 'Merancang aset visual kampanye Flash Sale yang mencolok, dinamis, dan bernuansa futuristik untuk meningkatkan angka penjualan e-commerce.',
-    solution: 'Generasi seni digital AI bertema penawaran terbatas dengan pencahayaan neon, elemen komersial bold, dan compositing Photoshop.',
+    solution: 'Pembuatan visual bertema penawaran terbatas dengan pencahayaan kontras, elemen komersial tegas, dan compositing Photoshop.',
     results: [
-      '12 Aset AI Visual & Banner Flash Sale Resmi Terintegrasi',
-      'Digunakan untuk kampanye promosi e-commerce & media sosial Howell Flash Sale'
+      "12 banner flash sale & visual kampanye berkontras tinggi untuk promosi musiman",
+      "Hierarki informasi berorientasi urgensi agar menonjol di etalase e-commerce"
     ],
     tools: [
       'ChatGPT',
-      'Leonardo AI',
+      'OpenArt',
       'Photoshop',
       'Illustrator'
     ],
@@ -2163,16 +2144,16 @@ const PROJECTS = [
     category: 'youtube',
     categoryName: 'YouTube',
     client: 'Doa Bangsa TV',
-    metric: '▶ Channel YouTube Official',
+    metric: 'Channel YouTube Official',
     thumbnail: 'assets/Youtube/doa-bangsa-tv-thumb.png',
     youtubeUrl: 'https://www.youtube.com/@DoaBangsatv/videos',
-    shortDesc: 'Official YouTube Channel Doa Bangsa TV — Liputan Khusus, Video Edukasi, Program Inspirasi & Live Streaming.',
-    fullDesc: 'Saluran Resmi YouTube Doa Bangsa TV (https://www.youtube.com/@DoaBangsatv/videos). Menyajikan konten tayangan video edukasi, liputan program Forum Komunikasi Doa Bangsa (FKDB), inspirasi kemandirian ekonomi, dan dokumenter kegiatan nasional.',
+    shortDesc: 'Liputan khusus, video edukasi, program inspirasi & live streaming untuk Doa Bangsa TV.',
+    fullDesc: 'Produksi video, penyuntingan liputan, dan perancangan sistem thumbnail 16:9 konsisten untuk kanal YouTube resmi Doa Bangsa TV.',
     challenge: 'Membangun saluran YouTube resmi Doa Bangsa TV dengan identitas visual profesional, thumbnails high-CTR, dan penataan playlist terstruktur.',
-    solution: 'Produksi video terpadu, editing acara liputan, pembuatan thumbnail menarik berorientasi CTR tinggi, dan integrasi langsung ke Channel Resmi YouTube.',
+    solution: 'Produksi video terpadu, penyuntingan liputan acara, pembuatan thumbnail high-CTR, dan penataan playlist terstruktur.',
     results: [
-      'Saluran Resmi YouTube Doa Bangsa TV Aktif & Terintegrasi (80.1K+ Subs, 1.2K+ Video)',
-      'Menyajikan Ratusan Video Edukasi & Inspirasi Nasional dengan Thumbnails 16:9 Konsisten'
+      "Berkontribusi pada kanal dengan 80.1K+ subscriber dan 1.2K+ video terpublikasi",
+      "Sistem thumbnail 16:9 konsisten di seluruh playlist edukasi dan inspirasi"
     ],
     tools: [
       'YouTube',
@@ -2213,7 +2194,7 @@ const PROJECTS = [
     metric: '+500K Views • Official Thumbnail',
     thumbnail: 'assets/Youtube/mind-mastery-thumb.png',
     youtubeUrl: 'https://www.youtube.com/@coachyanto/videos',
-    shortDesc: 'Folder YouTube Content Mind Mastery Academy — Editing Video Edukasi, Thumbnail High-CTR, & Sound Design.',
+    shortDesc: 'Editing video edukasi, desain thumbnail high-CTR & tata suara untuk Mind Mastery Academy.',
     fullDesc: 'Pascaproduksi lengkap saluran YouTube Mind Mastery Academy. Meliputi editing video edukasi durasi panjang, switching kamera, judul kinetik, dan desain thumbnail 16:9 ber-CTR tinggi untuk seri Memprogram Ulang Pikiran Bawah Sadar & Meditasi.',
     challenge: 'Pertahankan retensi penonton pada materi edukasi durasi 20 menit dan buat thumbnail yang memikat serta berbobot keilmuan.',
     solution: 'Editing dinamis dengan efek suara & zoom visual berkala tiap 15 detik, dilengkapi thumbnail 16:9 bernuansa neural lighting & visual subconscious mind.',

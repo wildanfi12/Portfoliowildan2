@@ -15,8 +15,10 @@
       navClose: 'Close',
       heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic Design · YouTube · Website',
       heroRoleSub: 'Creative Designer, Video Editor & AI Creator · 500+ projects delivered',
+      heroAvailability: 'Available for Freelance & Remote',
       heroCtaTalk: 'Message on WhatsApp',
       heroCtaWork: 'View Selected Work',
+      heroCtaCv: 'Download CV',
       heroFlipTitle: 'Show next photo',
       pill1: 'Content Creator',
       pill2: 'Video Editor',
@@ -220,8 +222,10 @@
       navClose: 'Tutup',
       heroScopeLine: 'Video Editing · AI UGC & Motion · Graphic Design · YouTube · Website',
       heroRoleSub: 'Creative Designer, Video Editor & Kreator AI · 500+ proyek selesai',
+      heroAvailability: 'Tersedia untuk Freelance & Remote',
       heroCtaTalk: 'Hubungi via WhatsApp',
       heroCtaWork: 'Lihat Karya',
+      heroCtaCv: 'Unduh CV',
       heroFlipTitle: 'Tampilkan foto berikutnya',
       pill1: 'Kreator Konten',
       pill2: 'Editor Video',
@@ -438,22 +442,22 @@
   const PROJECT_EN = {
     'ai-motion-pesan-dari-langit': {
       shortDesc: '7 cinematic AI motion storytelling & generative visual videos for Pesan Dari Langit.',
-      challenge: 'Designing a 7-part cinematic AI motion storytelling series for Pesan Dari Langit with cohesive atmospheric visuals, dramatic lighting composition, and strong emotional narrative.',
-      solution: 'High-resolution generative AI video production combined with rhythmic editing, atmospheric sound design, cinematic color grading, and instant zero-buffering HD streaming.',
+      challenge: 'Designing a 7-part cinematic AI motion storytelling series for Pesan Dari Langit with cohesive atmospheric visuals, dramatic lighting, and strong emotional narrative.',
+      solution: 'High-resolution generative AI video production paired with rhythmic editing, atmospheric sound design, and cinematic color grading so every episode feels like one unified series.',
       results: [
-        '7 Official Cinematic AI Motion Video Assets Integrated in the Pesan Dari Langit Collection',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for social media campaigns, Instagram Reels, TikTok & YouTube Shorts'
+        '7-episode cinematic AI motion series with cohesive lighting, tone, and storytelling',
+        'Visual pacing structured to capture attention in the opening 3 seconds',
+        'Delivered ready to publish for Instagram Reels, TikTok & YouTube Shorts'
       ]
     },
     'motion-graphics-howell': {
       shortDesc: '26 commercial 3D/2D motion product showcases, megasale promos, adapter & cable specifications.',
       challenge: 'Presenting 26 premium Howell electronic product series in kinetic 3D/2D motion graphics and high-retention product showcases.',
-      solution: 'High-speed streaming integration, After Effects product animation keyframing, technical specification motion typography, dynamic neon lighting, and professional sound design.',
+      solution: 'After Effects product animation keyframing, clear technical spec callouts, dynamic lighting accents, and crisp commercial sound design built for fast-scrolling feeds.',
       results: [
-        '26 Official Commercial Motion Graphics Video Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for marketplace promotions, digital store displays, TikTok & Instagram Reels'
+        '26 product-focused commercial motion deliverables across key Howell SKUs',
+        'Complex cable & adapter specs translated into clear, scannable visual callouts',
+        'Ready-to-deploy assets for marketplace listings, digital store displays, TikTok & Reels'
       ]
     },
     'graphic-design-fkdb': {
@@ -461,9 +465,9 @@
       challenge: 'Creating diverse visual publication assets while maintaining consistent color identity and corporate professionalism for FKDB.',
       solution: 'Designed modular grid layouts in Photoshop & Illustrator for flyers, transparent twibbons, interactive carousels, and official certificates.',
       results: [
-        '61 Official Graphic Design Assets Integrated in the FKDB Collection',
-        'Used in FKDB National Publication Campaigns',
-        'Increased Social Media Engagement & Save Rates'
+        '61 cohesive graphic design deliverables across print and digital channels',
+        'Deployed across FKDB national publication and community event campaigns',
+        'Built with reusable grid templates to speed up recurring event production'
       ]
     },
     'video-editing-muzikologi': {
@@ -471,27 +475,28 @@
       challenge: 'Packaging iconic music history, song analysis, and global artist biographies into cinematic, informative 9:16 vertical videos with high viewer retention.',
       solution: 'Rhythmic video editing synced to musical tempo, kinetic typography, archival concert & pop culture visual transitions, and crisp immersive sound design.',
       results: [
-        '6 Official Muzikologi Reels Episodes Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for TikTok, Instagram Reels & YouTube Shorts'
+        '6 short-form music storytelling episodes built around tight hook-to-payoff pacing',
+        'Visual rhythm synced to audio beats to sustain watch-through on vertical feeds',
+        'Delivered in 9:16 master format for TikTok, Instagram Reels & YouTube Shorts'
       ]
     },
     'video-editing-global-brand-video-ads': {
       shortDesc: '5 commercial video ads & product showcases for global brands (DJI Power 1000, Besque, Boost Ecom, HyperShell).',
       challenge: 'Turning key product features across tech hardware, skincare/wellness, e-commerce, and outdoor gear into high-converting 9:16 vertical video ads.',
-      solution: 'Motion specification callouts, rhythmic 60fps pacing, clean kinetic typography, and crisp commercial sound design.',
+      solution: 'Motion specification callouts, rhythmic 60fps pacing, clean kinetic typography, and crisp commercial sound design tailored to each brand positioning.',
       results: [
-        '5 Official Global Brand Commercial Video Ads Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for Instagram Reels, TikTok Ads & Meta Ads'
+        '5 multi-industry commercial ad creatives spanning tech, beauty, e-com & outdoor gear',
+        'Benefit-first opening hooks and clear feature callouts structured for paid social',
+        'Ready-to-launch vertical deliverables for Instagram Reels, TikTok Ads & Meta Ads'
       ]
     },
     'video-editing-howell-video-product': {
       shortDesc: 'Collection of 10 Howell product videos.',
-      challenge: 'Compiling 10 Howell product showcase videos into a unified, accessible project gallery.',
-      solution: 'Each product video is streamed directly in high definition with instant playlist navigation.',
+      challenge: 'Showcasing 10 Howell electronic products clearly so shoppers understand features and build quality at a glance.',
+      solution: 'Clean product-first framing, concise visual feature highlights, and consistent brand styling across all 10 clips.',
       results: [
-        '10 product videos available in the project gallery.'
+        '10 concise product showcase videos tailored for marketplace & social feeds',
+        'Consistent framing and visual pacing across the full product line'
       ]
     },
     'video-editing-mid-layer': {
@@ -499,9 +504,9 @@
       challenge: 'Transforming music history, educational topics, biographies, and storytelling into engaging 9:16 vertical videos that are easy to digest and maintain high audience retention.',
       solution: 'Dynamic editing pacing, kinetic typography, thematic illustration animations, and immersive sound design.',
       results: [
-        '15 Official Reels & Storytelling Video Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for TikTok, Instagram Reels, and YouTube Shorts'
+        '15 storytelling and educational vertical videos with consistent editorial direction',
+        'Complex topics distilled into fast-paced, easy-to-follow visual narratives',
+        'Optimized for TikTok, Instagram Reels & YouTube Shorts distribution'
       ]
     },
     'ai-ugc-howell': {
@@ -509,38 +514,38 @@
       challenge: 'Creating natural, persuasive, and high-converting UGC and commercial videos for Howell electronic products on TikTok & Instagram Reels.',
       solution: 'High-retention UGC visual formats, dynamic pacing, practical product feature demonstrations, and crisp sound design.',
       results: [
-        '15 Official UGC & Commercial Video Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for TikTok Ads, Reels & E-Commerce Showcases'
+        '15 conversion-focused UGC & product showcase creatives produced rapidly without full studio shoots',
+        'Natural opening hooks designed for A/B creative testing across paid campaigns',
+        'Ready to run across TikTok Ads, Instagram Reels & e-commerce storefronts'
       ]
     },
     'ai-ugc-island-rituals': {
       shortDesc: '9 vertical AI UGC videos for Island Rituals Nail Serum across POV hooks, testimonials & routines.',
       challenge: 'Producing authentic-feeling AI UGC creatives for Island Rituals Nail Serum with strong 3-second opening hooks tailored for TikTok and Instagram Reels.',
-      solution: 'Crafted 9:16 AI UGC variations spanning POV hooks, real-style testimonials, weekly self-care routines, and progress diaries with crisp pacing and fast CDN playback.',
+      solution: 'Crafted 9:16 AI UGC variations spanning POV hooks, real-style testimonials, weekly self-care routines, and progress diaries with crisp pacing and cohesive skincare lighting.',
       results: [
-        '9 Official AI UGC Video Creatives Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized in 9:16 Format for TikTok Ads, Reels & Product Showcases'
+        '9 distinct 9:16 creative angles (POV hooks, testimonials, routines & diaries) for ad testing',
+        'Clean, organic skincare aesthetic designed to blend naturally into user feeds',
+        'Ready for TikTok Ads, Instagram Reels & product landing pages'
       ]
     },
     'ai-ugc-blue-sportswear': {
       shortDesc: '8 vertical AI UGC fashion & lifestyle videos across Analog Nature, Courchevel & Paris themes.',
       challenge: 'Producing editorial AI UGC lookbook videos for Blue Sportswear across distinct outdoor and urban settings while preserving garment detail and consistent styling.',
-      solution: 'Generated 9:16 AI fashion creatives spanning Analog Nature, Alpine Winter Courchevel, and Chic Parisian Street Style themes with refined pacing and fast CDN streaming.',
+      solution: 'Generated 9:16 AI fashion creatives spanning Analog Nature, Alpine Winter Courchevel, and Chic Parisian Street Style themes with refined pacing and color consistency.',
       results: [
-        '8 Official Fashion & Lifestyle AI UGC Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized in 9:16 Format for Instagram Reels, TikTok Ads & Fashion Lookbooks'
+        '8 editorial fashion lookbook videos across 3 distinct global campaign locations',
+        'Garment silhouette, fabric texture & color accuracy preserved in every scene',
+        'Built for Instagram Reels, TikTok Ads & seasonal fashion launches'
       ]
     },
     'ai-design-yuntea': {
-      shortDesc: 'Generative beverage AI artwork, ChatGPT image design & tea branding.',
+      shortDesc: 'Generative beverage AI artwork, product visuals & tea branding.',
       challenge: 'Creating refreshing, aesthetic, and modern tea beverage product visualizations using generative AI technology.',
       solution: 'High-detail AI image generation with natural lighting prompt engineering and aesthetic beverage composition.',
       results: [
-        '5 Official AI Beverage Art Assets Integrated in the YUN’TEA Collection',
-        'Used for YUN’TEA promotional media & visual branding'
+        '5 campaign-ready beverage visuals tailored for YUN’TEA’s modern brand look',
+        'Studio-grade lighting and composition achieved without a full physical shoot'
       ]
     },
     'ai-design-bluesportswear': {
@@ -548,27 +553,27 @@
       challenge: 'Producing high-resolution editorial fashion campaign photography with consistent model identity, fabric textures, and multi-location outdoor/winter atmospheres without a full studio shoot.',
       solution: 'Crafted photorealistic AI fashion visuals maintaining garment fidelity across corduroy, knitwear, and technical outerwear with natural editorial lighting.',
       results: [
-        '15 Official AI Fashion Editorial Visuals Integrated in the Bluesportswear Collection',
-        'Consistent Model & Garment Detail Across Diverse Campaign Settings',
-        'Used for social lookbooks, digital catalogs & fashion campaign creatives'
+        '15 editorial fashion campaign visuals produced across diverse outdoor & winter locations',
+        'Consistent model identity and fabric detail across the entire lookbook series',
+        'Ready for social lookbooks, digital catalogs & paid campaign creatives'
       ]
     },
     'graphic-design-brand-logos': {
-      shortDesc: 'Official Logo Design Collection (Vector Logos, Client Identity & Symbol Design).',
+      shortDesc: 'Logo Design Collection (Vector Logos, Client Identity & Symbol Design).',
       challenge: 'Designing unique, modern, and memorable brand logo symbols and visual identities that apply flexibly across print and digital media.',
       solution: 'Precision geometric exploration, strong brand color psychology, and scalable vector crafting in Adobe Illustrator.',
       results: [
-        '10 Official Logo Design Assets Integrated in Running Marquee & Portfolio',
-        'Used for core visual identities, branding media, and client e-commerce'
+        '10 scalable vector brand marks built for crisp display across print and digital',
+        'Distinctive silhouettes crafted to stay legible at both avatar and billboard sizes'
       ]
     },
     'graphic-design-eastern-depo': {
       shortDesc: 'Promotional flyers, marketing brochures, holiday greeting posters & social feeds.',
       challenge: 'Delivering professional and communicative product promotion visuals and holiday greetings for CV. Eastern Depo.',
-      solution: 'Clean-aesthetic promotional brochure design, structured information layout, and thematic greetings with Eastern Depo brand colors.',
+      solution: 'Clean promotional brochure design, structured information hierarchy, and thematic greetings anchored in Eastern Depo’s brand colors.',
       results: [
-        '6 Official Brochure & Poster Graphic Design Assets Integrated',
-        'Used for promotional media, print brochures & social media publications for CV. Eastern Depo'
+        '6 print- and social-ready promotional visuals for CV. Eastern Depo',
+        'Structured product & pricing layouts built for quick customer scanning'
       ]
     },
     'graphic-design-elvorindo': {
@@ -576,8 +581,8 @@
       challenge: 'Designing the complete ecosystem of physical promotional materials, packaging stickers, and Qyokazu Elvorindo product visuals with a consistent and elegant brand identity.',
       solution: 'Modular graphic layouts for product sleeves, unboxing stickers, modern apparel labels, and print & digital promotional posters.',
       results: [
-        '11 Official Branding & Packaging Graphic Design Assets Integrated',
-        'Used for printing product sleeves, unboxing packaging stickers & social media promotions'
+        '11 print-ready branding & packaging deliverables (sleeves, labels, stickers & QC cards)',
+        'Unified visual identity across unboxing touchpoints and social media promotions'
       ]
     },
     'graphic-design-howell': {
@@ -585,44 +590,44 @@
       challenge: 'Structuring B2B engineering trade catalogs and visual materials with high product clarity.',
       solution: 'Modern corporate-themed design with precise color combinations and tiered information hierarchy.',
       results: [
-        '9 Official Design Assets Integrated in the Howell Niaga Indonesia Collection',
-        'Used for B2B marketing communications & trade exhibitions'
+        '9 B2B marketing & exhibition collateral assets for Howell Niaga Indonesia',
+        'Clear technical layout supporting sales teams and trade-show presentations'
       ]
     },
     'graphic-design-andrey-mind-mastery-tiktok': {
-      shortDesc: '14 visual & creative design assets for Mind Mastery Academy.',
+      shortDesc: '14 social carousel & creative design assets for Mind Mastery Academy.',
       challenge: 'Creating a consistent and attractive visual identity and marketing communication for Mind Mastery Academy.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
+      solution: 'Structured carousel layouts, clear typography hierarchy, and modern visual elements aligned with the academy’s tone.',
       results: [
-        '14 Official Graphic Design Assets Integrated in the Mind Mastery Academy Collection',
-        'Used for promotional media & digital publications'
+        '14 educational social carousel & promotional graphics built for mobile readability',
+        'Consistent brand look across recurring TikTok and Instagram content pillars'
       ]
     },
     'graphic-design-andrey-mirini-skincare': {
-      shortDesc: '2 visual & creative design assets for Mirini Skincare.',
-      challenge: 'Creating a consistent and attractive visual identity and marketing communication for Mirini Skincare.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
+      shortDesc: '2 product promotion & social feed design assets for Mirini Skincare.',
+      challenge: 'Creating a clean, trustworthy product promotion look for Mirini Skincare.',
+      solution: 'Structured beauty-focused layouts balancing product focus, ingredient clarity, and refined color composition.',
       results: [
-        '2 Official Graphic Design Assets Integrated in the Mirini Skincare Collection',
-        'Used for promotional media & digital publications'
+        '2 polished promotional feed assets highlighting core skincare benefits',
+        'Cohesive editorial look ready for organic posts and digital ads'
       ]
     },
     'graphic-design-andrey-saren-indah-bali': {
       shortDesc: '7 resort & travel promotional visual assets for Saren Indah Bali.',
-      challenge: 'Creating a consistent and attractive resort visual identity and marketing communication for Saren Indah Bali.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
+      challenge: 'Showcasing the warmth and hospitality experience of Saren Indah Bali through cohesive digital visuals.',
+      solution: 'Clean travel-editorial layouts combining atmospheric photography framing with legible promotional copy.',
       results: [
-        '7 Official Graphic Design Assets Integrated in the Saren Indah Bali Collection',
-        'Used for promotional media & digital publications'
+        '7 resort & travel promotional assets highlighting stay experience and offers',
+        'Consistent hospitality branding across social media campaigns'
       ]
     },
     'graphic-design-andrey-uob-bank': {
       shortDesc: '7 Instagram feed & banking carousel visual assets for UOB Bank.',
-      challenge: 'Creating a consistent and professional visual identity and marketing communication for UOB Bank.',
-      solution: 'Professional graphic design with structured layouts, precise color composition, and modern visual elements.',
+      challenge: 'Translating financial products and banking tips into clear, authoritative social visuals.',
+      solution: 'Structured corporate carousel design with disciplined color palette, clean iconography, and high-contrast typography.',
       results: [
-        '7 Official Graphic Design Assets Integrated in the UOB Bank Collection',
-        'Used for promotional media & digital publications'
+        '7 banking carousel & feed graphics designed for effortless mobile scanning',
+        'Brand-compliant corporate aesthetics suitable for financial communications'
       ]
     },
     'video-editing-fkdb': {
@@ -630,9 +635,8 @@
       challenge: 'Documenting national-scale activities and corporate events for FKDB professionally with pristine audio-visual quality.',
       solution: 'Clear journalistic narrative alignment, dynamic editing, and documentary-standard color grading.',
       results: [
-        '10 Official Coverage Videos Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Optimized for Social Media Publications, Corporate Documentation & Official Archives'
+        '10 event documentation & corporate coverage videos delivered for official release',
+        'Clean audio-visual storytelling tailored for public communication and archives'
       ]
     },
     'video-editing-elvorindo': {
@@ -640,9 +644,8 @@
       challenge: 'Documenting memorable moments from the Elvorindo Gathering event and creating creative animated sticker content.',
       solution: 'Event documentation video editing with cinematic transitions and custom motion sticker animation.',
       results: [
-        '2 Official Video Editing & Motion Assets Integrated',
-        'Fast HD Streaming with Zero Buffering & Ad-Free Playback',
-        'Used for internal documentation & Elvorindo social media publications'
+        '2 brand culture deliverables: event recap film & custom animated sticker pack',
+        'Strengthened internal engagement and social media presence for Elvorindo'
       ]
     },
     'ai-design-freelancer-ecourse': {
@@ -650,8 +653,8 @@
       challenge: 'Creating a professional, modern freelancing educational e-course visual identity that attracts prospective students.',
       solution: 'High-aesthetic AI digital art generation paired with modern e-course branding color accents.',
       results: [
-        '3 Official AI Digital Art Assets Integrated in the Freelancer E-Course Collection',
-        'Used for Rio Ramadhan e-course promotional media & branding'
+        '3 high-impact promotional visuals tailored for Rio Ramadhan’s freelancer e-course',
+        'Consistent modern visual hook crafted to boost course landing-page appeal'
       ]
     },
     'ai-design-howell-flash-sale': {
@@ -659,17 +662,17 @@
       challenge: 'Designing eye-catching, dynamic, and futuristic Flash Sale campaign visual assets to boost e-commerce sales.',
       solution: 'Limited-offer themed AI digital art generation with neon lighting, bold commercial elements, and Photoshop compositing.',
       results: [
-        '12 Official AI Visual & Flash Sale Banner Assets Integrated',
-        'Used for Howell Flash Sale e-commerce promotional campaigns & social media'
+        '12 high-contrast flash sale banners & campaign visuals for seasonal promotions',
+        'Urgency-driven hierarchy built to stand out on crowded e-commerce storefronts'
       ]
     },
     'youtube-doa-bangsa-tv': {
       shortDesc: 'Special reports, educational videos, inspirational programs & live streaming.',
       challenge: 'Building the official Doa Bangsa TV YouTube channel with a professional visual identity, high-CTR thumbnails, and structured playlists.',
-      solution: 'Integrated video production, event coverage editing, high-CTR thumbnail creation, and direct official YouTube channel integration.',
+      solution: 'End-to-end video production, event coverage editing, high-CTR thumbnail creation, and structured channel programming.',
       results: [
-        'Official Doa Bangsa TV YouTube Channel Active & Integrated (80.1K+ Subs, 1.2K+ Videos)',
-        'Delivering Hundreds of National Educational & Inspirational Videos with Consistent 16:9 Thumbnails'
+        'Contributed to a channel serving 80.1K+ subscribers with 1.2K+ published videos',
+        'Consistent 16:9 thumbnail system across educational and inspirational playlists'
       ]
     },
     'youtube-mind-mastery': {

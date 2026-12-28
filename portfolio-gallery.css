@@ -1766,6 +1766,55 @@ html[data-theme="dark"] #home {
   color: #6e6e73;
 }
 
+.hero-availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+  padding: 0.34rem 0.85rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(26, 26, 27, 0.12);
+  background: rgba(26, 26, 27, 0.03);
+  color: #3f3f46;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.hero-avail-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5e67e6;
+  flex-shrink: 0;
+  animation: availPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes availPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.88); }
+}
+
+.hero-btn-cv {
+  text-decoration: none;
+}
+
+html[data-theme="dark"] .hero-availability {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: #d4d4d8;
+}
+
+html[data-theme="dark"] .hero-avail-dot {
+  background: #d0ff71;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-avail-dot {
+    animation: none !important;
+  }
+}
+
 .hero-stacked-shell .hero-ctas {
   display: flex;
   flex-wrap: wrap;
