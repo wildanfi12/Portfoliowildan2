@@ -3,6 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    (function () {
+      if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+        var base = document.createElement('base');
+        base.href = '/';
+        document.head.appendChild(base);
+        try {
+          var saved = sessionStorage.getItem('wildan_spa_route');
+          if (saved) {
+            sessionStorage.removeItem('wildan_spa_route');
+            var cleanSaved = saved.replace(/\/+$/, '') || '/';
+            window.history.replaceState({ route: cleanSaved }, '', cleanSaved);
+            window.__INITIAL_ROUTE__ = cleanSaved;
+          } else if (window.location.pathname && window.location.pathname !== '/' && window.location.pathname !== '/index.html') {
+            window.__INITIAL_ROUTE__ = window.location.pathname.replace(/\/+$/, '') || '/';
+          }
+        } catch (e) {}
+      }
+    })();
+  </script>
   <title>Wildan — Creative Designer, Video Editor & AI Creator</title>
   <meta name="description" content="Wildan is an independent creative designer, video editor, motion graphics artist, and AI content creator crafting visual experiences that move people." />
   <meta name="author" content="Wildan Firdaus" />
@@ -5958,7 +5978,7 @@
   <script src="js/i18n.js?v=5.53"></script>
 
   <!-- Portfolio Data & Render Script -->
-  <script src="js/portfolio.js?v=5.52"></script>
+  <script src="js/portfolio.js?v=5.53"></script>
 
   <!-- Animated Analog Film Grain Background -->
   <script src="js/studio-bg.js?v=2.6"></script>
@@ -5974,7 +5994,9 @@
     /* ==========================================================================
        LENIS SMOOTH SCROLL & SCROLL LOCK MODEL
        ========================================================================== */
-    window.scrollTo(0, 0);
+    if (!window.__INITIAL_ROUTE__) {
+      window.scrollTo(0, 0);
+    }
     const isTouchDevice = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
     const lenis = (typeof Lenis !== 'undefined' && !isTouchDevice) ? new Lenis({
       smoothWheel: true,

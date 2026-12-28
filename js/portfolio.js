@@ -2398,6 +2398,149 @@ const PROJECTS = [
 function initPortfolio() {
   const grid = document.getElementById('portfolio-grid');
   const filterBtns = document.querySelectorAll('.filter-btn');
+
+  // Clean hash-free URL routing map (category slug + aliases)
+  const FILTER_TO_SLUG = {
+    'all': '',
+    'video': 'videoediting',
+    'ai-ugc': 'aiugc',
+    'ai-motion': 'aimotion',
+    'design': 'graphicdesign',
+    'youtube': 'youtube',
+    'web': 'website'
+  };
+  const SLUG_TO_FILTER = {
+    'allprojects': 'all',
+    'all': 'all',
+    'portfolio': 'all',
+    'works': 'all',
+    'videoediting': 'video',
+    'video-editing': 'video',
+    'video': 'video',
+    'aiugc': 'ai-ugc',
+    'ai-ugc': 'ai-ugc',
+    'aiugcvideos': 'ai-ugc',
+    'ai-ugc-videos': 'ai-ugc',
+    'aimotion': 'ai-motion',
+    'ai-motion': 'ai-motion',
+    'aimotionvideos': 'ai-motion',
+    'ai-motion-videos': 'ai-motion',
+    'graphicdesign': 'design',
+    'graphic-design': 'design',
+    'design': 'design',
+    'youtube': 'youtube',
+    'website': 'web',
+    'websites': 'web',
+    'web': 'web',
+    'landingpages': 'web',
+    'landing-pages': 'web'
+  };
+  const PROJECT_ID_PREFIX_RE = /^(?:video-editing-|ai-ugc-|ai-motion-|motion-graphics-|graphic-design-|ai-design-|youtube-|web-)/;
+  const isHttpOrigin = window.location.protocol === 'http:' || window.location.protocol === 'https:';
+
+  function getProjectShortSlug(project) {
+    if (!project || !project.id) return '';
+    return project.id.replace(PROJECT_ID_PREFIX_RE, '').toLowerCase();
+  }
+
+  function getCategoryPath(filter = 'all') {
+    const slug = FILTER_TO_SLUG[filter] || '';
+    return slug ? `/${slug}` : '/';
+  }
+
+  function getProjectPath(project) {
+    const catSlug = FILTER_TO_SLUG[project.category] || 'allprojects';
+    return `/${catSlug}/${getProjectShortSlug(project)}`;
+  }
+
+  function updateUrl(path, replace = false) {
+    if (!isHttpOrigin || !window.history) return;
+    const cleanPath = (path || '/').replace(/\/+$/, '') || '/';
+    if (window.location.pathname === cleanPath && !window.location.hash) return;
+    try {
+      if (replace) window.history.replaceState({ route: cleanPath }, '', cleanPath);
+      else window.history.pushState({ route: cleanPath }, '', cleanPath);
+    } catch (e) {}
+  }
+
+  function parseRoute(rawPath) {
+    const clean = (rawPath || '/').replace(/\/+$/, '') || '/';
+    if (clean === '/' || clean.toLowerCase() === '/index.html') {
+      return { filter: 'all', project: null, shouldScrollToWorks: false, canonicalPath: '/' };
+    }
+
+    const parts = clean.replace(/^\/+/, '').split('/').filter(Boolean);
+    const first = (parts[0] || '').toLowerCase();
+    const second = (parts[1] || '').toLowerCase();
+
+    // Case 1: /<category-slug>/<project-slug>
+    if (parts.length >= 2 && Object.prototype.hasOwnProperty.call(SLUG_TO_FILTER, first)) {
+      const catFilter = SLUG_TO_FILTER[first];
+      const matched = PROJECTS.find(p => {
+        const shortSlug = getProjectShortSlug(p);
+        const matchesSlug = shortSlug === second || p.id.toLowerCase() === second;
+        if (!matchesSlug) return false;
+        return catFilter === 'all' || p.category === catFilter;
+      }) || PROJECTS.find(p => getProjectShortSlug(p) === second || p.id.toLowerCase() === second);
+
+      if (matched) {
+        return {
+          filter: matched.category,
+          project: matched,
+          shouldScrollToWorks: true,
+          canonicalPath: getProjectPath(matched)
+        };
+      }
+      return {
+        filter: catFilter,
+        project: null,
+        shouldScrollToWorks: true,
+        canonicalPath: catFilter === 'all' ? '/allprojects' : getCategoryPath(catFilter)
+      };
+    }
+
+    // Case 2: /<category-slug>
+    if (Object.prototype.hasOwnProperty.call(SLUG_TO_FILTER, first)) {
+      const catFilter = SLUG_TO_FILTER[first];
+      return {
+        filter: catFilter,
+        project: null,
+        shouldScrollToWorks: true,
+        canonicalPath: catFilter === 'all' ? '/allprojects' : getCategoryPath(catFilter)
+      };
+    }
+
+    // Case 3: Direct /<project.id> or /<short-slug>
+    const directProject = PROJECTS.find(p => p.id.toLowerCase() === first || getProjectShortSlug(p) === first);
+    if (directProject) {
+      return {
+        filter: directProject.category,
+        project: directProject,
+        shouldScrollToWorks: true,
+        canonicalPath: getProjectPath(directProject)
+      };
+    }
+
+    return { filter: 'all', project: null, shouldScrollToWorks: false, canonicalPath: '/' };
+  }
+
+  function setActiveFilterBtn(filter) {
+    filterBtns.forEach(b => {
+      b.classList.toggle('active', b.getAttribute('data-filter') === filter);
+    });
+  }
+
+  function scrollToWorksSection() {
+    const worksEl = document.getElementById('works');
+    if (!worksEl) return;
+    const headerOffset = 84;
+    const targetY = Math.max(0, worksEl.getBoundingClientRect().top + window.scrollY - headerOffset);
+    if (window.lenis && typeof window.lenis.scrollTo === 'function') {
+      window.lenis.scrollTo(targetY, { immediate: true });
+    } else {
+      window.scrollTo({ top: targetY, behavior: 'instant' });
+    }
+  }
   const modalBackdrop = document.getElementById('project-modal');
   const modalClose = document.getElementById('modal-close');
   const modalBody = document.getElementById('modal-body-content');
@@ -2789,13 +2932,13 @@ function initPortfolio() {
     setupVideoObserver();
   }
 
-  // Filter Buttons Click - always resets count on category switch
+  // Filter Buttons Click - always resets count on category switch and updates clean URL
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
       const filter = btn.getAttribute('data-filter');
+      setActiveFilterBtn(filter);
       renderProjects(filter, true);
+      updateUrl(getCategoryPath(filter), false);
     });
   });
 
@@ -2975,13 +3118,16 @@ function initPortfolio() {
   }
 
   // Modal Open Function for Brand Folders & Artwork Assets
-  function openModal(project) {
+  function openModal(project, options = {}) {
     if (!modalBackdrop || !modalBody) return;
 
     if (!modalBackdrop.classList.contains('active')) {
       lastFocusedBeforeModal = document.activeElement;
     }
     currentModalProject = project;
+    if (!options.skipUrlUpdate) {
+      updateUrl(getProjectPath(project), Boolean(options.replaceUrl));
+    }
 
     const curY = (window.lenis && typeof window.lenis.scroll === 'number')
       ? window.lenis.scroll
@@ -3701,9 +3847,13 @@ function initPortfolio() {
   });
 
   // Modal Close Function with Audio Leak Protection & Scroll Restoration
-  function closeModal() {
+  function closeModal(options = {}) {
     if (!modalBackdrop) return;
     modalBackdrop.classList.remove('active');
+
+    if (!options.skipUrlUpdate) {
+      updateUrl(getCategoryPath(currentFilter), Boolean(options.replaceUrl));
+    }
 
     if (modalVideoObserver) {
       modalVideoObserver.disconnect();
@@ -3761,13 +3911,45 @@ function initPortfolio() {
     });
   }
 
-  // Initial Render
-  renderProjects('all');
+  function applyRoute(rawPath, options = {}) {
+    const route = parseRoute(rawPath);
+    setActiveFilterBtn(route.filter);
+    renderProjects(route.filter, true);
+
+    if (options.isInitial && route.canonicalPath && route.canonicalPath !== rawPath) {
+      updateUrl(route.canonicalPath, true);
+    }
+
+    if (route.project) {
+      if (route.shouldScrollToWorks && options.isInitial) {
+        scrollToWorksSection();
+      }
+      openModal(route.project, { skipUrlUpdate: true });
+    } else {
+      if (modalBackdrop && modalBackdrop.classList.contains('active')) {
+        closeModal({ skipUrlUpdate: true });
+      }
+      if (route.shouldScrollToWorks && options.isInitial) {
+        requestAnimationFrame(() => {
+          scrollToWorksSection();
+          setTimeout(scrollToWorksSection, 120);
+        });
+      }
+    }
+  }
+
+  window.addEventListener('popstate', () => {
+    applyRoute(window.location.pathname, { isInitial: false });
+  });
+
+  // Initial Route & Render
+  const initialRoutePath = window.__INITIAL_ROUTE__ || window.location.pathname;
+  applyRoute(initialRoutePath, { isInitial: true });
 
   window.refreshPortfolioLanguage = function () {
     renderProjects(currentFilter, true);
     if (modalBackdrop && modalBackdrop.classList.contains('active') && currentModalProject) {
-      openModal(currentModalProject);
+      openModal(currentModalProject, { skipUrlUpdate: true });
     }
   };
 }

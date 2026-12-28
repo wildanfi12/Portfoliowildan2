@@ -6,6 +6,34 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0a0a0a">
   <title>Halaman tidak ditemukan — Wildan Portfolio</title>
+  <script>
+    (function () {
+      var rawPath = (window.location.pathname || '/').replace(/\/+$/, '');
+      if (!rawPath || rawPath === '/') return;
+      // Ignore direct requests for static files (assets, scripts, styles, etc.)
+      if (/\.[a-z0-9]{2,6}$/i.test(rawPath)) return;
+      var parts = rawPath.replace(/^\/+/, '').split('/').filter(Boolean);
+      var first = (parts[0] || '').toLowerCase();
+      var knownSegments = {
+        allprojects: 1, portfolio: 1, works: 1,
+        videoediting: 1, 'video-editing': 1, video: 1,
+        aiugc: 1, 'ai-ugc': 1, aiugcvideos: 1, 'ai-ugc-videos': 1,
+        aimotion: 1, 'ai-motion': 1, aimotionvideos: 1, 'ai-motion-videos': 1,
+        graphicdesign: 1, 'graphic-design': 1, design: 1,
+        youtube: 1,
+        website: 1, websites: 1, web: 1, landingpages: 1, 'landing-pages': 1
+      };
+      var knownIdPrefixes = [
+        'video-editing-', 'ai-ugc-', 'ai-motion-', 'motion-graphics-',
+        'graphic-design-', 'ai-design-', 'youtube-', 'web-'
+      ];
+      var isKnown = Boolean(knownSegments[first]) || knownIdPrefixes.some(function (p) { return first.indexOf(p) === 0; });
+      if (isKnown) {
+        try { sessionStorage.setItem('wildan_spa_route', rawPath); } catch (e) {}
+        window.location.replace('/');
+      }
+    })();
+  </script>
   <style>
     :root { color-scheme: light; font-family: Arial, sans-serif; }
     * { box-sizing: border-box; }
