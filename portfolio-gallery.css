@@ -1781,20 +1781,6 @@ html[data-theme="dark"] #home {
   line-height: 1.2;
 }
 
-.hero-avail-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #5e67e6;
-  flex-shrink: 0;
-  animation: availPulse 2.4s ease-in-out infinite;
-}
-
-@keyframes availPulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.45; transform: scale(0.88); }
-}
-
 .hero-btn-cv {
   text-decoration: none;
 }
@@ -1803,16 +1789,6 @@ html[data-theme="dark"] .hero-availability {
   border-color: rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.04);
   color: #d4d4d8;
-}
-
-html[data-theme="dark"] .hero-avail-dot {
-  background: #d0ff71;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-avail-dot {
-    animation: none !important;
-  }
 }
 
 .hero-stacked-shell .hero-ctas {
