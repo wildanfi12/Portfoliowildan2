@@ -1781,10 +1781,6 @@ html[data-theme="dark"] #home {
   line-height: 1.2;
 }
 
-.hero-btn-cv {
-  text-decoration: none;
-}
-
 html[data-theme="dark"] .hero-availability {
   border-color: rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.04);
