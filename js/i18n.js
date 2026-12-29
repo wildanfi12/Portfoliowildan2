@@ -872,7 +872,7 @@
     updateThemeToggleA11y();
   }
 
-  let currentTheme = 'light';
+  let currentTheme = 'dark';
   try {
     const savedTheme = localStorage.getItem('wildan_portfolio_theme');
     if (savedTheme === 'dark' || savedTheme === 'light') {

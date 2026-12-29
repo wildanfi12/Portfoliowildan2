@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -69,10 +69,11 @@
     (function () {
       try {
         var savedTheme = localStorage.getItem('wildan_portfolio_theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') {
-          document.documentElement.setAttribute('data-theme', savedTheme);
-        }
-      } catch (e) {}
+        var initialTheme = (savedTheme === 'light' || savedTheme === 'dark') ? savedTheme : 'dark';
+        document.documentElement.setAttribute('data-theme', initialTheme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
     })();
   </script>
 
@@ -4822,7 +4823,7 @@
 
     <!-- Separated Top-Right Utility Capsule (Day/Night Theme Toggle + Language Switcher) -->
     <div id="utility-header-island" class="floating-utility-island" role="region" aria-label="Theme and Language Controls">
-      <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Ganti ke Mode Malam" title="Ganti ke Mode Malam" aria-pressed="false">
+      <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch to Light Mode" title="Switch to Light Mode" aria-pressed="true">
         <!-- Sun Icon (shown in Dark Mode to switch to Light/Day Mode) -->
         <svg class="icon icon-stroke theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4"></circle>
@@ -5985,7 +5986,7 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.55"></script>
+  <script src="js/i18n.js?v=5.56"></script>
 
   <!-- Portfolio Data & Render Script -->
   <script src="js/portfolio.js?v=5.55"></script>
