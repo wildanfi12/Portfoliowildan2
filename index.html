@@ -6274,6 +6274,16 @@
     let isProgrammaticNavScroll = false;
     let programmaticNavTimer = null;
     let headerRafPending = false;
+    const pageInitTimestamp = performance.now();
+
+    function resetUrlToHome() {
+      if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') return;
+      if (window.location.pathname !== '/' || window.location.hash) {
+        try {
+          window.history.replaceState({ route: '/' }, '', '/');
+        } catch (e) {}
+      }
+    }
 
     // Active link synchronization helper
     const navLinks = document.querySelectorAll('.floating-nav-link');
@@ -6324,6 +6334,11 @@
 
       // If document is scroll-locked (modal or nav overlay is open), do not alter header state
       if (document.body.classList.contains('scroll-locked')) return;
+
+      // Keep URL clean at "/" when visitor manually scrolls back to the Home hero
+      if (currentY < 260 && !isProgrammaticNavScroll && (performance.now() - pageInitTimestamp > 1400)) {
+        resetUrlToHome();
+      }
 
       const delta = currentY - lastHeaderScrollY;
       const scrollThreshold = 8; // threshold in px to prevent micro jitter
@@ -6401,6 +6416,10 @@
     function smoothScrollTo(id) {
       const el = document.getElementById(id);
       if (!el) return;
+
+      if (id === 'home') {
+        resetUrlToHome();
+      }
 
       isProgrammaticNavScroll = true;
       if (isHeaderHidden && mainHeader) {
@@ -6747,6 +6766,13 @@
     if (brandHomeBtn) {
       brandHomeBtn.addEventListener('click', () => smoothScrollTo('home'));
     }
+
+    document.querySelectorAll('a[href="#home"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        smoothScrollTo('home');
+      });
+    });
 
     document.querySelectorAll('[data-target]').forEach(btn => {
       btn.addEventListener('click', (e) => {
