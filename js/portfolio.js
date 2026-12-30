@@ -11,7 +11,7 @@ const PROJECTS = [
     categoryName: "AI Motion Videos",
     client: "Pesan Dari Langit",
     metric: "7 Video AI Motion",
-    thumbnail: "assets/pesan-dari-langit/thumbnail-pesan-dari-langit-4x3.jpg",
+    thumbnail: "assets/pesan-dari-langit/thumbnail-pesan-dari-langit-4x3.webp",
     shortDesc: "7 video AI motion storytelling sinematik dan visual generatif untuk Pesan Dari Langit.",
     fullDesc: "Rangkaian 7 episode video AI motion storytelling sinematik untuk Pesan Dari Langit dengan atmosfer visual dramatis, gerakan kamera AI dinamis, color grading konsisten, dan tata suara imersif.",
     challenge: "Merancang 7 seri video AI motion storytelling Pesan Dari Langit dengan kesinambungan atmosfer visual sinematik, komposisi pencahayaan dramatis, dan narasi emosional yang kuat.",
@@ -146,7 +146,7 @@ const PROJECTS = [
     categoryName: 'Video Editing',
     client: 'Global & Local Brands',
     metric: '5 Commercial Video Ads',
-    thumbnail: 'assets/global-brand-video-ads/cover-4x3.jpg',
+    thumbnail: 'assets/global-brand-video-ads/cover-4x3.webp',
     shortDesc: '5 video iklan komersial & showcase produk untuk brand global (DJI Power 1000, Besque, Boost Ecom, HyperShell).',
     fullDesc: 'Produksi 5 video iklan vertikal 9:16 lintas industri — teknologi (DJI Power 1000), skincare/wellness (Besque), e-commerce (Boost Ecom), dan outdoor gear (HyperShell) — berfokus pada manfaat produk dan retensi cepat.',
     challenge: 'Mengemas fitur unggulan produk teknologi, skincare/wellness, e-commerce, dan outdoor gear dari berbagai brand global menjadi video iklan vertikal 9:16 yang engaging dan berkonversi tinggi.',
@@ -406,42 +406,42 @@ const PROJECTS = [
     items: [
       {
         name: 'FKDB — 12_TIMNAS INDO U-17',
-        img: 'assets/fkdb-graphic-design/2.png',
+        img: 'assets/fkdb-graphic-design/2.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 12_TIMNAS INDO U-17.'
       },
       {
         name: 'FKDB — 14_Hari Konsumen Nasional',
-        img: 'assets/fkdb-graphic-design/3.png',
+        img: 'assets/fkdb-graphic-design/3.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 14_Hari Konsumen Nasional.'
       },
       {
         name: 'FKDB — 18_Flyer 1',
-        img: 'assets/fkdb-graphic-design/4.png',
+        img: 'assets/fkdb-graphic-design/4.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 18_Flyer 1.'
       },
       {
         name: 'FKDB — 1_Thumbnail HUT FKDB 10',
-        img: 'assets/fkdb-graphic-design/5.png',
+        img: 'assets/fkdb-graphic-design/5.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 1_Thumbnail HUT FKDB 10.'
       },
       {
         name: 'FKDB — 20_Selamat dan Sukses',
-        img: 'assets/fkdb-graphic-design/6.png',
+        img: 'assets/fkdb-graphic-design/6.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 20_Selamat dan Sukses.'
       },
       {
         name: 'FKDB — 21_Banner Idul Adha FKDB 2025 (3000 x 800 piksel) Final',
-        img: 'assets/fkdb-graphic-design/7.png',
+        img: 'assets/fkdb-graphic-design/7.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 21_Banner Idul Adha FKDB 2025 (3000 x 800 piksel) Final.'
       },
       {
         name: 'FKDB — 28_Simpel Ucapan Hari Jadi Kota Jogja 268 Tahun Instagram Story',
-        img: 'assets/fkdb-graphic-design/8.png',
+        img: 'assets/fkdb-graphic-design/8.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 28_Simpel Ucapan Hari Jadi Kota Jogja 268 Tahun Instagram Story.'
       },
       {
         name: 'FKDB — 29_Gathering Tempe Az Kotamobagu',
-        img: 'assets/fkdb-graphic-design/9.png',
+        img: 'assets/fkdb-graphic-design/9.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 29_Gathering Tempe Az Kotamobagu.'
       },
       {
@@ -451,22 +451,22 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 31_Flyer 3',
-        img: 'assets/fkdb-graphic-design/11.png',
+        img: 'assets/fkdb-graphic-design/11.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 31_Flyer 3.'
       },
       {
         name: 'FKDB — 31_Polri',
-        img: 'assets/fkdb-graphic-design/12.png',
+        img: 'assets/fkdb-graphic-design/12.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 31_Polri.'
       },
       {
         name: 'FKDB — 32_Hari Buruh Internasional (ED)',
-        img: 'assets/fkdb-graphic-design/13.png',
+        img: 'assets/fkdb-graphic-design/13.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 32_Hari Buruh Internasional (ED).'
       },
       {
         name: 'FKDB — 36_Kelulusan (Pendidikan) 2025',
-        img: 'assets/fkdb-graphic-design/14.png',
+        img: 'assets/fkdb-graphic-design/14.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 36_Kelulusan (Pendidikan) 2025.'
       },
       {
@@ -476,12 +476,12 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 38_Mockups',
-        img: 'assets/fkdb-graphic-design/16.png',
+        img: 'assets/fkdb-graphic-design/16.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 38_Mockups.'
       },
       {
         name: 'FKDB — 3_Sports Flyer 2',
-        img: 'assets/fkdb-graphic-design/17.png',
+        img: 'assets/fkdb-graphic-design/17.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 3_Sports Flyer 2.'
       },
       {
@@ -491,7 +491,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 44_Selamat dan sukses',
-        img: 'assets/fkdb-graphic-design/19.png',
+        img: 'assets/fkdb-graphic-design/19.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 44_Selamat dan sukses.'
       },
       {
@@ -501,17 +501,17 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 47_HUT TNI AU',
-        img: 'assets/fkdb-graphic-design/21.png',
+        img: 'assets/fkdb-graphic-design/21.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 47_HUT TNI AU.'
       },
       {
         name: 'FKDB — 48_Banner 17 Agustus - FKDB 1000 x 3000',
-        img: 'assets/fkdb-graphic-design/22.png',
+        img: 'assets/fkdb-graphic-design/22.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 48_Banner 17 Agustus - FKDB 1000 x 3000.'
       },
       {
         name: 'FKDB — 48_Twibbon Idul Adha 1',
-        img: 'assets/fkdb-graphic-design/23.png',
+        img: 'assets/fkdb-graphic-design/23.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 48_Twibbon Idul Adha 1.'
       },
       {
@@ -521,32 +521,32 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 50_HAYYLIFE OFFICIAL SHOP',
-        img: 'assets/fkdb-graphic-design/25.png',
+        img: 'assets/fkdb-graphic-design/25.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 50_HAYYLIFE OFFICIAL SHOP.'
       },
       {
         name: 'FKDB — 57_Laporan Kinerja Media Sosial FKDB Juni 2025',
-        img: 'assets/fkdb-graphic-design/26.png',
+        img: 'assets/fkdb-graphic-design/26.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 57_Laporan Kinerja Media Sosial FKDB Juni 2025.'
       },
       {
         name: 'FKDB — 5_Sports Flyer ',
-        img: 'assets/fkdb-graphic-design/27.png',
+        img: 'assets/fkdb-graphic-design/27.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 5_Sports Flyer .'
       },
       {
         name: 'FKDB — 6_Flyer PHBN - ED',
-        img: 'assets/fkdb-graphic-design/28.png',
+        img: 'assets/fkdb-graphic-design/28.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 6_Flyer PHBN - ED.'
       },
       {
         name: 'FKDB — 7_Twibbon Idul Adha FKDB 2025',
-        img: 'assets/fkdb-graphic-design/29.png',
+        img: 'assets/fkdb-graphic-design/29.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 7_Twibbon Idul Adha FKDB 2025.'
       },
       {
         name: 'FKDB — azaki idul adha',
-        img: 'assets/fkdb-graphic-design/30.png',
+        img: 'assets/fkdb-graphic-design/30.webp',
         desc: 'Desain grafis publikasi resmi FKDB: azaki idul adha.'
       },
       {
@@ -556,7 +556,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Berita Terpopuler Mei',
-        img: 'assets/fkdb-graphic-design/32.png',
+        img: 'assets/fkdb-graphic-design/32.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Berita Terpopuler Mei.'
       },
       {
@@ -566,7 +566,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — FKDB Sepekan 2',
-        img: 'assets/fkdb-graphic-design/34.png',
+        img: 'assets/fkdb-graphic-design/34.webp',
         desc: 'Desain grafis publikasi resmi FKDB: FKDB Sepekan 2.'
       },
       {
@@ -576,22 +576,22 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — HARDIKNAS FKDB',
-        img: 'assets/fkdb-graphic-design/36.png',
+        img: 'assets/fkdb-graphic-design/36.webp',
         desc: 'Desain grafis publikasi resmi FKDB: HARDIKNAS FKDB.'
       },
       {
         name: 'FKDB — Hari  Tempe Nasional 2025 FKDB',
-        img: 'assets/fkdb-graphic-design/37.png',
+        img: 'assets/fkdb-graphic-design/37.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Hari  Tempe Nasional 2025 FKDB.'
       },
       {
         name: 'FKDB — Hari Buruh 2',
-        img: 'assets/fkdb-graphic-design/38.png',
+        img: 'assets/fkdb-graphic-design/38.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Hari Buruh 2.'
       },
       {
         name: 'FKDB — Hari Buruh',
-        img: 'assets/fkdb-graphic-design/39.png',
+        img: 'assets/fkdb-graphic-design/39.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Hari Buruh.'
       },
       {
@@ -601,42 +601,42 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — HARLAH PANCASILA 2025',
-        img: 'assets/fkdb-graphic-design/41.png',
+        img: 'assets/fkdb-graphic-design/41.webp',
         desc: 'Desain grafis publikasi resmi FKDB: HARLAH PANCASILA 2025.'
       },
       {
         name: 'FKDB — HB idul adha',
-        img: 'assets/fkdb-graphic-design/42.png',
+        img: 'assets/fkdb-graphic-design/42.webp',
         desc: 'Desain grafis publikasi resmi FKDB: HB idul adha.'
       },
       {
         name: 'FKDB — HUT Bhayangkara',
-        img: 'assets/fkdb-graphic-design/43.png',
+        img: 'assets/fkdb-graphic-design/43.webp',
         desc: 'Desain grafis publikasi resmi FKDB: HUT Bhayangkara.'
       },
       {
         name: 'FKDB — Job Vacancy 1',
-        img: 'assets/fkdb-graphic-design/44.png',
+        img: 'assets/fkdb-graphic-design/44.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Job Vacancy 1.'
       },
       {
         name: 'FKDB — Job Vacancy FKDB',
-        img: 'assets/fkdb-graphic-design/45.png',
+        img: 'assets/fkdb-graphic-design/45.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Job Vacancy FKDB.'
       },
       {
         name: 'FKDB — Job Vacancy Tempe Azaki',
-        img: 'assets/fkdb-graphic-design/46.png',
+        img: 'assets/fkdb-graphic-design/46.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Job Vacancy Tempe Azaki.'
       },
       {
         name: 'FKDB — Kartu Ucapan Ramadan CV. EASTERN DEPO',
-        img: 'assets/fkdb-graphic-design/47.png',
+        img: 'assets/fkdb-graphic-design/47.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Kartu Ucapan Ramadan CV. EASTERN DEPO.'
       },
       {
         name: 'FKDB — Kelulusan (Pendidikan) 2025',
-        img: 'assets/fkdb-graphic-design/48.png',
+        img: 'assets/fkdb-graphic-design/48.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Kelulusan (Pendidikan) 2025.'
       },
       {
@@ -646,17 +646,17 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Mengenal Produk dan jasa',
-        img: 'assets/fkdb-graphic-design/50.png',
+        img: 'assets/fkdb-graphic-design/50.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Mengenal Produk dan jasa.'
       },
       {
         name: 'FKDB — Poster 5R',
-        img: 'assets/fkdb-graphic-design/51.png',
+        img: 'assets/fkdb-graphic-design/51.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Poster 5R.'
       },
       {
         name: 'FKDB — Pupuk Fosfat Kreasi',
-        img: 'assets/fkdb-graphic-design/52.png',
+        img: 'assets/fkdb-graphic-design/52.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Pupuk Fosfat Kreasi.'
       },
       {
@@ -666,7 +666,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Sertifikat Pelatihan FKDB',
-        img: 'assets/fkdb-graphic-design/54.png',
+        img: 'assets/fkdb-graphic-design/54.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Sertifikat Pelatihan FKDB.'
       },
       {
@@ -681,32 +681,32 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Tahun baru islam Azaki',
-        img: 'assets/fkdb-graphic-design/57.png',
+        img: 'assets/fkdb-graphic-design/57.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Tahun baru islam Azaki.'
       },
       {
         name: 'FKDB — Tahun baru islam FKDB',
-        img: 'assets/fkdb-graphic-design/58.png',
+        img: 'assets/fkdb-graphic-design/58.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Tahun baru islam FKDB.'
       },
       {
         name: 'FKDB — Tahun baru islam HB',
-        img: 'assets/fkdb-graphic-design/59.png',
+        img: 'assets/fkdb-graphic-design/59.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Tahun baru islam HB.'
       },
       {
         name: 'FKDB — Timnas Indonesia',
-        img: 'assets/fkdb-graphic-design/60.png',
+        img: 'assets/fkdb-graphic-design/60.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Timnas Indonesia.'
       },
       {
         name: 'FKDB — Turut berduka',
-        img: 'assets/fkdb-graphic-design/61.png',
+        img: 'assets/fkdb-graphic-design/61.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Turut berduka.'
       },
       {
         name: 'FKDB — Twibbon Idul Fitri FKDB 2025',
-        img: 'assets/fkdb-graphic-design/62.png',
+        img: 'assets/fkdb-graphic-design/62.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Twibbon Idul Fitri FKDB 2025.'
       }
     ]
@@ -718,7 +718,7 @@ const PROJECTS = [
     categoryName: 'Video Editing',
     client: 'PT. Howell Niaga Indonesia',
     metric: '10 Video Product',
-    thumbnail: 'assets/howell-video-product/cover-4x3.jpg',
+    thumbnail: 'assets/howell-video-product/cover-4x3.webp',
     shortDesc: 'Koleksi 10 video showcase produk elektronik Howell.',
     fullDesc: 'Produksi 10 video showcase produk Howell untuk menampilkan detail fisik, fitur utama, dan keunggulan kualitas secara ringkas bagi calon pembeli.',
     challenge: 'Mengumpulkan 10 video product Howell dalam satu halaman proyek.',
@@ -1246,7 +1246,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Bluesportswear',
     metric: '15 Aset AI Visual Fashion',
-    thumbnail: 'assets/ai-design-bluesportswear/7.jpg',
+    thumbnail: 'assets/ai-design-bluesportswear/7.webp',
     shortDesc: '15 visual fashion editorial AI fotorealistis, lookbook outerwear & kampanye musiman.',
     fullDesc: 'Koleksi 15 visual kampanye fashion editorial beresolusi tinggi untuk Bluesportswear dengan konsistensi model, tekstur kain, dan atmosfer outdoor/winter multi-lokasi.',
     challenge: 'Menghasilkan rangkaian foto kampanye fashion editorial beresolusi tinggi dengan konsistensi model, tekstur kain, dan atmosfer latar lokasi secara cepat tanpa sesi pemotretan konvensional.',
@@ -1262,11 +1262,11 @@ const PROJECTS = [
       'ChatGPT',
       'Photoshop'
     ],
-    embedVideo: 'assets/ai-design-bluesportswear/7.jpg',
+    embedVideo: 'assets/ai-design-bluesportswear/7.webp',
     items: [
       {
         name: 'Bluesportswear — Corduroy Street Look 01',
-        img: 'assets/ai-design-bluesportswear/1.jpg',
+        img: 'assets/ai-design-bluesportswear/1.webp',
         desc: 'Visual AI fashion jaket korduroi bernuansa editorial klasik.'
       },
       {
@@ -1291,17 +1291,17 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Winter Travel Departure 06',
-        img: 'assets/ai-design-bluesportswear/6.jpg',
+        img: 'assets/ai-design-bluesportswear/6.webp',
         desc: 'Visual AI fashion winter travel dengan sweater rajut & koper.'
       },
       {
         name: 'Bluesportswear — Gondola Ski Editorial 07',
-        img: 'assets/ai-design-bluesportswear/7.jpg',
+        img: 'assets/ai-design-bluesportswear/7.webp',
         desc: 'Visual AI kampanye utama Bluesportswear di kereta gantung pegunungan salju.'
       },
       {
         name: 'Bluesportswear — Hooded Parka Portrait 08',
-        img: 'assets/ai-design-bluesportswear/8.jpg',
+        img: 'assets/ai-design-bluesportswear/8.webp',
         desc: 'Potret visual AI outerwear parka berkerudung krem dengan latar dinding kayu.'
       },
       {
@@ -1316,7 +1316,7 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Misty Highland Hooded Look 11',
-        img: 'assets/ai-design-bluesportswear/11.jpg',
+        img: 'assets/ai-design-bluesportswear/11.webp',
         desc: 'Potret close-up visual AI jaket hoodie tahan angin di dataran tinggi berkabut.'
       },
       {
@@ -1326,7 +1326,7 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Parisian Doorway Portrait 13',
-        img: 'assets/ai-design-bluesportswear/13.jpg',
+        img: 'assets/ai-design-bluesportswear/13.webp',
         desc: 'Potret visual AI setelan korduroi Bluesportswear di depan pintu klasik Eropa.'
       },
       {
@@ -1336,7 +1336,7 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Editorial Close-Up 15',
-        img: 'assets/ai-design-bluesportswear/15.jpg',
+        img: 'assets/ai-design-bluesportswear/15.webp',
         desc: 'Potret close-up AI fashion streetwear Bluesportswear dengan kacamata hitam.'
       }
     ]
@@ -1640,7 +1640,7 @@ const PROJECTS = [
     categoryName: 'Graphic Design',
     client: 'Mind Mastery Academy',
     metric: '14 Aset Desain Grafis',
-    thumbnail: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.png',
+    thumbnail: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.webp',
     shortDesc: '14 desain carousel sosial media & materi promosi untuk Mind Mastery Academy.',
     fullDesc: 'Koleksi 14 aset desain carousel edukatif dan materi promosi digital untuk memperkuat komunikasi visual Mind Mastery Academy di TikTok dan Instagram.',
     challenge: 'Menciptakan identitas visual dan komunikasi pemasaran Mind Mastery Academy yang konsisten dan menarik.',
@@ -1655,76 +1655,76 @@ const PROJECTS = [
       'Canva',
       'Figma'
     ],
-    embedVideo: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.png',
+    embedVideo: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.webp',
     items: [
       {
         name: 'Mind Mastery Academy — Visual Art 1',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/154.webp',
         desc: 'Desain visual art & materi promosi 154.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 2',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/162.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/162.webp',
         desc: 'Desain visual art & materi promosi 162.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 3',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/170.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/170.webp',
         desc: 'Desain visual art & materi promosi 170.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 4',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/178.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/178.webp',
         desc: 'Desain visual art & materi promosi 178.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 5',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/188.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/188.webp',
         desc: 'Desain visual art & materi promosi 188.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 6',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/202.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/202.webp',
         desc: 'Desain visual art & materi promosi 202.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 7',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/211.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/211.webp',
         desc: 'Desain visual art & materi promosi 211.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 8',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/221.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/221.webp',
         desc: 'Desain visual art & materi promosi 221.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 9',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/231.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/231.webp',
         desc: 'Desain visual art & materi promosi 231.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 10',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/238.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/238.webp',
         desc: 'Desain visual art & materi promosi 238.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 11',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/249.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/249.webp',
         desc: 'Desain visual art & materi promosi 249.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 12',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/258.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/258.webp',
         desc: 'Desain visual art & materi promosi 258.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 13',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/265.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/265.webp',
         desc: 'Desain visual art & materi promosi 265.png.'
       },
       {
         name: 'Mind Mastery Academy — Visual Art 14',
-        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/276.png',
+        img: 'assets/andrey-graphic-design/mind-mastery-tiktok/276.webp',
         desc: 'Desain visual art & materi promosi 276.png.'
       }
     ]
@@ -1877,7 +1877,7 @@ const PROJECTS = [
       },
       {
         name: 'UOB Bank — Visual Art 6',
-        img: 'assets/andrey-graphic-design/uob-bank/6.png',
+        img: 'assets/andrey-graphic-design/uob-bank/6.webp',
         desc: 'Desain visual art & materi promosi 6.png.'
       },
       {
@@ -2145,7 +2145,7 @@ const PROJECTS = [
     categoryName: 'YouTube',
     client: 'Doa Bangsa TV',
     metric: 'Channel YouTube Official',
-    thumbnail: 'assets/Youtube/doa-bangsa-tv-thumb.png',
+    thumbnail: 'assets/Youtube/doa-bangsa-tv-thumb.webp',
     youtubeUrl: 'https://www.youtube.com/@DoaBangsatv/videos',
     shortDesc: 'Liputan khusus, video edukasi, program inspirasi & live streaming untuk Doa Bangsa TV.',
     fullDesc: 'Produksi video, penyuntingan liputan, dan perancangan sistem thumbnail 16:9 konsisten untuk kanal YouTube resmi Doa Bangsa TV.',
@@ -2161,11 +2161,11 @@ const PROJECTS = [
       'Photoshop',
       'After Effects'
     ],
-    embedVideo: 'assets/Youtube/doa-bangsa-tv-thumb.png',
+    embedVideo: 'assets/Youtube/doa-bangsa-tv-thumb.webp',
     items: [
       {
         name: 'Doa Bangsa TV — Inspirasi Kemandirian & Edukasi (Official 16:9 Thumbnail)',
-        img: 'assets/Youtube/doa-bangsa-tv-thumb.png',
+        img: 'assets/Youtube/doa-bangsa-tv-thumb.webp',
         desc: 'Desain visual thumbnail resmi YouTube Doa Bangsa TV: Inspirasi Kemandirian & Edukasi.',
         url: 'https://www.youtube.com/@DoaBangsatv/videos'
       },
@@ -2192,7 +2192,7 @@ const PROJECTS = [
     categoryName: 'YouTube',
     client: 'Mind Mastery Academy',
     metric: '+500K Views • Official Thumbnail',
-    thumbnail: 'assets/Youtube/mind-mastery-thumb.png',
+    thumbnail: 'assets/Youtube/mind-mastery-thumb.webp',
     youtubeUrl: 'https://www.youtube.com/@coachyanto/videos',
     shortDesc: 'Editing video edukasi, desain thumbnail high-CTR & tata suara untuk Mind Mastery Academy.',
     fullDesc: 'Pascaproduksi lengkap saluran YouTube Mind Mastery Academy. Meliputi editing video edukasi durasi panjang, switching kamera, judul kinetik, dan desain thumbnail 16:9 ber-CTR tinggi untuk seri Memprogram Ulang Pikiran Bawah Sadar & Meditasi.',
@@ -2207,16 +2207,16 @@ const PROJECTS = [
       'Photoshop',
       'Illustrator'
     ],
-    embedVideo: 'assets/Youtube/mind-mastery-thumb.png',
+    embedVideo: 'assets/Youtube/mind-mastery-thumb.webp',
     items: [
       {
         name: 'Mind Mastery Academy — Memprogram Ulang Pikiran Bawah Sadar (Official 16:9 Thumbnail)',
-        img: 'assets/Youtube/mind-mastery-thumb.png',
+        img: 'assets/Youtube/mind-mastery-thumb.webp',
         desc: 'Desain thumbnail YouTube 16:9: Memprogram Ulang Pikiran Bawah Sadar series.'
       },
       {
         name: 'E-Learning Series — Memprogram Ulang Pikiran Series',
-        img: 'assets/mind-mastery/4.png',
+        img: 'assets/mind-mastery/4.webp',
         desc: 'Visual materi e-learning series Mind Mastery Academy x Coach Yanto.'
       },
       {
@@ -2231,7 +2231,7 @@ const PROJECTS = [
       },
       {
         name: 'Promo Bundling E-Learning Pack',
-        img: 'assets/mind-mastery/1.png',
+        img: 'assets/mind-mastery/1.webp',
         desc: 'Desain visual paket promo bundling Mind Mastery Academy.'
       }
     ]
@@ -2264,9 +2264,9 @@ const PROJECTS = [
     categoryName: 'Website & Landing Pages',
     client: 'PT. Howell Niaga Indonesia',
     metric: 'Internal inventory management system',
-    thumbnail: 'assets/web-projects/howell-inventory.png',
-    websitePreviewImage: 'assets/web-projects/howell-inventory.png',
-    embedVideo: 'assets/web-projects/howell-inventory.png',
+    thumbnail: 'assets/web-projects/howell-inventory.webp',
+    websitePreviewImage: 'assets/web-projects/howell-inventory.webp',
+    embedVideo: 'assets/web-projects/howell-inventory.webp',
     previewFit: 'contain-light',
     internalProject: true,
     shortDesc: 'Dashboard internal Howell untuk persediaan, produk, cabang, pengiriman, dan aktivitas gudang.',
