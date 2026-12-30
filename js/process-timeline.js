@@ -115,42 +115,87 @@
       stages: [
         {
           num: '01',
-          clipLabel: { en: 'Brief & Goals', id: 'Brief & Tujuan' },
-          title: { en: 'Brief & Goals', id: 'Brief & Tujuan' },
+          clipLabel: { en: 'Brief & Brand', id: 'Brief & Brand' },
+          title: { en: 'Brief & Brand', id: 'Brief & Brand' },
           meta: { en: 'Day 1', id: 'Hari 1' },
           desc: {
-            en: 'Brand guidelines, message hierarchy, copy assets, and references aligned around clear goals.',
-            id: 'Identitas brand, hierarki pesan, draf teks, dan referensi diselaraskan dengan tujuan utama.'
+            en: 'Aligning brand identity, campaign message, references, and format sizes before any visual exploration.',
+            id: 'Penyelarasan identitas brand, pesan kampanye, referensi, dan ukuran desain sebelum eksplorasi visual.'
           }
         },
         {
           num: '02',
-          clipLabel: { en: 'Concept & Hook', id: 'Konsep & Hook' },
-          title: { en: 'Concept & Hook', id: 'Konsep & Hook' },
+          clipLabel: { en: 'Visual Direction', id: 'Arahan Visual' },
+          title: { en: 'Visual Direction', id: 'Arahan Visual' },
           meta: { en: 'Within 24h', id: 'Dalam 24 jam' },
           desc: {
-            en: 'Key visual direction or wireframe layout, typography scale, and color tokens defined early.',
-            id: 'Arahan visual utama atau wireframe, skala tipografi, dan palet warna disusun sejak awal.'
+            en: 'Locking the key visual concept, layout grid, color balance, and typography hierarchy early.',
+            id: 'Menentukan konsep visual utama, komposisi grid, keseimbangan warna, dan hierarki tipografi sejak awal.'
           }
         },
         {
           num: '03',
-          clipLabel: { en: 'Production', id: 'Produksi' },
-          title: { en: 'Production', id: 'Produksi' },
-          meta: { en: '2-5 days', id: '2-5 hari' },
+          clipLabel: { en: 'Design & Layout', id: 'Desain & Layout' },
+          title: { en: 'Design & Layout', id: 'Desain & Layout' },
+          meta: { en: '1-3 days', id: '1-3 hari' },
           desc: {
-            en: 'Crisp campaign graphics or responsive web build crafted with smooth motion and sharp assets.',
-            id: 'Eksekusi desain kampanye atau website responsif dengan interaksi halus dan aset yang tajam.'
+            en: 'Crafting sharp social campaigns, carousels, branding collateral, or print layouts with consistent polish.',
+            id: 'Eksekusi desain kampanye sosial, carousel, materi branding, atau layout cetak dengan hasil konsisten.'
           }
         },
         {
           num: '04',
-          clipLabel: { en: 'Review & Delivery', id: 'Revisi & Final' },
-          title: { en: 'Review & Delivery', id: 'Revisi & Final' },
+          clipLabel: { en: 'Revision & Files', id: 'Revisi & File Final' },
+          title: { en: 'Revision & Files', id: 'Revisi & File Final' },
           meta: { en: '2x Revisions', id: '2x Revisi' },
           desc: {
-            en: 'Cross-device QA and final polish, followed by clean source handoff, print files, or live launch.',
-            id: 'Pemeriksaan desktop dan mobile hingga polesan akhir, lalu serah terima file bersih atau tayang langsung.'
+            en: 'Up to two focused revision rounds followed by high-resolution digital and print-ready exports.',
+            id: 'Hingga dua putaran revisi terarah dilanjutkan pengiriman file resolusi tinggi siap digital dan cetak.'
+          }
+        }
+      ]
+    },
+
+    web: {
+      stages: [
+        {
+          num: '01',
+          clipLabel: { en: 'Scope & Sitemap', id: 'Riset & Struktur' },
+          title: { en: 'Scope & Sitemap', id: 'Riset & Struktur' },
+          meta: { en: 'Day 1', id: 'Hari 1' },
+          desc: {
+            en: 'Defining website goals, page structure, content flow, and key conversion actions before wireframing.',
+            id: 'Menentukan tujuan website, struktur halaman, alur konten, dan fokus konversi sebelum tahap wireframe.'
+          }
+        },
+        {
+          num: '02',
+          clipLabel: { en: 'Wireframe & UI', id: 'Wireframe & UI' },
+          title: { en: 'Wireframe & UI', id: 'Wireframe & UI' },
+          meta: { en: '1-2 days', id: '1-2 hari' },
+          desc: {
+            en: 'Designing responsive layouts, typography scale, visual system, and interactive states for desktop and mobile.',
+            id: 'Merancang layout responsif, skala tipografi, sistem visual, dan interaksi untuk desktop maupun mobile.'
+          }
+        },
+        {
+          num: '03',
+          clipLabel: { en: 'Development', id: 'Pengembangan' },
+          title: { en: 'Development', id: 'Pengembangan' },
+          meta: { en: '2-5 days', id: '2-5 hari' },
+          desc: {
+            en: 'Building fast, clean responsive pages with smooth motion, SEO metadata, and optimized media assets.',
+            id: 'Membangun halaman responsif yang cepat dan rapi dengan animasi halus, metadata SEO, dan aset teroptimasi.'
+          }
+        },
+        {
+          num: '04',
+          clipLabel: { en: 'QA & Launch', id: 'Uji Coba & Tayang' },
+          title: { en: 'QA & Launch', id: 'Uji Coba & Tayang' },
+          meta: { en: '2x Revisions', id: '2x Revisi' },
+          desc: {
+            en: 'Cross-device QA, speed checks, and final polish before connecting your domain and launching live.',
+            id: 'Pengujian lintas perangkat, pengecekan kecepatan, dan polesan akhir sebelum tayang langsung di domain Anda.'
           }
         }
       ]
