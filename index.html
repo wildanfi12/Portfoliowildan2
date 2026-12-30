@@ -4779,7 +4779,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.30">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.32">
 </head>
 <body>
   <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
@@ -5128,51 +5128,138 @@
     <!-- WORKFLOW SECTION (#process) -->
     <section class="process-section" id="process">
       <div class="shell">
-        <div class="process-header reveal-fade-up">
-          <div class="eyebrow eyebrow-dark eyebrow-badge">
-            <span data-i18n="processEyebrow">Workflow</span>
+        <div class="process-top-bar reveal-fade-up">
+          <div class="process-header">
+            <div class="eyebrow eyebrow-dark eyebrow-badge">
+              <span data-i18n="processEyebrow">Workflow</span>
+            </div>
+            <h2 class="process-h2" data-i18n="processTitle">How we work together</h2>
+            <p class="process-sub" data-i18n="processDesc">A four-stage studio pipeline from raw brief to publish-ready master. Pick your project type and scrub the timeline.</p>
           </div>
-          <h2 class="process-h2" data-i18n="processTitle">How we work together</h2>
-          <p class="process-sub" data-i18n="processDesc">A clear four-step process from initial brief to final delivery — built for speed and zero guesswork.</p>
+
+          <div class="process-scope-switch" role="tablist" aria-label="Project discipline">
+            <button type="button" class="process-scope-btn is-active" role="tab" aria-selected="true" data-scope="video" data-i18n="processScopeVideo">Video &amp; Reels</button>
+            <button type="button" class="process-scope-btn" role="tab" aria-selected="false" data-scope="ai" data-i18n="processScopeAi">AI Motion &amp; UGC</button>
+            <button type="button" class="process-scope-btn" role="tab" aria-selected="false" data-scope="design" data-i18n="processScopeDesign">Design &amp; Web</button>
+          </div>
         </div>
 
-        <ol class="process-grid">
-          <li class="process-step reveal-fade-up" style="transition-delay: 0ms;">
-            <div class="process-step-top">
-              <span class="process-num">01</span>
-              <span class="process-meta" data-i18n="process1Meta">Day 1</span>
-            </div>
-            <h3 class="process-step-title" data-i18n="process1Title">Brief &amp; Goals</h3>
-            <p class="process-step-desc" data-i18n="process1Desc">Share your product, target audience, references, and platform goals via WhatsApp so scope and timeline are clear upfront.</p>
-          </li>
+        <div class="process-studio reveal-fade-up">
+          <div class="process-monitor">
+            <div class="process-monitor-bar">
+              <div class="process-monitor-discipline">
+                <span class="process-discipline-label" id="process-discipline-label">Video &amp; Reels</span>
+                <span class="process-est-sep" aria-hidden="true">/</span>
+                <span class="process-est-duration" id="process-est-duration">Est. 24-48h Reels / 3-5d Commercial</span>
+              </div>
 
-          <li class="process-step reveal-fade-up" style="transition-delay: 70ms;">
-            <div class="process-step-top">
-              <span class="process-num">02</span>
-              <span class="process-meta" data-i18n="process2Meta">Within 24h</span>
+              <div class="process-monitor-controls">
+                <output class="process-timecode" id="process-timecode" aria-live="off">TC 00:00:00:00</output>
+                <button type="button" class="process-play-btn" id="process-play-btn" aria-pressed="false">
+                  <svg id="process-play-icon" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+                    <path d="M2.5 1.5L10.5 6L2.5 10.5V1.5Z"></path>
+                  </svg>
+                  <svg id="process-pause-icon" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" style="display: none;">
+                    <rect x="2" y="1.5" width="3" height="9" rx="0.6"></rect>
+                    <rect x="7" y="1.5" width="3" height="9" rx="0.6"></rect>
+                  </svg>
+                  <span id="process-play-label" data-i18n="processPlay">Play Sequence</span>
+                </button>
+              </div>
             </div>
-            <h3 class="process-step-title" data-i18n="process2Title">Concept &amp; Hook</h3>
-            <p class="process-step-desc" data-i18n="process2Desc">I map the visual direction, opening 3-second hook, script angle, or layout structure before full production begins.</p>
-          </li>
 
-          <li class="process-step reveal-fade-up" style="transition-delay: 140ms;">
-            <div class="process-step-top">
-              <span class="process-num">03</span>
-              <span class="process-meta" data-i18n="process3Meta">1–5 days</span>
-            </div>
-            <h3 class="process-step-title" data-i18n="process3Title">Production</h3>
-            <p class="process-step-desc" data-i18n="process3Desc">Editing, AI motion/UGC generation, graphic design, or web build crafted with consistent pacing, lighting, and brand identity.</p>
-          </li>
+            <div class="process-monitor-grid">
+              <div class="process-stage-main">
+                <div class="process-stage-head">
+                  <span class="process-stage-num" id="process-stage-num">01</span>
+                  <span class="process-stage-meta" id="process-stage-meta">Day 1</span>
+                </div>
+                <h3 class="process-stage-title" id="process-stage-title">Brief &amp; Goals</h3>
+                <p class="process-stage-desc" id="process-stage-desc">Share raw footage, brand kit, references, and platform goals via WhatsApp so pacing, scope, and delivery dates are locked upfront.</p>
+                <div class="process-stage-nav">
+                  <span class="process-step-counter" id="process-step-counter">01 / 04</span>
+                  <div class="process-step-btns">
+                    <button type="button" class="process-step-btn" id="process-prev-btn" data-i18n="processPrev" disabled>Previous</button>
+                    <button type="button" class="process-step-btn" id="process-next-btn" data-i18n="processNext">Next</button>
+                  </div>
+                </div>
+              </div>
 
-          <li class="process-step reveal-fade-up" style="transition-delay: 210ms;">
-            <div class="process-step-top">
-              <span class="process-num">04</span>
-              <span class="process-meta" data-i18n="process4Meta">2x Revisions</span>
+              <div class="process-stage-blueprint">
+                <div class="process-bp-group">
+                  <span class="process-bp-label" data-i18n="processInputLabel">Your Input</span>
+                  <p class="process-bp-input" id="process-bp-input">Raw footage, brand kit, reference links, and target platform (IG Reels, TikTok, YouTube).</p>
+                </div>
+
+                <div class="process-bp-group">
+                  <span class="process-bp-label" data-i18n="processOutputLabel">Deliverables</span>
+                  <ul class="process-bp-list" id="process-bp-list"></ul>
+                </div>
+
+                <div class="process-bp-footer">
+                  <div class="process-bp-tools-wrap">
+                    <span class="process-bp-label" data-i18n="processToolsLabel">Tools</span>
+                    <div class="process-bp-tools" id="process-bp-tools"></div>
+                  </div>
+                  <a id="process-wa-cta" class="process-wa-link" href="https://wa.me/6282250561757" target="_blank" rel="noopener" data-i18n="processStartBrief">Start Brief on WhatsApp</a>
+                </div>
+              </div>
             </div>
-            <h3 class="process-step-title" data-i18n="process4Title">Review &amp; Delivery</h3>
-            <p class="process-step-desc" data-i18n="process4Desc">Up to 2 rounds of structured revisions followed by clean master exports ready to publish across every channel.</p>
-          </li>
-        </ol>
+          </div>
+
+          <div class="process-timeline-bay">
+            <div class="process-timeline-head">
+              <span class="process-track-caption" data-i18n="processTimelineLabel">Production Timeline</span>
+              <span class="process-scrub-hint" data-i18n="processScrubHint">Drag playhead or click any stage</span>
+            </div>
+
+            <div class="process-deck">
+              <div class="process-gutter" aria-hidden="true">
+                <span class="process-gutter-cell is-tc">TC</span>
+                <span class="process-gutter-cell is-v1">V1</span>
+                <span class="process-gutter-cell is-v2">V2</span>
+                <span class="process-gutter-cell is-a1">A1</span>
+              </div>
+
+              <div class="process-lanes" id="process-lanes" style="--playhead: 0%;">
+                <div class="process-ruler" aria-hidden="true">
+                  <span class="process-ruler-mark" style="left: 0%;">01</span>
+                  <span class="process-ruler-mark" style="left: 25%;">02</span>
+                  <span class="process-ruler-mark" style="left: 50%;">03</span>
+                  <span class="process-ruler-mark" style="left: 75%;">04</span>
+                </div>
+
+                <div class="process-lane-v1" role="tablist" aria-label="Workflow stages">
+                  <button type="button" class="process-clip is-active" role="tab" aria-selected="true" data-stage="0">
+                    <span class="process-clip-idx">01</span>
+                    <span class="process-clip-title">Brief &amp; Goals</span>
+                  </button>
+                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="1">
+                    <span class="process-clip-idx">02</span>
+                    <span class="process-clip-title">Concept &amp; Hook</span>
+                  </button>
+                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="2">
+                    <span class="process-clip-idx">03</span>
+                    <span class="process-clip-title">Production</span>
+                  </button>
+                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="3">
+                    <span class="process-clip-idx">04</span>
+                    <span class="process-clip-title">Review &amp; Delivery</span>
+                  </button>
+                </div>
+
+                <div class="process-lane-v2" id="process-lane-v2"></div>
+
+                <div class="process-lane-a1" id="process-waveform" aria-hidden="true"></div>
+
+                <div class="process-playhead" id="process-playhead">
+                  <div class="process-playhead-handle" id="process-playhead-handle" role="slider" tabindex="0" aria-label="Workflow timeline scrubber" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Stage 01: Brief &amp; Goals"></div>
+                  <div class="process-playhead-line" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -6070,7 +6157,7 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.58"></script>
+  <script src="js/i18n.js?v=5.59"></script>
 
   <!-- Portfolio Data & Render Script -->
   <script src="js/portfolio.js?v=5.57"></script>
@@ -6080,6 +6167,7 @@
 
   <!-- Playful Interactive Hero Name Dot -->
   <script src="js/hero-dot.js?v=1.2"></script>
+  <script src="js/process-timeline.js?v=1.1"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js?v=1.0"></script>
