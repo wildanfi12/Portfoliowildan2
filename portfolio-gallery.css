@@ -2233,17 +2233,6 @@ html[data-theme="dark"] .stat-suffix {
   display: block;
 }
 
-.stats-reel-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.74rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: rgba(255, 255, 255, 0.5);
-  padding-inline: 2px;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .stats-panel.stats-scroll-rise {
     transform: none !important;
