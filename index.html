@@ -4779,7 +4779,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="portfolio-gallery.css?v=5.32">
+  <link rel="stylesheet" href="portfolio-gallery.css?v=5.33">
 </head>
 <body>
   <canvas id="studio-bg-canvas" aria-hidden="true"></canvas>
@@ -5134,7 +5134,7 @@
               <span data-i18n="processEyebrow">Workflow</span>
             </div>
             <h2 class="process-h2" data-i18n="processTitle">How we work together</h2>
-            <p class="process-sub" data-i18n="processDesc">A four-stage studio pipeline from raw brief to publish-ready master. Pick your project type and scrub the timeline.</p>
+            <p class="process-sub" data-i18n="processDesc">From initial brief to final master in four stages. Click or scrub the timeline to preview each step.</p>
           </div>
 
           <div class="process-scope-switch" role="tablist" aria-label="Project discipline">
@@ -5145,117 +5145,70 @@
         </div>
 
         <div class="process-studio reveal-fade-up">
-          <div class="process-monitor">
-            <div class="process-monitor-bar">
-              <div class="process-monitor-discipline">
-                <span class="process-discipline-label" id="process-discipline-label">Video &amp; Reels</span>
-                <span class="process-est-sep" aria-hidden="true">/</span>
-                <span class="process-est-duration" id="process-est-duration">Est. 24-48h Reels / 3-5d Commercial</span>
+          <div class="process-readout">
+            <div class="process-readout-copy">
+              <div class="process-readout-head">
+                <span class="process-stage-num" id="process-stage-num">01</span>
+                <h3 class="process-stage-title" id="process-stage-title">Brief &amp; Goals</h3>
+                <span class="process-stage-meta" id="process-stage-meta">Day 1</span>
               </div>
-
-              <div class="process-monitor-controls">
-                <output class="process-timecode" id="process-timecode" aria-live="off">TC 00:00:00:00</output>
-                <button type="button" class="process-play-btn" id="process-play-btn" aria-pressed="false">
-                  <svg id="process-play-icon" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-                    <path d="M2.5 1.5L10.5 6L2.5 10.5V1.5Z"></path>
-                  </svg>
-                  <svg id="process-pause-icon" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" style="display: none;">
-                    <rect x="2" y="1.5" width="3" height="9" rx="0.6"></rect>
-                    <rect x="7" y="1.5" width="3" height="9" rx="0.6"></rect>
-                  </svg>
-                  <span id="process-play-label" data-i18n="processPlay">Play Sequence</span>
-                </button>
-              </div>
+              <p class="process-stage-desc" id="process-stage-desc">Share raw footage, brand kit, references, and platform goals so pacing and scope stay clear upfront.</p>
             </div>
 
-            <div class="process-monitor-grid">
-              <div class="process-stage-main">
-                <div class="process-stage-head">
-                  <span class="process-stage-num" id="process-stage-num">01</span>
-                  <span class="process-stage-meta" id="process-stage-meta">Day 1</span>
-                </div>
-                <h3 class="process-stage-title" id="process-stage-title">Brief &amp; Goals</h3>
-                <p class="process-stage-desc" id="process-stage-desc">Share raw footage, brand kit, references, and platform goals via WhatsApp so pacing, scope, and delivery dates are locked upfront.</p>
-                <div class="process-stage-nav">
-                  <span class="process-step-counter" id="process-step-counter">01 / 04</span>
-                  <div class="process-step-btns">
-                    <button type="button" class="process-step-btn" id="process-prev-btn" data-i18n="processPrev" disabled>Previous</button>
-                    <button type="button" class="process-step-btn" id="process-next-btn" data-i18n="processNext">Next</button>
-                  </div>
-                </div>
-              </div>
-
-              <div class="process-stage-blueprint">
-                <div class="process-bp-group">
-                  <span class="process-bp-label" data-i18n="processInputLabel">Your Input</span>
-                  <p class="process-bp-input" id="process-bp-input">Raw footage, brand kit, reference links, and target platform (IG Reels, TikTok, YouTube).</p>
-                </div>
-
-                <div class="process-bp-group">
-                  <span class="process-bp-label" data-i18n="processOutputLabel">Deliverables</span>
-                  <ul class="process-bp-list" id="process-bp-list"></ul>
-                </div>
-
-                <div class="process-bp-footer">
-                  <div class="process-bp-tools-wrap">
-                    <span class="process-bp-label" data-i18n="processToolsLabel">Tools</span>
-                    <div class="process-bp-tools" id="process-bp-tools"></div>
-                  </div>
-                  <a id="process-wa-cta" class="process-wa-link" href="https://wa.me/6282250561757" target="_blank" rel="noopener" data-i18n="processStartBrief">Start Brief on WhatsApp</a>
-                </div>
-              </div>
+            <div class="process-readout-controls">
+              <output class="process-timecode" id="process-timecode" aria-live="off">TC 00:00:00:00</output>
+              <button type="button" class="process-play-btn" id="process-play-btn" aria-pressed="false">
+                <svg id="process-play-icon" width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+                  <path d="M2.5 1.5L10.5 6L2.5 10.5V1.5Z"></path>
+                </svg>
+                <svg id="process-pause-icon" width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" style="display: none;">
+                  <rect x="2" y="1.5" width="3" height="9" rx="0.6"></rect>
+                  <rect x="7" y="1.5" width="3" height="9" rx="0.6"></rect>
+                </svg>
+                <span id="process-play-label" data-i18n="processPlay">Play</span>
+              </button>
             </div>
           </div>
 
-          <div class="process-timeline-bay">
-            <div class="process-timeline-head">
-              <span class="process-track-caption" data-i18n="processTimelineLabel">Production Timeline</span>
-              <span class="process-scrub-hint" data-i18n="processScrubHint">Drag playhead or click any stage</span>
+          <div class="process-deck">
+            <div class="process-gutter" aria-hidden="true">
+              <span class="process-gutter-cell is-tc">TC</span>
+              <span class="process-gutter-cell is-v1">V1</span>
+              <span class="process-gutter-cell is-a1">A1</span>
             </div>
 
-            <div class="process-deck">
-              <div class="process-gutter" aria-hidden="true">
-                <span class="process-gutter-cell is-tc">TC</span>
-                <span class="process-gutter-cell is-v1">V1</span>
-                <span class="process-gutter-cell is-v2">V2</span>
-                <span class="process-gutter-cell is-a1">A1</span>
+            <div class="process-lanes" id="process-lanes" style="--playhead-ratio: 0;">
+              <div class="process-ruler" aria-hidden="true">
+                <span class="process-ruler-mark" style="left: 0%;">01</span>
+                <span class="process-ruler-mark" style="left: 25%;">02</span>
+                <span class="process-ruler-mark" style="left: 50%;">03</span>
+                <span class="process-ruler-mark" style="left: 75%;">04</span>
               </div>
 
-              <div class="process-lanes" id="process-lanes" style="--playhead: 0%;">
-                <div class="process-ruler" aria-hidden="true">
-                  <span class="process-ruler-mark" style="left: 0%;">01</span>
-                  <span class="process-ruler-mark" style="left: 25%;">02</span>
-                  <span class="process-ruler-mark" style="left: 50%;">03</span>
-                  <span class="process-ruler-mark" style="left: 75%;">04</span>
-                </div>
+              <div class="process-lane-v1" role="tablist" aria-label="Workflow stages">
+                <button type="button" class="process-clip is-active" role="tab" aria-selected="true" data-stage="0">
+                  <span class="process-clip-idx">01</span>
+                  <span class="process-clip-title">Brief &amp; Goals</span>
+                </button>
+                <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="1">
+                  <span class="process-clip-idx">02</span>
+                  <span class="process-clip-title">Concept &amp; Hook</span>
+                </button>
+                <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="2">
+                  <span class="process-clip-idx">03</span>
+                  <span class="process-clip-title">Production</span>
+                </button>
+                <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="3">
+                  <span class="process-clip-idx">04</span>
+                  <span class="process-clip-title">Review &amp; Delivery</span>
+                </button>
+              </div>
 
-                <div class="process-lane-v1" role="tablist" aria-label="Workflow stages">
-                  <button type="button" class="process-clip is-active" role="tab" aria-selected="true" data-stage="0">
-                    <span class="process-clip-idx">01</span>
-                    <span class="process-clip-title">Brief &amp; Goals</span>
-                  </button>
-                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="1">
-                    <span class="process-clip-idx">02</span>
-                    <span class="process-clip-title">Concept &amp; Hook</span>
-                  </button>
-                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="2">
-                    <span class="process-clip-idx">03</span>
-                    <span class="process-clip-title">Production</span>
-                  </button>
-                  <button type="button" class="process-clip" role="tab" aria-selected="false" data-stage="3">
-                    <span class="process-clip-idx">04</span>
-                    <span class="process-clip-title">Review &amp; Delivery</span>
-                  </button>
-                </div>
+              <div class="process-lane-a1" id="process-waveform" aria-hidden="true"></div>
 
-                <div class="process-lane-v2" id="process-lane-v2"></div>
-
-                <div class="process-lane-a1" id="process-waveform" aria-hidden="true"></div>
-
-                <div class="process-playhead" id="process-playhead">
-                  <div class="process-playhead-handle" id="process-playhead-handle" role="slider" tabindex="0" aria-label="Workflow timeline scrubber" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Stage 01: Brief &amp; Goals"></div>
-                  <div class="process-playhead-line" aria-hidden="true"></div>
-                </div>
+              <div class="process-playhead" id="process-playhead">
+                <div class="process-playhead-handle" id="process-playhead-handle" role="slider" tabindex="0" aria-label="Workflow timeline scrubber" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Stage 01: Brief &amp; Goals"></div>
+                <div class="process-playhead-line" aria-hidden="true"></div>
               </div>
             </div>
           </div>
@@ -6157,7 +6110,7 @@
   </div>
 
   <!-- Bilingual Language System (ID / EN) -->
-  <script src="js/i18n.js?v=5.59"></script>
+  <script src="js/i18n.js?v=5.60"></script>
 
   <!-- Portfolio Data & Render Script -->
   <script src="js/portfolio.js?v=5.57"></script>
@@ -6167,7 +6120,7 @@
 
   <!-- Playful Interactive Hero Name Dot -->
   <script src="js/hero-dot.js?v=1.2"></script>
-  <script src="js/process-timeline.js?v=1.1"></script>
+  <script src="js/process-timeline.js?v=1.2"></script>
 
   <!-- Local Lenis Smooth Scroll Library (Offline & file:// Compatible) -->
   <script src="js/lenis.min.js?v=1.0"></script>
