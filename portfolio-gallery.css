@@ -2294,4 +2294,195 @@ html[data-theme="dark"] footer .footer-cta-row .btn-pill.footer-cv-btn:hover .pi
   color: #ffffff !important;
 }
 
+/* ==========================================================================
+   MODAL COPY LINK BUTTON (#modal-copy-link)
+   ========================================================================== */
+.modal-copy-btn {
+  height: 40px;
+  padding: 0 13px;
+  border-radius: 8px;
+  border: 1px solid #d9d8d0;
+  background: #f5f4f0;
+  color: #141413;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.modal-copy-btn:hover {
+  background: #e9e8e2;
+  border-color: #c7c6be;
+}
+.modal-copy-btn:focus-visible {
+  outline: 2px solid #5e67e6;
+  outline-offset: 2px;
+}
+.modal-copy-btn.is-copied {
+  background: #5e67e6;
+  border-color: #5e67e6;
+  color: #ffffff;
+}
+html[data-theme="dark"] .modal-copy-btn {
+  background: #18181d;
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f4f4f1;
+}
+html[data-theme="dark"] .modal-copy-btn:hover {
+  background: #23232b;
+  border-color: rgba(255, 255, 255, 0.34);
+}
+html[data-theme="dark"] .modal-copy-btn:focus-visible {
+  outline-color: #d0ff71;
+}
+html[data-theme="dark"] .modal-copy-btn.is-copied {
+  background: #d0ff71;
+  border-color: #d0ff71;
+  color: #0f0f0f;
+}
+@media (max-width: 520px) {
+  .modal-copy-btn {
+    width: 40px;
+    padding: 0;
+  }
+  .modal-copy-text {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   EDITORIAL 4-STEP WORKFLOW SECTION (#process)
+   ========================================================================== */
+.process-section {
+  position: relative;
+  background: transparent;
+  padding-block: 3.5rem 4rem;
+}
+@media (min-width: 640px) {
+  .process-section {
+    padding-block: 4.5rem 5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .process-section {
+    padding-block: 5.5rem 6rem;
+  }
+}
+.process-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  max-width: 38rem;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}
+.process-h2 {
+  font-size: clamp(1.85rem, 3.8vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: #1a1a1b;
+}
+.process-sub {
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: #5b5b62;
+}
+.process-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem 1.5rem;
+}
+@media (min-width: 640px) {
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem 1.75rem;
+  }
+}
+@media (min-width: 1024px) {
+  .process-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+.process-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(26, 26, 27, 0.16);
+  transition: border-color 0.25s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .process-step:hover {
+    border-top-color: #5e67e6;
+  }
+}
+.process-step-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.process-num {
+  font-family: "Syne", "Onest", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: #5e67e6;
+  font-variant-numeric: tabular-nums;
+}
+.process-meta {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6e6e73;
+  white-space: nowrap;
+}
+.process-step-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: #1a1a1b;
+  margin-top: 0.25rem;
+}
+.process-step-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #5b5b62;
+}
+html[data-theme="dark"] .process-h2,
+html[data-theme="dark"] .process-step-title {
+  color: #ffffff;
+}
+html[data-theme="dark"] .process-sub,
+html[data-theme="dark"] .process-step-desc {
+  color: rgba(244, 244, 246, 0.68);
+}
+html[data-theme="dark"] .process-meta {
+  color: rgba(244, 244, 246, 0.5);
+}
+html[data-theme="dark"] .process-step {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+@media (hover: hover) and (pointer: fine) {
+  html[data-theme="dark"] .process-step:hover {
+    border-top-color: #d0ff71;
+  }
+}
+html[data-theme="dark"] .process-num {
+  color: #d0ff71;
+}
+
 

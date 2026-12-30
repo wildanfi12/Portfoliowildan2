@@ -560,9 +560,9 @@ const PROJECTS = [
         desc: 'Desain grafis publikasi resmi FKDB: Berita Terpopuler Mei.'
       },
       {
-        name: 'FKDB — Caurausel Kilas Balik FKDB Cover',
+        name: 'FKDB — Carousel Kilas Balik FKDB Cover',
         img: 'assets/fkdb-graphic-design/33.webp',
-        desc: 'Desain grafis publikasi resmi FKDB: Caurausel Kilas Balik FKDB Cover.'
+        desc: 'Desain grafis publikasi resmi FKDB: Carousel Kilas Balik FKDB Cover.'
       },
       {
         name: 'FKDB — FKDB Sepekan 2',
@@ -2524,6 +2524,64 @@ function initPortfolio() {
   }
   const modalBackdrop = document.getElementById('project-modal');
   const modalClose = document.getElementById('modal-close');
+  const modalCopyBtn = document.getElementById('modal-copy-link');
+  const modalCopyText = document.getElementById('modal-copy-text');
+  let copyResetTimer = null;
+
+  function getShareableProjectUrl(project) {
+    if (!project) return 'https://wildanportfolio.site/';
+    const origin = isHttpOrigin ? window.location.origin : 'https://wildanportfolio.site';
+    return origin + getProjectPath(project);
+  }
+
+  function resetCopyLinkState() {
+    clearTimeout(copyResetTimer);
+    if (modalCopyBtn) {
+      modalCopyBtn.classList.remove('is-copied');
+      modalCopyBtn.setAttribute('aria-label', uiText('modalCopyAria', 'Copy project link'));
+    }
+    if (modalCopyText) {
+      modalCopyText.textContent = uiText('modalCopyLink', 'Copy Link');
+    }
+  }
+
+  if (modalCopyBtn) {
+    modalCopyBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (!currentModalProject) return;
+      const url = getShareableProjectUrl(currentModalProject);
+      const onSuccess = () => {
+        clearTimeout(copyResetTimer);
+        modalCopyBtn.classList.add('is-copied');
+        if (modalCopyText) modalCopyText.textContent = uiText('modalLinkCopied', 'Copied');
+        copyResetTimer = setTimeout(resetCopyLinkState, 1800);
+      };
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(url).then(onSuccess).catch(() => {
+          const ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); onSuccess(); } catch (err) {}
+          document.body.removeChild(ta);
+        });
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); onSuccess(); } catch (err) {}
+        document.body.removeChild(ta);
+      }
+    });
+  }
   const modalBody = document.getElementById('modal-body-content');
   const modalTopbarKicker = document.getElementById('modal-topbar-kicker');
   const modalTopbarTitle = document.getElementById('collection-title');
@@ -3106,6 +3164,7 @@ function initPortfolio() {
       lastFocusedBeforeModal = document.activeElement;
     }
     currentModalProject = project;
+    resetCopyLinkState();
     if (!options.skipUrlUpdate) {
       updateUrl(getProjectPath(project), Boolean(options.replaceUrl));
     }
@@ -3831,6 +3890,7 @@ function initPortfolio() {
   function closeModal(options = {}) {
     if (!modalBackdrop) return;
     modalBackdrop.classList.remove('active');
+    resetCopyLinkState();
 
     if (!options.skipUrlUpdate) {
       updateUrl(getCategoryPath(currentFilter), Boolean(options.replaceUrl));
