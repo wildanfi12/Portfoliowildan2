@@ -238,7 +238,6 @@
     const handleEl = document.getElementById('process-playhead-handle');
     const timecodeEl = document.getElementById('process-timecode');
     const playBtn = document.getElementById('process-play-btn');
-    const playLabelEl = document.getElementById('process-play-label');
     const playIconEl = document.getElementById('process-play-icon');
     const pauseIconEl = document.getElementById('process-pause-icon');
 
@@ -334,15 +333,15 @@
     }
 
     function updatePlayButtonUI() {
+      const label = isPlaying
+        ? getUI('processPause', 'Pause')
+        : getUI('processPlay', 'Play');
       playBtn.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+      playBtn.setAttribute('aria-label', label);
+      playBtn.setAttribute('title', label);
       playBtn.classList.toggle('is-playing', isPlaying);
       if (playIconEl) playIconEl.style.display = isPlaying ? 'none' : 'block';
       if (pauseIconEl) pauseIconEl.style.display = isPlaying ? 'block' : 'none';
-      if (playLabelEl) {
-        playLabelEl.textContent = isPlaying
-          ? getUI('processPause', 'Pause')
-          : getUI('processPlay', 'Play');
-      }
     }
 
     function setPlayhead(pct, forceReadout) {
