@@ -446,7 +446,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — 2_PranaOfficialShop ',
-        img: 'assets/fkdb-graphic-design/10.png',
+        img: 'assets/fkdb-graphic-design/10.webp',
         desc: 'Desain grafis publikasi resmi FKDB: 2_PranaOfficialShop .'
       },
       {
@@ -661,7 +661,7 @@ const PROJECTS = [
       },
       {
         name: 'FKDB — Salinan dari Thumbnail final',
-        img: 'assets/fkdb-graphic-design/53.png',
+        img: 'assets/fkdb-graphic-design/53.webp',
         desc: 'Desain grafis publikasi resmi FKDB: Salinan dari Thumbnail final.'
       },
       {
@@ -1276,7 +1276,7 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Urban Cycling Lookbook 03',
-        img: 'assets/ai-design-bluesportswear/3.jpg',
+        img: 'assets/ai-design-bluesportswear/3.webp',
         desc: 'Visual AI fashion street style bersama sepeda kota bergaya Eropa.'
       },
       {
@@ -1286,7 +1286,7 @@ const PROJECTS = [
       },
       {
         name: 'Bluesportswear — Knitwear Lounge Editorial 05',
-        img: 'assets/ai-design-bluesportswear/5.jpg',
+        img: 'assets/ai-design-bluesportswear/5.webp',
         desc: 'Visual AI detail tekstur knitwear navy zip-up Bluesportswear.'
       },
       {
